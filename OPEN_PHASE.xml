@@ -195,8 +195,8 @@ Fixed
 -   lib/: IC1, J3, J4, J5 footprints saved from the board (silkscreen fixes), no more lib_footprint_mismatch
 
 -   In2.Cu GND guard zone split in three around the shunt sense pins R1.3, R4.3, R7.3: no more copper_sliver (DRC 0 warnings)</textvar>
-    <textvar name="RELEASE_DATE">26-Nov-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-11-26</textvar>
+    <textvar name="RELEASE_DATE">29-Nov-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-11-29</textvar>
     <textvar name="RELEASE_TITLE_1.0.0"/>
     <textvar name="RELEASE_TITLE_1.0.1"/>
     <textvar name="RELEASE_TITLE_1.0.2"/>
