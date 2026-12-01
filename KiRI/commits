@@ -1,4 +1,4 @@
-_local_|2026-11-29|root|Local changes not committed|False|True
+_local_|2026-12-01|root|Local changes not committed|False|True
 b545372|2026-11-26|foukouda|Split the In2 GND guard zone around the shunt sense pins (#7)|False|True
 f866bc5|2026-11-23|foukouda|Use the 0.5 % PBV shunts on R1, R4, R7, R9 (#5)|True|True
 df317d9|2026-11-23|foukouda|Add manufacturer part numbers to the BOM (#4)|True|True
