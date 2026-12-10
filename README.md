@@ -128,6 +128,7 @@ Re1 … Re4 are the 1 kΩ series resistors of the voltage filters.
 ### Power budget
 
 Power chain: **+3.3 V (host) → LT8362 → +6 V → LTC6655 + LT3045-1 → +5VA / +2.5VA**.
+
 Fan: **+6 V → IC11 TPS7A2550 → 5 V on J6**.
 
 | Load | Rail | Typical current |
