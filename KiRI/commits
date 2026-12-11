@@ -1,4 +1,4 @@
-_local_|2026-12-01|root|Local changes not committed|False|True
-b545372|2026-11-26|foukouda|Split the In2 GND guard zone around the shunt sense pins (#7)|False|True
-f866bc5|2026-11-23|foukouda|Use the 0.5 % PBV shunts on R1, R4, R7, R9 (#5)|True|True
-df317d9|2026-11-23|foukouda|Add manufacturer part numbers to the BOM (#4)|True|True
+_local_|2026-12-11|root|Local changes not committed|False|True
+a2d2d1f|2026-12-11|foukouda|Rewrite the schematic notes in Simplified Technical English|True|False
+9371ee3|2026-12-11|foukouda|Add the J6 fan output: JST PH 2-pin, 5 V from IC11 TPS7A2550 on +6V|True|True
+d7feb8c|2026-12-11|foukouda|Use 620 pF on the phase current filters C25, C29, C33 (#11)|True|True
