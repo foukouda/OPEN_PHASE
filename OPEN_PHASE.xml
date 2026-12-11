@@ -39,10 +39,10 @@
 4)	SURFACE FINISH: IMMERSION GOLD
 
 5)	SOLDERMASK ON BOTH SIDES OF THE BOARD SHALL 
-	BE LPI, COLOR WHITE.
+	BE LPI, COLOR RED.
 
 6)	SILK SCREEN LEGEND TO BE APPLIED PER LAYER 
-	STACKUP USING BLACK NON-CONDUCTIVE EPOXY INK.
+	STACKUP USING WHITE NON-CONDUCTIVE EPOXY INK.
 
 7)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS 
 	SOLDERMASK OPENED IN GERBER.
@@ -74,7 +74,7 @@
 11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
 
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">9371ee3</textvar>
+    <textvar name="GIT_HASH_PCB">9f2dce3</textvar>
     <textvar name="GIT_HASH_SCH">a2d2d1f</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_PHASE</textvar>
     <textvar name="PROJECT_NAME">OPEN_PHASE</textvar>
@@ -142,7 +142,7 @@ Changed
 
 -   L1: 744373965022 -&gt; WE-MAPI 4030 74438357022 (4.1 x 4.1 mm)
 
--   Solder mask white, silkscreen black
+-   Solder mask red (JLCPCB), silkscreen white
 
 -   Nets renamed SHUNT_*, INA_*, ADC_*
 
