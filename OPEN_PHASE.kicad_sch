@@ -1477,7 +1477,7 @@
 		)
 		(uuid "14407e09-ee6c-4b22-86d1-36d73a33e664")
 	)
-	(text_box "DESIGN NOTE:\nNo Power-Good: rails within 0.1 % after 71 ms."
+	(text_box "DESIGN NOTE:\nNo Power-Good signal: the rails are in 0.1 % after 71 ms."
 		(exclude_from_sim no)
 		(at 61.595 258.445 0)
 		(size 30.48 20.32)
@@ -1500,7 +1500,7 @@
 		)
 		(uuid "1499d9a9-9f29-4929-8df7-74d84823ddfb")
 	)
-	(text_box "DESIGN NOTE:\n+2.5VA: R12 = 49.9k gives 2.55 V, 24.9k gives 2.50 V. See README."
+	(text_box "DESIGN NOTE:\n+2.5VA: R12 = 49.9k gives 2.55 V, 24.9k gives 2.50 V (README)."
 		(exclude_from_sim no)
 		(at 131.445 258.445 0)
 		(size 30.48 20.32)
@@ -1525,7 +1525,7 @@
 		)
 		(uuid "1c311692-d683-4cdf-ac31-77bcdd4c4b39")
 	)
-	(text_box "LAYOUT NOTE:\nKelvin-route the shunt sense pads to each INA241."
+	(text_box "LAYOUT NOTE:\nUse Kelvin tracks from each shunt to its INA241."
 		(exclude_from_sim no)
 		(at 166.37 258.445 0)
 		(size 30.48 20.32)

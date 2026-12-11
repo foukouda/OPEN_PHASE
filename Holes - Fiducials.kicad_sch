@@ -278,7 +278,7 @@
 		)
 		(uuid "ca73a951-c39c-4a3c-9e12-06e6bc2f3311")
 	)
-	(text "README : Physical specifications"
+	(text "README: Physical specifications"
 		(exclude_from_sim no)
 		(at 265.43 254 0)
 		(effects
@@ -317,7 +317,7 @@
 		)
 		(uuid "07f98575-a3d2-4090-892d-5aa55320170c")
 	)
-	(text_box "CALCULS & BUDGET"
+	(text_box "CALCULATIONS & BUDGET"
 		(exclude_from_sim no)
 		(at 270.51 103.23 0)
 		(size 102.87 6.35)
@@ -342,7 +342,7 @@
 		)
 		(uuid "13ebe038-c999-418e-b75b-dec827992038")
 	)
-	(text_box "Quatre trous de fixation M3 (H1 à H4), métallisés et reliés au GND. Ils tiennent la carte et peuvent ramener sa masse au support quand celui-ci est conducteur.\nPas de fiducial sur cette révision."
+	(text_box "Four M3 mounting holes (H1 to H4), plated and connected to GND. They hold the board. They can also connect its ground to the support when the support is conductive.\nThere is no fiducial on this revision."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 10)
@@ -390,7 +390,7 @@
 		)
 		(uuid "43e9417c-0e62-4792-85b0-5e56e95eec38")
 	)
-	(text_box "TROUS DE FIXATION   ·   H1 À H4, M3, RELIÉS AU GND"
+	(text_box "MOUNTING HOLES   ·   H1 TO H4, M3, CONNECTED TO GND"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -463,7 +463,7 @@
 		)
 		(uuid "a1323cca-2614-492b-a96a-475f3f9556bc")
 	)
-	(text_box "DESIGN NOTE · FIXATION"
+	(text_box "DESIGN NOTE · MOUNTING"
 		(exclude_from_sim no)
 		(at 270.51 56.99 0)
 		(size 102.87 6.35)
@@ -488,7 +488,7 @@
 		)
 		(uuid "b1e6a119-a56f-42b5-aed9-e7a02b05f266")
 	)
-	(text_box "Vis M3\n   Tête bombée ISO 7380 : Ø5.7 mm ; tête cylindrique ISO 4762 : Ø5.5 mm\n   Rondelle M3 (ISO 7089) : Ø7 mm → anneau libre de Ø7 mm autour de chaque trou\n   Pastille Ø6.4 mm : la rondelle appuie sur le cuivre GND"
+	(text_box "M3 screws\n   Button head ISO 7380: Ø5.7 mm\n   Cylinder head ISO 4762: Ø5.5 mm\n   M3 washer (ISO 7089): Ø7 mm → clear ring of Ø7 mm around each hole\n   Pad Ø6.4 mm: the washer touches the GND copper"
 		(exclude_from_sim no)
 		(at 270.51 109.58 0)
 		(size 102.87 12)
@@ -511,7 +511,7 @@
 		)
 		(uuid "beabd656-0f65-456c-835e-68d60a69f3a9")
 	)
-	(text_box "• Empreinte MountingHole_3.2mm_M3_Pad_Via : perçage 3.2 mm, pastille Ø6.4 mm, 8 vias Ø0.5 mm autour pour relier toutes les couches.\n• Reliés au GND : la vis met la masse de la carte au potentiel du support. Pour garder une masse flottante, utiliser des entretoises isolantes.\n• Fiducials : aucun pour l'instant ; à ajouter (3 en coin, 1 mm de cuivre, 2 mm d'ouverture de vernis) si l'assembleur les demande."
+	(text_box "• Footprint MountingHole_3.2mm_M3_Pad_Via: 3.2 mm drill, Ø6.4 mm pad, 8 vias Ø0.5 mm around it to connect all the layers.\n• Connected to GND: the screw puts the board ground at the potential of the support. To keep a floating ground, use non-conductive spacers.\n• Fiducials: none at this time. If the assembler tells you that they are necessary, add 3 fiducials in the corners (1 mm copper, 2 mm solder mask opening)."
 		(exclude_from_sim no)
 		(at 270.51 63.34 0)
 		(size 102.87 22)
@@ -534,7 +534,7 @@
 		)
 		(uuid "c1c29da0-4e97-4a13-bcae-2830780b2bb0")
 	)
-	(text_box "Zone réservée aux test points. Les pastilles GND des trous peuvent servir de point de masse pour la sonde."
+	(text_box "This area is for the test points. The GND pads of the holes can be the ground point for the probe."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)
@@ -557,7 +557,7 @@
 		)
 		(uuid "f07f44a1-d0b0-4da1-aed5-b817c99b24e2")
 	)
-	(text_box "• Garder libre l'appui de la tête de vis et de la rondelle autour de chaque trou.\n• Pas de composant sensible aux contraintes mécaniques près des trous (LTC6655, page 6)."
+	(text_box "• Keep the area of the screw head and the washer clear around each hole.\n• Do not put components that are sensitive to mechanical stress near the holes (LTC6655, page 6)."
 		(exclude_from_sim no)
 		(at 270.51 92.96 0)
 		(size 102.87 9)

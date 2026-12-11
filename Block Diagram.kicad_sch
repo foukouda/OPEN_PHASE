@@ -1217,7 +1217,7 @@
 		)
 		(uuid "a1a0d63c-1208-55ec-b195-56720b13ac1d")
 	)
-	(text_box "SCHÉMA BLOC   ·   CHAÎNE DE MESURE (BATTERIE, PHASES) ET ALIMENTATION"
+	(text_box "BLOCK DIAGRAM   ·   MEASUREMENT CHAIN (BATTERY, PHASES) AND POWER SUPPLY"
 		(exclude_from_sim no)
 		(at 27.94 39.37 0)
 		(size 373.38 6.35)
@@ -1353,7 +1353,7 @@
 		)
 		(uuid "d2a7ae48-8e88-5b7d-9712-20083ed56f14")
 	)
-	(text_box "SPÉCIFICATIONS CIBLES"
+	(text_box "TARGET SPECIFICATIONS"
 		(exclude_from_sim no)
 		(at 318 176.53 0)
 		(size 82 6.35)

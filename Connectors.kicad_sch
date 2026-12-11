@@ -3408,7 +3408,7 @@
 		)
 		(uuid "2cc19dfd-0fbf-485d-87bc-70ce8bcda7da")
 	)
-	(text "README : Schematic architecture"
+	(text "README: Schematic architecture"
 		(exclude_from_sim no)
 		(at 265.43 256.54 0)
 		(effects
@@ -3422,7 +3422,7 @@
 		)
 		(uuid "c590ca3a-d577-4789-9a09-7f47af312fb0")
 	)
-	(text "Simulation thermique"
+	(text "Thermal simulation"
 		(exclude_from_sim no)
 		(at 265.43 259.08 0)
 		(effects
@@ -3436,7 +3436,7 @@
 		)
 		(uuid "db60c827-22fe-41ea-a3a3-bbf62ae39926")
 	)
-	(text_box "Pastille de test CMS Ø1,5 mm (TestPoint_Pad_D1.5mm), face avant, hors BOM : masse de la sonde près des connecteurs. Les tensions de phase se mesurent après pont (ADC_x_V±, page 5)."
+	(text_box "The test point is an SMD pad Ø1.5 mm (TestPoint_Pad_D1.5mm) on the front side. It is not in the BOM. It is the probe ground near the connectors. Measure the phase voltages after the dividers (ADC_x_V±, page 5)."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)
@@ -3459,7 +3459,7 @@
 		)
 		(uuid "06bb61bc-92d8-4dd1-bb19-7a5765a473ad")
 	)
-	(text_box "CALCULS & BUDGET"
+	(text_box "CALCULATIONS & BUDGET"
 		(exclude_from_sim no)
 		(at 270.51 119.23 0)
 		(size 102.87 6.35)
@@ -3534,10 +3534,10 @@
 		)
 		(uuid "6fa71311-6c41-44fc-8f3d-f6ccaa8ba161")
 	)
-	(text_box "J4 : barrette mâle 2×8 coudée (horizontale) au pas de 2.54 mm, au bord de la carte, fils Dupont femelle vers l'hôte (STM32, logique 3.3 V). Pas de détrompeur : repérer la broche 1 (pastille carrée).\n1 +3.3V · 2 GND · 3 CONVST · 4 GND · 5 BUSY · 6 RESET · 7 ~{CS} · 8 GND · 9 SCLK · 10 GND · 11 SDI · 12 FRSTDATA · 13 DOUTA · 14 DOUTB · 15 DOUTC · 16 DOUTD (préfixe ADC_ sur le schéma).\n• L'hôte pilote CONVST, ~{CS}, SCLK, SDI et RESET ; il lit BUSY, FRSTDATA et DOUTA–D.\n• CONVST a une masse de chaque côté (2, 4), SCLK aussi (8, 10) : faire courir ces fils de masse avec leur signal, et garder les fils courts.\n• Broche 1 : seule alimentation de la carte (+3.3V, ≈ 133 mA à 1 MSPS, ≈ 0.35 A avec un ventilateur de 0.1 A sur J6) : VDRIVE de l'AD7606C et entrée du boost (page 6). Les PWR_FLAG disent à l'ERC que J4 fournit +3.3V et GND.\n• Débit : en 4 lignes DOUT, 36 coups de SCLK lisent les 8 voies. Avec des fils Dupont, viser 10 à 20 MHz sur SCLK : ≈ 235 à 400 kSPS. 1 MSPS demande les 4 lignes (Table 3, note 1) et SCLK ≥ 40 MHz en lisant pendant la conversion (max 63.5 MHz, Table 5).\n• Les masses de J4 rejoignent le GND de la carte, donc le moins batterie par NT1."
+	(text_box "J4: 2×8 male right-angle header (horizontal), 2.54 mm pitch, at the board edge. Female Dupont wires connect it to the host (STM32, 3.3 V logic). J4 has no polarization key: find pin 1 (square pad) before you connect the wires.\nPins: 1 +3.3V · 2 GND · 3 CONVST · 4 GND · 5 BUSY · 6 RESET · 7 ~{CS} · 8 GND.\n9 SCLK · 10 GND · 11 SDI · 12 FRSTDATA · 13 DOUTA · 14 DOUTB · 15 DOUTC · 16 DOUTD (prefix ADC_ on the schematic).\n• The host controls CONVST, ~{CS}, SCLK, SDI and RESET. The host reads BUSY, FRSTDATA and DOUTA–D.\n• CONVST has a ground pin on each side (2, 4). SCLK also has a ground pin on each side (8, 10). Keep these ground wires together with their signal wire, and keep all the wires short.\n• Pin 1 is the only supply of the board (+3.3V, ≈ 133 mA at 1 MSPS, ≈ 0.35 A with a 0.1 A fan on J6). It supplies VDRIVE of the AD7606C and the input of the boost converter (page 6). The PWR_FLAG symbols tell the ERC that J4 supplies +3.3V and GND.\n• Sample rate: with 4 DOUT lines, 36 SCLK cycles read the 8 channels. With Dupont wires, use 10 to 20 MHz on SCLK: ≈ 235 to 400 kSPS. For 1 MSPS, use the 4 lines (Table 3, note 1) and SCLK ≥ 40 MHz, and read during the conversion (max 63.5 MHz, Table 5).\n• The J4 ground pins connect to the board GND, and thus to the battery negative through NT1."
 		(exclude_from_sim no)
 		(at 270.51 155.2 0)
-		(size 102.87 44)
+		(size 102.87 35)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -3605,7 +3605,7 @@
 		)
 		(uuid "927067aa-9b49-4ea8-aae6-17ea0c3e5189")
 	)
-	(text_box "DESIGN NOTE · J4 HÔTE"
+	(text_box "DESIGN NOTE · J4 HOST"
 		(exclude_from_sim no)
 		(at 270.51 148.85 0)
 		(size 102.87 6.35)
@@ -3630,7 +3630,7 @@
 		)
 		(uuid "a4900a3d-ce63-41b3-a2e1-d06a791df435")
 	)
-	(text_box "• Cuivre des phases sur les 4 couches ; le courant se partage selon l'épaisseur : L1 33 %, L2 17 %, L3 17 %, L6 33 % (simulation thermique).\n• Broches de fixation des MR60PW / XT60PW au plan GND : tenue mécanique et retour de masse.\n• NT1 près des connecteurs batterie ; GND1 en cuivre large de J3 à J5.\n• Pistes de mesure Kelvin (page 5) à l'écart des broches de puissance."
+	(text_box "• The phase copper is on the 4 layers. The current divides as a function of the copper thickness: L1 33 %, L2 17 %, L3 17 %, L6 33 % (thermal simulation).\n• Connect the mounting pins of the MR60PW / XT60PW to the GND plane. They hold the connector and give a ground return.\n• Put NT1 near the battery connectors. Use wide GND1 copper from J3 to J5.\n• Keep the Kelvin sense tracks (page 5) away from the power pins."
 		(exclude_from_sim no)
 		(at 270.51 102.96 0)
 		(size 102.87 15)
@@ -3653,7 +3653,7 @@
 		)
 		(uuid "a9d1d04a-90a6-4e6f-957f-788d87347285")
 	)
-	(text_box "Pertes à 35 A rms par phase (simulation thermique, Simulation/Thermal)\n   Cuivre J1 → shunt → J2 : 0.18 à 0.22 mΩ → 0.22 à 0.27 W par phase\n   Contact MR60PW : P = I² × R = 35² × 1.0 mΩ = 1.23 W (valeur max)\n   Chaleur dans la carte : 4.42 W (cuivre + shunts), 8.16 W avec les contacts\n   Broche J1 / J2 la plus chaude (phase W) : 66 °C, 99 °C avec les contacts\n   Limite MR60PW : 120 °C\n\nBatterie\n   30 A dans R9 : P = 30² × 1 mΩ = 0.9 W"
+	(text_box "Power loss at 35 A rms for each phase (thermal simulation, Simulation/Thermal)\n   Copper J1 → shunt → J2: 0.18 to 0.22 mΩ → 0.22 to 0.27 W for each phase\n   MR60PW contact: P = I² × R = 35² × 1.0 mΩ = 1.23 W (maximum value)\n   Heat in the board: 4.42 W (copper + shunts), 8.16 W with the contacts\n   Hottest J1 / J2 pin (phase W): 66 °C, 99 °C with the contacts\n   MR60PW limit: 120 °C\n\nBattery\n   30 A in R9: P = 30² × 1 mΩ = 0.9 W"
 		(exclude_from_sim no)
 		(at 270.51 125.58 0)
 		(size 102.87 22)
@@ -3676,7 +3676,7 @@
 		)
 		(uuid "ae40d5a2-d213-4bc4-9c30-21bb0a6eca56")
 	)
-	(text_box "La carte s'insère entre l'ESC et le moteur (phases U, V, W) et entre la batterie et l'ESC (ligne B).\n• J1 MR60PW : arrivée des trois phases depuis l'ESC (IN-U / IN-V / IN-W, broches 1 à 3).\n• J2 MR60PW : sortie vers le moteur. Broche 1 = OUT-W, broche 3 = OUT-U : ordre inverse de J1.\n• J3 XT60PW-F (depuis la batterie) et J5 XT60PW-M (vers l'ESC) : la ligne B (broche 2) traverse le shunt R9 ; la broche 1 (GND1) va directement de J3 à J5.\n• Entre l'entrée et la sortie de chaque ligne, le courant passe par un shunt de la page 5 (R1 / R4 / R7 / R9).\n• Broches de fixation (MH) des quatre connecteurs au GND.\n• J4 barrette 2×8 coudée (fils Dupont) vers l'hôte : +3.3V de la carte et interface série de l'AD7606C (page 4).\n• J6 JST PH 2 broches : ventilateur 5 V par IC11 (note J6 ci-dessous)."
+	(text_box "The board is installed between the ESC and the motor (phases U, V, W), and between the battery and the ESC (line B).\n• J1 MR60PW: input of the three phases from the ESC (IN-U / IN-V / IN-W, pins 1 to 3).\n• J2 MR60PW: output to the motor. Pin 1 = OUT-W, pin 3 = OUT-U: the sequence is opposite to J1.\n• J3 XT60PW-F (from the battery) and J5 XT60PW-M (to the ESC): line B (pin 2) goes through the shunt R9. Pin 1 (GND1) goes directly from J3 to J5.\n• Between the input and the output of each line, the current goes through a shunt of page 5 (R1 / R4 / R7 / R9).\n• The mounting pins (MH) of the four connectors are connected to GND.\n• J4 2×8 right-angle header (Dupont wires) to the host: +3.3V supply of the board and serial interface of the AD7606C (page 4).\n• J6 JST PH, 2 pins: 5 V fan, supplied by IC11 (refer to the J6 note below)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 20)
@@ -3699,7 +3699,7 @@
 		)
 		(uuid "c4557a01-2714-43da-b625-642e01393dfc")
 	)
-	(text_box "DESIGN NOTE · CONNECTEURS"
+	(text_box "DESIGN NOTE · CONNECTORS"
 		(exclude_from_sim no)
 		(at 270.51 66.99 0)
 		(size 102.87 6.35)
@@ -3724,7 +3724,7 @@
 		)
 		(uuid "c81d8e14-967b-4954-b209-8d150d7d723f")
 	)
-	(text_box "CONNECTEURS   ·   J1 / J2 MR60PW (PHASES)   ·   J3 / J5 XT60PW (BATTERIE)   ·   J4 HÔTE (ADC, +3.3V)   ·   J6 VENTILATEUR (+5 V)"
+	(text_box "CONNECTORS   ·   J1 / J2 MR60PW (PHASES)   ·   J3 / J5 XT60PW (BATTERY)   ·   J4 HOST (ADC, +3.3V)   ·   J6 FAN (+5 V)"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -3749,7 +3749,7 @@
 		)
 		(uuid "e67e4cee-4ca8-4d34-ad6c-f887ee8d1714")
 	)
-	(text_box "• MR60PW : 35 A max (échauffement < 85 °C), 60 A crête, 600 V DC, contact ≤ 1.0 mΩ, −20 à 120 °C, UL94 V-0, IP40, 100 cycles de connexion.\n• XT60PW : 30 A en continu, 2 broches + 2 broches de fixation.\n• NT1 (net tie) relie GND1 (broche 1, de J3 à J5) au GND de la carte en un seul point : le retour batterie reste sur son cuivre et ne traverse pas le plan de masse analogique.\n• La tension de chaque ligne est mesurée côté sortie (J2 / J5), après le shunt.\n• Le README dit encore « broche 1 non connectée » pour J3 / J5 : le schéma la relie à GND1."
+	(text_box "• MR60PW: 35 A max (temperature increase < 85 °C), 60 A peak, 600 V DC, contact ≤ 1.0 mΩ, −20 to 120 °C, UL94 V-0, IP40, 100 mating cycles.\n• XT60PW: 30 A continuous, 2 pins + 2 mounting pins.\n• NT1 (net tie) connects GND1 (pin 1, from J3 to J5) to the board GND at one point only. Thus the battery return current stays on its copper and does not go through the analog ground plane.\n• The board measures the voltage of each line on the output side (J2 / J5), after the shunt.\n• The README gives \"pin 1 not connected\" for J3 / J5. This is incorrect: the schematic connects this pin to GND1."
 		(exclude_from_sim no)
 		(at 270.51 73.34 0)
 		(size 102.87 22)
@@ -3772,9 +3772,9 @@
 		)
 		(uuid "fc08b174-7ac7-4c37-a88a-58bbc1d5bf5a")
 	)
-	(text_box "DESIGN NOTE · J6 VENTILATEUR"
+	(text_box "DESIGN NOTE · J6 FAN"
 		(exclude_from_sim no)
-		(at 270.51 200.66 0)
+		(at 270.51 191.66 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -3797,10 +3797,10 @@
 		)
 		(uuid "d85a08b3-c373-4cc3-be5a-26906b1916cb")
 	)
-	(text_box "J6 : JST PH 2 broches au pas de 2.0 mm (B2B-PH-K-S), vertical traversant : 1 +5V_FAN · 2 GND. Ventilateur 5 V à 2 fils, toujours alimenté avec la carte.\n• Source : IC11 TPS7A2550 (régulateur linéaire 5.0 V, 300 mA) pris sur le +6V du boost (page 6). Pas de convertisseur en plus, et le moteur ne charge ni +5VA ni +2.5VA : ses à-coups sur +6V passent par les LT3045-1 et les LTC6655, qui les rejettent.\n• EN relié à IN (toujours en marche). NC et pastille thermique à GND ; PG (collecteur ouvert) non utilisé, laissé en l'air (permis par TI). C43 1 µF au plus près de IN, C44 10 µF sur OUT (TI : 1 µF effectif minimum).\n• Budget pour un ventilateur de 0.1 A : chute de IC11 120 mV typ. / 180 mV max à 150 mA, marge ≈ 0.8 V sous 5.98 V. IC11 dissipe (5.98 − 5.0) × 0.1 ≈ 0.1 W, +7 K (RθJA 73 °C/W). Limite de courant 325 mA min.\n• Côté hôte : +0.1 A sur +6V ≈ +0.21 A sur le +3.3V de J4 broche 1 (boost supposé à 85 %), soit ≈ 0.35 A au total. Choisir un ventilateur ≤ 0.1 A.\n• Implantation : J6 en haut de la carte, entre les deux rangées de vias de bord, là où L3 est en GND (les plans +2.5VA / +5VA ne sont pas troués). IC11, C43 et C44 sous les LED, à droite de IC8 ; piste +5V_FAN de 0.4 mm sur L1, le long des LED.\n• Polarité : broche 1 = + (côté de l'étiquette FAN 5V). Les câbles JST PH du commerce n'ont pas tous le fil rouge au même endroit : vérifier avant de brancher."
+	(text_box "J6: JST PH, 2 pins, 2.0 mm pitch (B2B-PH-K-S), vertical, through-hole: 1 +5V_FAN · 2 GND. J6 is for a 2-wire 5 V fan. The fan always has power when the board has power.\n• Source: IC11 TPS7A2550 (linear regulator, 5.0 V, 300 mA) on the +6V of the boost converter (page 6). There is no other converter, and the fan motor does not load +5VA or +2.5VA. The LT3045-1 and LTC6655 devices reject the fan load steps on +6V.\n• EN is connected to IN (IC11 is always on). NC and the thermal pad are connected to GND. PG (open collector) is not used and is open (permitted by TI). C43 1 µF is as near as possible to IN. C44 10 µF is on OUT (TI: 1 µF effective minimum).\n• Budget for a 0.1 A fan: the IC11 dropout is 120 mV typ. / 180 mV max at 150 mA. The margin is ≈ 0.8 V below 5.98 V. IC11 dissipates (5.98 − 5.0) × 0.1 ≈ 0.1 W, +7 K (RθJA 73 °C/W). The current limit is 325 mA min.\n• Host side: +0.1 A on +6V ≈ +0.21 A on the +3.3V of J4 pin 1 (boost efficiency 85 %, estimate). The total is ≈ 0.35 A. Use a fan of ≤ 0.1 A.\n• Layout: J6 is at the top of the board, between the two rows of edge vias, where L3 is GND (no holes in the +2.5VA / +5VA planes). IC11, C43 and C44 are below the LEDs, at the right of IC8. The +5V_FAN track is 0.4 mm wide on L1, along the LEDs.\n• Polarity: pin 1 = + (on the side of the FAN 5V label).\nCAUTION: Examine the JST PH cable before you connect it. Cables from different manufacturers do not all have the red wire on the same pin."
 		(exclude_from_sim no)
-		(at 270.51 207.01 0)
-		(size 102.87 34.29)
+		(at 270.51 198.01 0)
+		(size 102.87 37)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)

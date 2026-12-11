@@ -633,7 +633,7 @@
 		)
 		(uuid "0733990f-1fcc-5243-b4e5-8e6319e94012")
 	)
-	(text "IC5 LT8362 boost  +3.3V -> +6V, 2 MHz\nIC7 LTC6655-5 + IC8 LT3045-1 -> +5VA\nIC3 LTC6655-2.5 + IC9 LT3045-1 -> +2.5VA\nEach reference drives its LDO SET pin\nL1 2.2 µH, Schottky D2 PMEG2020EH"
+	(text "IC5 LT8362 boost  +3.3V -> +6V, 2 MHz\nIC7 LTC6655-5 + IC8 LT3045-1 -> +5VA\nIC3 LTC6655-2.5 + IC9 LT3045-1 -> +2.5VA\nEach reference controls the SET pin of its LDO\nL1 2.2 µH, Schottky D2 PMEG2020EH"
 		(exclude_from_sim no)
 		(at 129.54 153.67 0)
 		(effects
@@ -1259,7 +1259,7 @@
 		)
 		(uuid "ec79d342-8485-52b5-b2b8-68bd692e0594")
 	)
-	(text "J1  MR60PW, from the ESC: IN-U / V / W\nJ2  MR60PW, to the motor: OUT-U / V / W\nJ3  XT60PW-F, from the battery: IN-B\nJ5  XT60PW-M, to the ESC: OUT-B\n35 A per phase, 30 A for the battery\nMounting pins tied to GND"
+	(text "J1  MR60PW, from the ESC: IN-U / V / W\nJ2  MR60PW, to the motor: OUT-U / V / W\nJ3  XT60PW-F, from the battery: IN-B\nJ5  XT60PW-M, to the ESC: OUT-B\n35 A for each phase, 30 A for the battery\nMounting pins connected to GND"
 		(exclude_from_sim no)
 		(at 29.21 85.09 0)
 		(effects

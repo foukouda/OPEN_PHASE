@@ -843,7 +843,7 @@
 		)
 		(uuid "10d52d15-b687-4d40-a638-21a4bedb898a")
 	)
-	(text "gris : simulation brute"
+	(text "gray: simulation, no filter"
 		(exclude_from_sim no)
 		(at 56.3882 150.52 0)
 		(effects
@@ -882,7 +882,7 @@
 		)
 		(uuid "133e3865-3654-4bec-9198-52f4bf9ce50a")
 	)
-	(text "0.1 % : 71 ms"
+	(text "0.1 %: 71 ms"
 		(exclude_from_sim no)
 		(at 337.336 52.26 0)
 		(effects
@@ -923,7 +923,7 @@
 		)
 		(uuid "193ec9fc-541e-4b93-9207-8b6541c0bb91")
 	)
-	(text "attente ≥ 100 ms"
+	(text "wait ≥ 100 ms"
 		(exclude_from_sim no)
 		(at 67.802 273.25 0)
 		(effects
@@ -936,7 +936,7 @@
 		)
 		(uuid "1a758fc9-bbec-40e0-862d-c224eebb0caf")
 	)
-	(text "même constante de temps"
+	(text "same time constant"
 		(exclude_from_sim no)
 		(at 80.2776 266.667 0)
 		(effects
@@ -977,7 +977,7 @@
 		)
 		(uuid "1d1e2b0b-b804-4946-bf69-884fa130cfa5")
 	)
-	(text "0.80 mV crête-à-crête (bande 20 MHz), charge 68 mA"
+	(text "0.80 mV peak-to-peak (20 MHz bandwidth), load 68 mA"
 		(exclude_from_sim no)
 		(at 56.3882 119.86 0)
 		(effects
@@ -1160,7 +1160,7 @@
 		)
 		(uuid "34cf9044-bdd2-4ebd-a931-227f6a432991")
 	)
-	(text "90 % à 0.88 ms"
+	(text "90 % at 0.88 ms"
 		(exclude_from_sim no)
 		(at 67.802 253.5 0)
 		(effects
@@ -1186,7 +1186,7 @@
 		)
 		(uuid "3a32eb35-0919-4f48-9725-25639ca8e715")
 	)
-	(text "Isat L1 (−10 %) : 4.6 A"
+	(text "Isat L1 (−10 %): 4.6 A"
 		(exclude_from_sim no)
 		(at 166.878 51.19 0)
 		(effects
@@ -1199,7 +1199,7 @@
 		)
 		(uuid "3be5839a-63b7-4f1f-a4bb-bfc4b2a4f80e")
 	)
-	(text "NIVEAU"
+	(text "LEVEL"
 		(exclude_from_sim no)
 		(at 154.72 176.24 0)
 		(effects
@@ -1269,7 +1269,7 @@
 		)
 		(uuid "448ed538-22fa-4d6f-b68b-04a9bc7bb423")
 	)
-	(text "TEMPS (après application du +3.3V)"
+	(text "TIME (after +3.3V is applied)"
 		(exclude_from_sim no)
 		(at 182.72 176.24 0)
 		(effects
@@ -1283,7 +1283,7 @@
 		)
 		(uuid "455a4128-3c00-4758-8d36-bf060f066169")
 	)
-	(text "fenêtre REFIN de l'AD7606C : 2.495 – 2.505 V"
+	(text "AD7606C REFIN window: 2.495 – 2.505 V"
 		(exclude_from_sim no)
 		(at 277.97 123.384 0)
 		(effects
@@ -1337,7 +1337,7 @@
 		)
 		(uuid "49e84590-8302-444a-88c3-6355d031f9a6")
 	)
-	(text "Temps [ms]"
+	(text "Time [ms]"
 		(exclude_from_sim no)
 		(at 248.62 102.36 0)
 		(effects
@@ -1402,7 +1402,7 @@
 		)
 		(uuid "50e07d3b-de8b-4197-9f15-96809a7dc599")
 	)
-	(text "Hôte"
+	(text "Host"
 		(exclude_from_sim no)
 		(at 61.72 274.55 0)
 		(effects
@@ -1509,7 +1509,7 @@
 		)
 		(uuid "605a6e99-c5d2-4aa4-b5aa-58a26e024dd8")
 	)
-	(text "crête"
+	(text "peak"
 		(exclude_from_sim no)
 		(at 249.064 93.2898 0)
 		(effects
@@ -1524,7 +1524,7 @@
 		)
 		(uuid "6100d8a7-3da2-496f-9e2d-35bddf448667")
 	)
-	(text "90 % après 0.88 ms"
+	(text "90 % after 0.88 ms"
 		(exclude_from_sim no)
 		(at 182.72 189.24 0)
 		(effects
@@ -1576,7 +1576,7 @@
 		)
 		(uuid "6d213dc8-fa25-42e6-8564-81f8b5e46a74")
 	)
-	(text "+5VA : 77 dB à 2 MHz"
+	(text "+5VA: 77 dB at 2 MHz"
 		(exclude_from_sim no)
 		(at 166.878 119.86 0)
 		(effects
@@ -1668,7 +1668,7 @@
 		)
 		(uuid "7a7aeed2-8b7c-4d39-a0f0-e31957abeb06")
 	)
-	(text "Temps [ms]"
+	(text "Time [ms]"
 		(exclude_from_sim no)
 		(at 360.38 159.04 0)
 		(effects
@@ -1748,7 +1748,7 @@
 		)
 		(uuid "8156c30a-bbd2-4508-bbfc-8d40ff302e6a")
 	)
-	(text "1 % après 48 ms, 0.1 % après 71 ms (τ = 9.8 ms)"
+	(text "1 % after 48 ms, 0.1 % after 71 ms (τ = 9.8 ms)"
 		(exclude_from_sim no)
 		(at 182.72 195.74 0)
 		(effects
@@ -1813,7 +1813,7 @@
 		)
 		(uuid "87385c18-c0ff-4385-ae39-49e234eca8c9")
 	)
-	(text "+6V à 90 % : 0.88 ms"
+	(text "+6V at 90 %: 0.88 ms"
 		(exclude_from_sim no)
 		(at 79.9782 52.26 0)
 		(effects
@@ -1891,7 +1891,7 @@
 		)
 		(uuid "9cf93bbe-d256-4faa-bff3-aaa345cf786e")
 	)
-	(text "Hôte, par J4 (page 7)"
+	(text "Host, through J4 (page 7)"
 		(exclude_from_sim no)
 		(at 68.72 182.74 0)
 		(effects
@@ -1904,7 +1904,7 @@
 		)
 		(uuid "9d0dfb46-9a61-4e3b-8263-03870d139c26")
 	)
-	(text "Temps [ms]"
+	(text "Time [ms]"
 		(exclude_from_sim no)
 		(at 360.38 102.36 0)
 		(effects
@@ -1982,7 +1982,7 @@
 		)
 		(uuid "a6653730-ad8b-4282-b8a5-a3db0cd2a400")
 	)
-	(text "Fréquence [Hz]"
+	(text "Frequency [Hz]"
 		(exclude_from_sim no)
 		(at 248.62 159.04 0)
 		(effects
@@ -2025,7 +2025,7 @@
 		)
 		(uuid "ad6c641c-252f-4397-86f7-b5468b88fc15")
 	)
-	(text "pic d'appel 3.03 A à 58 µs"
+	(text "inrush peak 3.03 A at 58 µs"
 		(exclude_from_sim no)
 		(at 170.165 68.5873 0)
 		(effects
@@ -2064,7 +2064,7 @@
 		)
 		(uuid "b406b5a1-4c29-4a5d-b11f-877db000716c")
 	)
-	(text "NOM"
+	(text "NAME"
 		(exclude_from_sim no)
 		(at 46.72 176.24 0)
 		(effects
@@ -2104,7 +2104,7 @@
 		)
 		(uuid "be081986-5dc4-4126-8b51-66402ec27f3c")
 	)
-	(text "1 % : 48 ms, 0.1 % : 71 ms"
+	(text "1 %: 48 ms, 0.1 %: 71 ms"
 		(exclude_from_sim no)
 		(at 80.2776 260.083 0)
 		(effects
@@ -2263,7 +2263,7 @@
 		)
 		(uuid "cebf8df2-8708-4ad4-a6a3-e4038f691731")
 	)
-	(text "+2.5VA : 94 dB à 2 MHz"
+	(text "+2.5VA: 94 dB at 2 MHz"
 		(exclude_from_sim no)
 		(at 166.878 123.51 0)
 		(effects
@@ -2406,7 +2406,7 @@
 		)
 		(uuid "dd9851e8-2640-454f-8925-db521ac5383a")
 	)
-	(text "RESET (1re conversion à 2 s)"
+	(text "RESET (1st conversion at 2 s)"
 		(exclude_from_sim no)
 		(at 129.248 252.45 0)
 		(effects
@@ -2485,7 +2485,7 @@
 		)
 		(uuid "e56098e2-deea-41aa-a489-d1c3b9bcc7ed")
 	)
-	(text "même constante de temps que +5VA"
+	(text "same time constant as +5VA"
 		(exclude_from_sim no)
 		(at 182.72 202.24 0)
 		(effects
@@ -2498,7 +2498,7 @@
 		)
 		(uuid "e5a96f5f-3d73-435a-82f6-0705d6a37a6e")
 	)
-	(text "Temps [µs]"
+	(text "Time [µs]"
 		(exclude_from_sim no)
 		(at 138.13 159.04 0)
 		(effects
@@ -2511,7 +2511,7 @@
 		)
 		(uuid "e605679a-5eeb-406b-bdfe-101dddc42874")
 	)
-	(text "1 % : 48 ms"
+	(text "1 %: 48 ms"
 		(exclude_from_sim no)
 		(at 317.451 52.26 0)
 		(effects
@@ -2524,7 +2524,7 @@
 		)
 		(uuid "e634246e-c4d1-4923-a965-a0157ea1d047")
 	)
-	(text "Temps [ms]"
+	(text "Time [ms]"
 		(exclude_from_sim no)
 		(at 138.13 102.36 0)
 		(effects
@@ -2695,7 +2695,7 @@
 		)
 		(uuid "fb210953-465e-4e32-b091-a851894f8403")
 	)
-	(text_box "1. Appliquer le +3.3V : le boost démarre seul (EN/UVLO = VIN).\n2. Attendre ≥ 100 ms : rails à 0.1 %, pas de Power-Good.\n3. Reset complet de l'AD7606C : RESET haut ≥ 3.2 µs. Première conversion 2 s au plus tôt après la mise sous tension (datasheet, Table 3).\n4. Mode logiciel (câblé) : CONFIG 0x02 = 0x10 (4 lignes DOUT), plages ±5 V différentielles (0x03–0x06 = 0x88), suréchantillonnage.\n5. Mesurer le zéro des 4 courants à courant nul (offset 15 mV, Design review 5), puis lancer CONVST."
+	(text_box "1. Apply +3.3V. The boost converter starts automatically (EN/UVLO = VIN).\n2. Wait ≥ 100 ms until the rails are in 0.1 %. There is no Power-Good signal.\n3. Do a full reset of the AD7606C: set RESET high for ≥ 3.2 µs. Start the first conversion minimum 2 s after power-up (datasheet, Table 3).\n4. The board hardware selects the software mode. Write CONFIG 0x02 = 0x10 (4 DOUT lines), the ±5 V differential ranges (0x03–0x06 = 0x88) and the oversampling.\n5. With zero current, measure the zero of the 4 current channels (offset 15 mV, Design review 5). Then start CONVST."
 		(exclude_from_sim no)
 		(at 156.21 249.35 0)
 		(size 62.23 35.65)
@@ -2718,7 +2718,7 @@
 		)
 		(uuid "036f11d6-3e29-45f9-a7b7-d5463d55195f")
 	)
-	(text_box "CHRONOLOGIE DU DÉMARRAGE (ÉCHELLE LOG)"
+	(text_box "START-UP TIMELINE (LOG SCALE)"
 		(exclude_from_sim no)
 		(at 45.72 243 0)
 		(size 105.41 6.35)
@@ -2768,7 +2768,7 @@
 		)
 		(uuid "1bfb0e4a-25fe-47fa-bbc0-35e77204733d")
 	)
-	(text_box "R12 = 24.9 kΩ : 100 µA × 24.9 kΩ = 2.49 V, +2.5VA = 2.4996 V, dans la fenêtre 2.495–2.505 V de l'AD7606C. L'ancienne valeur 49.9 kΩ donnait 2.549 V (corrigé, README Design review)."
+	(text_box "R12 = 24.9 kΩ: 100 µA × 24.9 kΩ = 2.49 V, +2.5VA = 2.4996 V. This value is in the 2.495–2.505 V window of the AD7606C. The initial value 49.9 kΩ gave 2.549 V (corrected, README Design review)."
 		(exclude_from_sim no)
 		(at 128.27 214.63 0)
 		(size 80.01 25.4)
@@ -2791,7 +2791,7 @@
 		)
 		(uuid "1fb3f606-3f98-471b-a577-752b97fd94ef")
 	)
-	(text_box "RIPPLE SUR +6V EN RÉGIME ÉTABLI   ·   SIMULATION 03"
+	(text_box "RIPPLE ON +6V IN STEADY STATE   ·   SIMULATION 03"
 		(exclude_from_sim no)
 		(at 45.72 108.59 0)
 		(size 105.41 6.35)
@@ -2816,7 +2816,7 @@
 		)
 		(uuid "20732163-ae91-44da-b206-aef487f6acae")
 	)
-	(text_box "Pas de signal Power-Good (PGFB relié à IN) : attendre au moins 100 ms après la mise sous tension avant le reset de l'AD7606C, puis jusqu'à 2 s pour la première conversion (datasheet, Table 3). Le fast start-up des LT3045-1 est désactivé par le même branchement."
+	(text_box "There is no Power-Good signal (PGFB is connected to IN). Wait minimum 100 ms after power-up before the AD7606C reset. Then wait up to 2 s before the first conversion (datasheet, Table 3). The same connection also stops the fast start-up function of the LT3045-1."
 		(exclude_from_sim no)
 		(at 210.82 214.63 0)
 		(size 80.01 25.4)
@@ -2839,7 +2839,7 @@
 		)
 		(uuid "3aa2af5c-1623-472d-8564-82bda9ef8eb0")
 	)
-	(text_box "+2.5VA DANS LA FENÊTRE DE L'AD7606C   ·   SIM 02"
+	(text_box "+2.5VA IN THE AD7606C WINDOW   ·   SIM 02"
 		(exclude_from_sim no)
 		(at 267.97 108.59 0)
 		(size 105.41 6.35)
@@ -2864,7 +2864,7 @@
 		)
 		(uuid "424ad303-ee77-4562-92c5-97553563a941")
 	)
-	(text_box "CALCULS & BUDGET"
+	(text_box "CALCULATIONS & BUDGET"
 		(exclude_from_sim no)
 		(at 293.37 208.28 0)
 		(size 80.01 6.35)
@@ -2889,7 +2889,7 @@
 		)
 		(uuid "53cc5504-6696-47ce-946f-abe2d191743e")
 	)
-	(text_box "COURANT DANS L1 AU DÉMARRAGE   ·   SIMULATION 01"
+	(text_box "L1 CURRENT AT START-UP   ·   SIMULATION 01"
 		(exclude_from_sim no)
 		(at 156.21 41.91 0)
 		(size 105.41 6.35)
@@ -2914,7 +2914,7 @@
 		)
 		(uuid "59949dce-0648-4f3c-b5fc-f94218c783e6")
 	)
-	(text_box "DESIGN NOTE · DÉMARRAGE"
+	(text_box "DESIGN NOTE · START-UP"
 		(exclude_from_sim no)
 		(at 210.82 208.28 0)
 		(size 80.01 6.35)
@@ -2962,7 +2962,7 @@
 		)
 		(uuid "80f76b8d-52cb-49fe-9647-9cd8137cf5f3")
 	)
-	(text_box "DESIGN NOTE · +2.5VA ET R12"
+	(text_box "DESIGN NOTE · +2.5VA AND R12"
 		(exclude_from_sim no)
 		(at 128.27 208.28 0)
 		(size 80.01 6.35)
@@ -3012,7 +3012,7 @@
 		)
 		(uuid "912356db-c3a7-4a67-bedf-cd7f564f8407")
 	)
-	(text_box "Ordre et temps d'établissement des rails après l'arrivée du +3.3V (simulations LTspice 01 à 04).\nLe boost monte en premier : +6V à 90 % en 0.88 ms. Les références et les LDO suivent avec la constante de temps du filtre SET (9.8 ms) : +5VA et +2.5VA arrivent ensemble, à 0.1 % après 71 ms.\nAucun signal Power-Good : c'est l'hôte qui doit attendre."
+	(text_box "This sheet shows the sequence and the settling time of the rails after +3.3V comes on (LTspice simulations 01 to 04).\nThe boost converter starts first: +6V gets to 90 % in 0.88 ms. The references and the LDOs follow with the time constant of the SET filter (9.8 ms). +5VA and +2.5VA come on together and are in 0.1 % after 71 ms.\nThere is no Power-Good signal: the host must wait."
 		(exclude_from_sim no)
 		(at 45.72 214.63 0)
 		(size 80.01 25.4)
@@ -3035,7 +3035,7 @@
 		)
 		(uuid "9c0417f3-74c2-4091-b23d-617f1f59d379")
 	)
-	(text_box "RAILS ANALOGIQUES   ·   SIMULATION 02"
+	(text_box "ANALOG RAILS   ·   SIMULATION 02"
 		(exclude_from_sim no)
 		(at 267.97 41.91 0)
 		(size 105.41 6.35)
@@ -3060,7 +3060,7 @@
 		)
 		(uuid "9c3b0c27-61bb-4973-896a-86fb533925c7")
 	)
-	(text_box "• LT8362 : EN/UVLO = VIN, démarre à 1.68 V sur EN (VIN ≥ 2.8 V), s'arrête sous 1.6 V.\n• LT3045-1 : EN/UV = +6V, actif au-dessus de 1.24 V (hystérésis 130 mV).\n• LTC6655-5 : VIN ≥ VOUT + 0.5 V = 5.5 V pour ±0.1 % sous ±5 mA : +5VA n'est juste qu'avec +6V > 5.5 V.\n• LTC6655-2.5 : VIN ≥ 3.0 V.\n• LT3045-1 : dropout 260 mV typ. à 500 mA."
+	(text_box "• LT8362: EN/UVLO = VIN. It starts at 1.68 V on EN (VIN ≥ 2.8 V) and stops below 1.6 V.\n• LT3045-1: EN/UV = +6V. It starts above 1.24 V (hysteresis 130 mV).\n• LTC6655-5: VIN ≥ VOUT + 0.5 V = 5.5 V for ±0.1 % at ±5 mA. +5VA is correct only when +6V > 5.5 V.\n• LTC6655-2.5: VIN ≥ 3.0 V.\n• LT3045-1: dropout 260 mV typ. at 500 mA."
 		(exclude_from_sim no)
 		(at 312.42 171.45 0)
 		(size 60.96 33)
@@ -3083,7 +3083,7 @@
 		)
 		(uuid "add48712-1201-4ef1-9aac-3ade94dca71d")
 	)
-	(text_box "SÉQUENCE DES RAILS (APRÈS APPLICATION DU +3.3V)"
+	(text_box "RAIL SEQUENCE (AFTER +3.3V IS APPLIED)"
 		(exclude_from_sim no)
 		(at 45.72 165.1 0)
 		(size 262 6.35)
@@ -3108,7 +3108,7 @@
 		)
 		(uuid "b783f1ff-9021-42b6-9603-8e4d392b65dd")
 	)
-	(text_box "PSRR +6V → RAILS ANALOGIQUES   ·   SIMULATION 04"
+	(text_box "PSRR +6V → ANALOG RAILS   ·   SIMULATION 04"
 		(exclude_from_sim no)
 		(at 156.21 108.59 0)
 		(size 105.41 6.35)
@@ -3133,7 +3133,7 @@
 		)
 		(uuid "cc032f19-86c0-4415-a4f6-2dc866b2a44e")
 	)
-	(text_box "SÉQUENCE CÔTÉ HÔTE (RECOMMANDÉE)"
+	(text_box "HOST SEQUENCE (RECOMMENDED)"
 		(exclude_from_sim no)
 		(at 156.21 243 0)
 		(size 62.23 6.35)
@@ -3158,7 +3158,7 @@
 		)
 		(uuid "d0d8af60-d3bb-4b69-b2a4-2eb751b78971")
 	)
-	(text_box "Boost : soft-start C24 = 10 nF chargé à 2 µA, +6V à 90 % en 0.88 ms\nRails : τ = (R8 // R14) × C13 = 980 Ω × 10 µF = 9.8 ms\n   1 % : ln(100) × τ = 45 ms (sim : 48 ms) ; 0.1 % : ln(1000) × τ = 68 ms (sim : 71 ms)\nAppel : 3.03 A crête dans L1 / D2 (front du +3.3V en 100 µs) < Isat 4.6 A"
+	(text_box "Boost IC5: soft-start C24 = 10 nF charged at 2 µA, +6V at 90 % in 0.88 ms\nRails: τ = (R8 // R14) × C13 = 980 Ω × 10 µF = 9.8 ms\n   1 %: ln(100) × τ = 45 ms (sim: 48 ms) · 0.1 %: ln(1000) × τ = 68 ms (sim: 71 ms)\nInrush: 3.03 A peak in L1 / D2 (+3.3V edge in 100 µs) < Isat 4.6 A"
 		(exclude_from_sim no)
 		(at 293.37 214.63 0)
 		(size 80.01 25.4)
@@ -3181,7 +3181,7 @@
 		)
 		(uuid "d40957fb-d8c2-4743-a7a9-a745cc6bb2db")
 	)
-	(text_box "DESIGN NOTE · SEUILS DE DÉMARRAGE"
+	(text_box "DESIGN NOTE · START-UP THRESHOLDS"
 		(exclude_from_sim no)
 		(at 312.42 165.1 0)
 		(size 60.96 6.35)

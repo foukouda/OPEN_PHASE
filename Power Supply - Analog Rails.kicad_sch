@@ -3121,7 +3121,7 @@
 		)
 		(uuid "5aa4aa96-68ed-4472-a578-3d4e742df1cb")
 	)
-	(text "README : Power budget"
+	(text "README: Power budget"
 		(exclude_from_sim no)
 		(at 265.43 261.62 0)
 		(effects
@@ -3192,10 +3192,10 @@
 		)
 		(uuid "d36a1e37-dc8b-4146-8f1e-241327b490ec")
 	)
-	(text_box "• Référence + LDO : la LTC6655 est précise mais ne débite que ±5 mA ; le LT3045-1 est puissant et silencieux mais son SET n'est précis qu'à ±1 %. SET piloté par la référence = les deux qualités.\n• RSET ≈ VREF / 100 µA (R14 49.9 kΩ, R12 24.9 kΩ) : les 100 µA du SET passent dans RSET, presque rien dans R8/R11. Sans RSET : +100 mV d'erreur (R12 = 49.9 kΩ donnait 2.549 V).\n• R8/R11 1 kΩ + C13/C19 10 µF : filtrent le bruit de la référence, τ = 9.8 ms (16 Hz). En contrepartie +5VA à 0.1 % après 71 ms.\n• PGFB = IN : ni Power-Good ni fast start-up → attendre ≥ 100 ms avant la 1re conversion (page Sequencing).\n• ILIM = GND : limite de courant interne. VIOC et PG ouverts : le boost reste fixe à 6 V. EN/UV = IN.\n• C8/C12 10 µF : sortie LTC6655 (2.7–100 µF exigés).\n• C14/C15 10 µF 4 bornes : sortie LT3045-1 (≥ 10 µF, ESR < 20 mΩ, ESL < 2 nH).\n• C9/C11 4.7 µF : entrée des LT3045-1 sur +6V."
+	(text_box "• Reference + LDO: the LTC6655 is accurate, but it supplies only ±5 mA. The LT3045-1 supplies a high current with low noise, but its SET pin is accurate only to ±1 %. When the reference controls SET, the rail gets the two qualities.\n• RSET ≈ VREF / 100 µA (R14 49.9 kΩ, R12 24.9 kΩ): the 100 µA SET current flows through RSET, and almost no current flows through R8/R11. Without RSET: +100 mV error (R12 = 49.9 kΩ gave 2.549 V).\n• R8/R11 1 kΩ + C13/C19 10 µF: a filter for the noise of the reference, τ = 9.8 ms (16 Hz). But +5VA gets to 0.1 % only after 71 ms.\n• PGFB = IN: no Power-Good and no fast start-up → wait ≥ 100 ms before the 1st conversion (Sequencing page).\n• ILIM = GND: internal current limit. VIOC and PG are open: the boost converter output stays at 6 V. EN/UV = IN.\n• C8/C12 10 µF: LTC6655 output (2.7–100 µF necessary).\n• C14/C15 10 µF, 4-terminal: LT3045-1 output (≥ 10 µF, ESR < 20 mΩ, ESL < 2 nH).\n• C9/C11 4.7 µF: LT3045-1 inputs on +6V."
 		(exclude_from_sim no)
-		(at 270.51 114.46 0)
-		(size 102.87 28.5)
+		(at 270.51 117.46 0)
+		(size 102.87 26.5)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -3215,10 +3215,10 @@
 		)
 		(uuid "079c1848-de68-4f64-ac9a-d0ecf3fbe27b")
 	)
-	(text_box "Boost IC5\n   VOUT = 1.6 V × (1 + R5/R6) = 1.6 × (1 + 1 MΩ / 365 kΩ) = 5.98 V\n   D = (VOUT + VD − VIN) / (VOUT + VD) ≈ 0.48   (VD ≈ 0.35 V)\n   ΔIL = VIN × D / (L × fSW) = 3.3 × 0.48 / (2.2 µH × 2 MHz) ≈ 0.36 A\n   À 68 mA le boost est en conduction discontinue (sim 03)\n   Démarrage : ISS = 2 µA dans C24 = 10 nF → +6V à 90 % en 0.88 ms\n\nRails analogiques\n   VSET = ISET × RSET : 100 µA × 49.9 kΩ = 4.99 V ; 100 µA × 24.9 kΩ = 2.49 V\n   VOUT = (VREF / R8 + ISET) / (1/R8 + 1/R14) = 4.9998 V ; 2.4996 V\n   τ = (R8 // R14) × C13 = 980 Ω × 10 µF = 9.8 ms\n   Marge : 6 V − 5 V = 1 V > 0.5 V (LTC6655) et > 260 mV (LT3045-1 à 500 mA)\n   Pertes IC8 : (6 − 5) V × 55 mA ≈ 55 mW\n\nBudget (1 MSPS, simulé)\n   +5VA : AD7606C 8.5–45 mA + 4 × INA241 2.5 mA = 18.5–55 mA\n   +6V : 68 mA        +3.3V : ≈ 133 mA (0.44 W)\n   Ripple : 0.81 mV p-p sur +6V → 0.11 µV p-p sur +5VA (PSRR 77 dB à 2 MHz)"
+	(text_box "Boost IC5\n   VOUT = 1.6 V × (1 + R5/R6) = 1.6 × (1 + 1 MΩ / 365 kΩ) = 5.98 V\n   D = (VOUT + VD − VIN) / (VOUT + VD) ≈ 0.48   (VD ≈ 0.35 V)\n   ΔIL = VIN × D / (L × fSW) = 3.3 × 0.48 / (2.2 µH × 2 MHz) ≈ 0.36 A\n   At 68 mA, the boost converter is in discontinuous conduction mode (sim 03)\n   Start-up: ISS = 2 µA in C24 = 10 nF → +6V at 90 % in 0.88 ms\n\nAnalog rails\n   VSET = ISET × RSET: 100 µA × 49.9 kΩ = 4.99 V · 100 µA × 24.9 kΩ = 2.49 V\n   VOUT = (VREF / R8 + ISET) / (1/R8 + 1/R14) = 4.9998 V · 2.4996 V\n   τ = (R8 // R14) × C13 = 980 Ω × 10 µF = 9.8 ms\n   Margin: 6 V − 5 V = 1 V > 0.5 V (LTC6655) and > 260 mV (LT3045-1 at 500 mA)\n   IC8 power loss: (6 − 5) V × 55 mA ≈ 55 mW\n\nBudget (1 MSPS, simulated)\n   +5VA: AD7606C 8.5–45 mA + 4 × INA241 2.5 mA = 18.5–55 mA\n   +6V: 68 mA        +3.3V: ≈ 133 mA (0.44 W)\n   Ripple: 0.81 mV p-p on +6V → 0.11 µV p-p on +5VA (PSRR 77 dB at 2 MHz)"
 		(exclude_from_sim no)
-		(at 270.51 182.2 0)
-		(size 102.87 51)
+		(at 270.51 196.2 0)
+		(size 102.87 41)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -3261,10 +3261,10 @@
 		)
 		(uuid "0996ea89-ccd8-4236-b901-34a814316fa4")
 	)
-	(text_box "Boost : boucle SW → D2 → C30 → GND → pad de IC5 la plus courte possible ; peu de cuivre sur le nœud SW (L1/D2). Pad exposé de IC5 au plan GND avec vias. Masse puissance (C22, C30) côté EN/UVLO et SW, masse signal (R2, C24, R6, C26) côté VC et FBX. C22/C23 collés à VIN, C27 à INTVCC. R5/R6/C28 près de FBX, R5 prend le 6 V sur C30. Ni via ni piste sous L1 (datasheet Würth).\nLDO / références : pads exposés des LT3045-1 au GND avec vias. OUTS en Kelvin sur C14/C15 et la charge ; masses de C13/C19 et de C14/C15 reliées ensemble ; masse de R14/R12 côté charge. VOUT_S de la LTC6655 absorbe 2 mA : piste courte et large vers C8/C12 (0.1 Ω = 200 µV d'erreur). LTC6655 loin des trous de fixation, des connecteurs et des sources de chaleur : la contrainte mécanique déplace VOUT (hystérésis 30 ppm). Boost loin des entrées INA241 / AD7606C et des nœuds SET."
+	(text_box "Boost converter:\n• Make the loop SW → D2 → C30 → GND → IC5 pad as short as possible. Use a minimum of copper on the SW node (L1/D2).\n• Connect the IC5 exposed pad to the GND plane with vias.\n• Put the power ground (C22, C30) on the EN/UVLO and SW side. Put the signal ground (R2, C24, R6, C26) on the VC and FBX side.\n• Put C22/C23 directly at VIN, and C27 directly at INTVCC. Put R5/R6/C28 near FBX. R5 senses the 6 V at C30.\n• Do not put vias or tracks below L1 (Würth datasheet).\nLDOs / references:\n• Connect the exposed pads of the LT3045-1 to GND with vias.\n• Make a Kelvin connection from OUTS to C14/C15 and the load. Connect the grounds of C13/C19 and C14/C15 together. Connect the R14/R12 ground on the load side.\n• VOUT_S of the LTC6655 absorbs 2 mA. Use a short, wide track to C8/C12 (0.1 Ω = 200 µV error).\n• Keep the LTC6655 away from the mounting holes, the connectors and the heat sources. Mechanical stress changes VOUT (hysteresis 30 ppm).\n• Keep the boost converter away from the INA241 / AD7606C inputs and the SET nodes."
 		(exclude_from_sim no)
-		(at 270.51 150.58 0)
-		(size 102.87 24)
+		(at 270.51 151.58 0)
+		(size 102.87 37)
 		(margins 1.4525 1.4525 1.4525 1.4525)
 		(stroke
 			(width -0.0001)
@@ -3357,7 +3357,7 @@
 		)
 		(uuid "356b290a-ba52-4ee7-aee1-46bfc76217c8")
 	)
-	(text_box "+2.5VA PRÉCISION   ·   IC3 LTC6655-2.5 + IC9 LT3045-1"
+	(text_box "+2.5VA PRECISION   ·   IC3 LTC6655-2.5 + IC9 LT3045-1"
 		(exclude_from_sim no)
 		(at 156.21 130.81 0)
 		(size 110.49 6.35)
@@ -3384,7 +3384,7 @@
 	)
 	(text_box "LAYOUT NOTE"
 		(exclude_from_sim no)
-		(at 270.51 144.23 0)
+		(at 270.51 145.23 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -3432,9 +3432,9 @@
 		)
 		(uuid "7f3d7071-86d3-41d1-8738-ca7a01f24eca")
 	)
-	(text_box "CALCULS & BUDGET"
+	(text_box "CALCULATIONS & BUDGET"
 		(exclude_from_sim no)
-		(at 270.51 175.85 0)
+		(at 270.51 189.85 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -3482,7 +3482,7 @@
 		)
 		(uuid "9b005f28-9991-4ee8-aa2c-4262115ee700")
 	)
-	(text_box "Pastilles de test CMS Ø1,5 mm (TestPoint_Pad_D1.5mm), face avant, hors BOM. Une par rail, à la sortie de son régulateur. Pas de TP sur le nœud SW du boost."
+	(text_box "The test points are SMD pads Ø1.5 mm (TestPoint_Pad_D1.5mm) on the front side. They are not in the BOM. There is one test point for each rail, at the output of its regulator. There is no test point on the SW node of the boost converter."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)
@@ -3505,10 +3505,10 @@
 		)
 		(uuid "a86de27d-c51c-4ff2-bed9-3e52e4327cf4")
 	)
-	(text_box "• EN/UVLO = VIN : démarre seul avec le +3.3V (seuil 1.68 V), pas de séquencement.\n• SYNC/MODE en l'air = Pulse-skip : à faible charge les impulsions sautées restent calées sur l'horloge 2 MHz, le bruit reste à 2 MHz et ses harmoniques, loin de la bande de mesure. En Burst (GND) la cadence des paquets dépend de la charge et peut tomber dans la bande.\n• RT : R2 = 20 kΩ → 2 MHz, au-dessus du PWM ESC (24 kHz) et de la bande des voies (17.5 kHz) ; petite self.\n• FBX : R5 1 MΩ / R6 365 kΩ → 5.98 V. C28 4.7 pF C0G sur R5 = avance de phase (app. type datasheet).\n• VC : R3 36.5 kΩ + C26 1 nF, compensation.\n• SS : C24 10 nF (2 µA) → +6V à 90 % en 0.88 ms, courant d'appel limité.\n• BIAS = GND (sert seulement si 4.4 V ≤ BIAS ≤ VIN). INTVCC : C27 1 µF.\n• L1 2.2 µH WE-MAPI 4030 : Isat 4.6 A > limite du switch 3.1 A max.\n• D2 PMEG2020EH : Schottky 20 V / 2 A.\n• Entrée C22 4.7 µF + C23 100 nF, sortie C30 22 µF X7R 1206."
+	(text_box "• EN/UVLO = VIN: the boost converter starts automatically with +3.3V (threshold 1.68 V). No sequence control is necessary.\n• SYNC/MODE open = Pulse-skip mode: at low load, the missing pulses stay synchronized to the 2 MHz clock. Thus the noise stays at 2 MHz and its harmonics, far from the measurement band. In Burst mode (GND), the burst rate changes with the load and can fall into the band.\n• RT: R2 = 20 kΩ → 2 MHz, above the ESC PWM (24 kHz) and the channel bandwidth (17.5 kHz). Thus a small inductor is sufficient.\n• FBX: R5 1 MΩ / R6 365 kΩ → 5.98 V. C28 4.7 pF C0G on R5 = phase lead (typical application of the datasheet).\n• VC: R3 36.5 kΩ + C26 1 nF, compensation.\n• SS: C24 10 nF (2 µA) → +6V at 90 % in 0.88 ms. The inrush current stays low.\n• BIAS = GND (BIAS is used only if 4.4 V ≤ BIAS ≤ VIN). INTVCC: C27 1 µF.\n• L1 2.2 µH WE-MAPI 4030: Isat 4.6 A > switch current limit 3.1 A max.\n• D2 PMEG2020EH: Schottky 20 V / 2 A.\n• Input C22 4.7 µF + C23 100 nF, output C30 22 µF X7R 1206."
 		(exclude_from_sim no)
 		(at 270.51 79.34 0)
-		(size 102.87 27.5)
+		(size 102.87 30.5)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -3528,7 +3528,7 @@
 		)
 		(uuid "b0beddc4-31c0-48bc-a91c-db4ad50fb6b9")
 	)
-	(text_box "Chaîne : +3.3V (hôte) → IC5 LT8362 boost → +6V → LTC6655 + LT3045-1 → +5VA / +2.5VA\nLa carte ne reçoit que le +3.3V de l'hôte. Les INA241 et l'AD7606C demandent un +5VA propre (AVCC) et un +2.5VA précis (REFIN de l'ADC, REF des INA241 = niveau 0 A). Un LDO ne fait pas 5 V à partir de 3.3 V : on monte d'abord à 6 V.\n• IC5 LT8362 : boost 2 MHz. 6 V laisse ~1 V de marge aux LDO et aux références.\n• IC7 LTC6655-5 / IC3 LTC6655-2.5 : références ±0.025 %, 2 ppm/°C max, 0.25 ppm p-p (0.1–10 Hz). Elles fixent la valeur des rails mais ne débitent que ±5 mA.\n• IC8 / IC9 LT3045-1 : LDO 0.8 µVrms, PSRR 76 dB à 1 MHz, 500 mA. Leur SET suit la référence : le LDO est le buffer de puissance de la référence.\nSimulé (LTspice 01–04) : +5VA = 4.9998 V, +2.5VA = 2.4996 V (fenêtre AD7606C 2.495–2.505 V), ripple du boost < 0.2 µV p-p sur les rails."
+	(text_box "Chain: +3.3V (host) → IC5 LT8362 boost → +6V → LTC6655 + LT3045-1 → +5VA / +2.5VA\nThe board receives only +3.3V from the host. The INA241 and the AD7606C must have a clean +5VA (AVCC) and an accurate +2.5VA (REFIN of the ADC, REF of the INA241 = 0 A level). An LDO cannot make 5 V from 3.3 V. Thus the boost converter first increases the voltage to 6 V.\n• IC5 LT8362: 2 MHz boost converter. 6 V gives ~1 V of margin to the LDOs and the references.\n• IC7 LTC6655-5 / IC3 LTC6655-2.5: references ±0.025 %, 2 ppm/°C max, 0.25 ppm p-p (0.1–10 Hz). They set the value of the rails, but they supply only ±5 mA.\n• IC8 / IC9 LT3045-1: LDO, 0.8 µVrms, PSRR 76 dB at 1 MHz, 500 mA. Their SET pin follows the reference: the LDO is the power buffer of the reference.\nSimulated (LTspice 01–04): +5VA = 4.9998 V, +2.5VA = 2.4996 V (AD7606C window 2.495–2.505 V), boost ripple < 0.2 µV p-p on the rails."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 26)
@@ -3551,7 +3551,7 @@
 		)
 		(uuid "c973ddf2-a373-47e3-99fc-9e540e8f9b96")
 	)
-	(text_box "+5VA PRÉCISION   ·   IC7 LTC6655-5 + IC8 LT3045-1"
+	(text_box "+5VA PRECISION   ·   IC7 LTC6655-5 + IC8 LT3045-1"
 		(exclude_from_sim no)
 		(at 45.72 130.81 0)
 		(size 110.49 6.35)
@@ -3578,7 +3578,7 @@
 	)
 	(text_box "DESIGN NOTE · RAILS +5VA / +2.5VA"
 		(exclude_from_sim no)
-		(at 270.51 108.11 0)
+		(at 270.51 111.11 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -11142,7 +11142,7 @@
 			)
 		)
 	)
-	(text "D6 : à la mise sous tension, AVCC (+5VA) suit VDRIVE (+3.3V de l'hôte) à 0.3 V près,\ncomme l'exige l'AD7606C (Design review 9). En marche, D6 est bloquée (5 V > 3.3 V)."
+	(text "D6: at power-up, AVCC (+5VA) stays max. 0.3 V below VDRIVE (+3.3V from the host),\nas necessary for the AD7606C (Design review 9). In operation, D6 is off (5 V > 3.3 V)."
 		(exclude_from_sim no)
 		(at 86.36 279.4 0)
 		(effects
