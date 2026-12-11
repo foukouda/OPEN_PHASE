@@ -37,7 +37,7 @@ Keep entries short: the `[Unreleased]` section is printed on the schematic Revis
 -   IC3: LTC6655LN-2.5 -> LTC6655-2.5 (pin 6 = VOUT_S)
 -   R12: 49.9k -> 24.9k (+2.5VA = 2.500 V)
 -   L1: 744373965022 -> WE-MAPI 4030 74438357022 (4.1 x 4.1 mm)
--   Solder mask white, silkscreen black
+-   Solder mask red (JLCPCB), silkscreen white
 -   Nets renamed SHUNT_*, INA_*, ADC_*
 -   IC1 AGND pin 26, REFGND pin 46 to GND
 -   IC8, IC9: thermal vias on exposed pad 13
