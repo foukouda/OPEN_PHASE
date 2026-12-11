@@ -551,7 +551,7 @@
 		)
 		(uuid "3f78d6bd-4ff1-4c37-b0ca-75fc635d7d4f")
 	)
-	(text "17.5 kHz (I), 48.5 kHz (V)"
+	(text "I 28 kHz (bat. 17.5), V 48.5 kHz"
 		(exclude_from_sim no)
 		(at 352 226 0)
 		(effects
@@ -1195,7 +1195,7 @@
 		)
 		(uuid "91a6d032-e878-52a2-aef1-f6f0bc7d3af6")
 	)
-	(text_box "R15 / C25 / R16  (x3)\n33 Ohm, 1 nF, 9.1 kOhm\n-3 dB at 17.5 kHz"
+	(text_box "R15 / C25 / R16  (x3)\n33 Ohm, 620 pF, 9.1 kOhm\n-3 dB at 28 kHz"
 		(exclude_from_sim no)
 		(at 230 118 0)
 		(size 52 20)

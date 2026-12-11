@@ -49,6 +49,8 @@ Keep entries short: the `[Unreleased]` section is printed on the schematic Revis
 -   LED footprint copied into the project library (lib/)
 -   R1, R4, R7, R9: PBV-R001-F1-1.0 -> PBV-R001-F1-0.5 (shunt ±1 % -> ±0.5 %, as in simulation 08)
 -   Simulations 05-08 rerun with the INA241A4 (100 V/V, 18 A test current, 1205.5 motor on 1S in sim 07)
+-   C25, C29, C33: 1 nF -> 620 pF (Yageo CC0603JRNPO9BN621), phase current filter 17.5 -> 28.1 kHz (#11)
+-   Simulations 05-08 rerun with 620 pF, 2.5 nH run added to sim 07
 
 ### Fixed
 

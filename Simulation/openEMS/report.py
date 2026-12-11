@@ -14,7 +14,7 @@ UV, VW, WU, L_k is half the difference of the two drives through k, and D_k half
 does not go through k; the three drives must add up to zero on every input.
 
 The figures go to ../../Images/Simulation/, the tables to results.md. LTspice simulation 07 (its
-report Simulation/LTspice/measurement_quality.md) gives the phase power error for 0, 5 and 10 nH,
+report Simulation/LTspice/measurement_quality.md) gives the phase power error for 0, 2.5, 5 and 10 nH,
 read here at the inductance found.
 """
 import json
@@ -166,7 +166,7 @@ def ltspice_power():
     rows = []
     with open(LTSPICE_MD, encoding='utf-8') as f:
         for line in f:
-            m = re.match(r'\| (\d+) nH \|(.*)', line)
+            m = re.match(r'\| ([\d.]+) nH \|(.*)', line)
             if m and line.count('|') == 8:
                 cells = [c.strip() for c in m.group(2).split('|')]
                 rows.append((float(m.group(1)), float(cells[4].rstrip(' %')), float(cells[5].rstrip(' %'))))
@@ -359,7 +359,7 @@ def write_md(results, shares, power, mesh_check, raw, bracket):
                '(validate_mutual.py); the sum is compared with the port reading as a check.' % (sc.F_FIELD / 1e6), '']
     if power is not None and len(power):
         md += ['## Effect on the phase power (LTspice simulation 07)', '',
-               'Phase power error under PWM read at the inductance found, interpolated between the 0, 5 and 10 nH runs '
+               'Phase power error under PWM read at the inductance found, interpolated between the 0, 2.5, 5 and 10 nH runs '
                'of simulation 07 (Simulation/LTspice/measurement_quality.md).', '',
                '| Phase | Body model | L (nH) | After DC calibration | DC calibration + time shift of the current |',
                '| --- | --- | --- | --- | --- |']

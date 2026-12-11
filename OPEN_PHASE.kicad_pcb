@@ -1043,7 +1043,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "620pF C0G"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1089,7 +1089,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Yageo"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1100,7 +1100,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H102JA01D"
+		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN621"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15326,7 +15326,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "620pF C0G"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15372,7 +15372,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Yageo"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15383,7 +15383,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H102JA01D"
+		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN621"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18082,7 +18082,7 @@
 				)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "620pF C0G"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18128,7 +18128,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Yageo"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18139,7 +18139,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H102JA01D"
+		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN621"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

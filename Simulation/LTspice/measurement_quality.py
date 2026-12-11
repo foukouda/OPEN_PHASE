@@ -3,8 +3,9 @@
 07_Measurement_Quality_Waveforms
     A realistic ESC waveform goes through both channels of phase U. The phase voltage and the motor
     current of the simulation are the truth. The readings are rebuilt from the AD7606C pin voltages
-    the way a firmware would do it, then compared with the truth. Three runs: shunt without
-    inductance, then with half and with the whole inductance allowed by its datasheet.
+    the way a firmware would do it, then compared with the truth. Four runs: shunt without
+    inductance, with 2.5 nH (openEMS on the routed copper: 2.3 ... 2.7 nH), then with half and with
+    the whole inductance allowed by its datasheet.
     The DC bus channel (battery -> R9 -> ESC) carries the three phases together and is analysed the
     same way: battery current, bus voltage, power from the battery, ESC efficiency read by the board.
 08_Measurement_Quality_Tolerances
@@ -47,6 +48,7 @@ ADC = {"full_scale": 10.0,
        "pfs_lsb": 120,               # positive / negative full-scale error, maximum
        "zero_lsb": 80,               # bipolar zero code error, maximum
        "ref": (2.495, 2.505)}        # external reference input voltage
+LSH_OPENEMS = 2.5e-9                 # H, run of simulation 07 closest to Simulation/openEMS (2.3 ... 2.7 nH)
 INA_NOISE = 36e-9                    # V/sqrt(Hz), input-referred, INA241A4 datasheet
 # Drift per kelvin, datasheet maxima
 DRIFT = {"ina_gain": 2e-6, "ina_vos": 100e-9,       # INA241A4
@@ -433,6 +435,7 @@ def write_report():
     r = q["runs"][0]                                      # shunt without inductance
     err = [{k: pct(v, x["p_true"]) for k, v in x["power"].items()} for x in q["runs"]]
     p_cal = [e["after DC calibration"] for e in err]
+    near = min(range(len(lsh)), key=lambda k: abs(lsh[k] - LSH_OPENEMS))
     drift, rows = budget(cal, m["boards"])
     fast = [fs for fs, x in zip(RATES, q["rates"]["built"]) if x[1] <= abs(p_cal[0]) + 0.5]
     b = q["bus"]                                          # DC bus channel
@@ -464,7 +467,8 @@ def write_report():
           f"to a phase that carries {r['p_true']:.0f} W.",
           f"- **The gain of the current is the shunt.** Its ±{SHUNT['tol'] * 100:g} % tolerance is the whole spread before a gain calibration.",
           f"- **The power under PWM depends on the inductance of the shunt.** The datasheet only says \"below {SHUNT['l_max'] * 1e9:.0f} nH\". "
-          f"After DC calibration the power reads {p_cal[0]:+.1f} % without inductance and {p_cal[-1]:+.1f} % with {lsh[-1] * 1e9:.0f} nH: "
+          f"After DC calibration the power reads {p_cal[0]:+.1f} % without inductance, {p_cal[near]:+.1f} % with {lsh[near] * 1e9:.3g} nH "
+          f"(openEMS on the routed copper: 2.3 ... 2.7 nH) and {p_cal[-1]:+.1f} % with {lsh[-1] * 1e9:.0f} nH: "
           "the phase between the two channels has to be measured on a real board.",
           f"- **Sample fast.** Below {fast[0] / 1e3:g} kSPS the PWM aliases into the power "
           f"(up to {max(x[1] for x in q['rates']['built']):.0f} % at the worst sampling phase over {PERIODS * 1e3 / p['fe']:.0f} ms).",
@@ -508,7 +512,7 @@ def write_report():
           "| Shunt inductance | Delay of the current reading | Delay of the voltage reading | PWM ripple left | RMS current | "
           "Power after DC calibration | Power with a time shift of the current |", "| --- | --- | --- | --- | --- | --- | --- |"]
     for value, x, e in zip(lsh, q["runs"], err):
-        L.append(f"| {value * 1e9:.0f} nH | {x['delay'][0] * 1e6:.1f} µs | {x['delay'][1] * 1e6:.1f} µs | {100 * x['ripple'][1] / x['ripple'][0]:.0f} % | "
+        L.append(f"| {value * 1e9:.3g} nH | {x['delay'][0] * 1e6:.1f} µs | {x['delay'][1] * 1e6:.1f} µs | {100 * x['ripple'][1] / x['ripple'][0]:.0f} % | "
                  f"{pct(x['i_rms'][2], x['i_rms'][0]):+.2f} % | {e['after DC calibration']:+.2f} % | "
                  f"{e['DC calibration + time shift of the current']:+.2f} % |")
     L += ["", "Delays are measured at the electrical frequency and include the AD7606C input filter.", "",
@@ -546,9 +550,9 @@ def write_report():
           "only loses what its input capacitor dissipates.", "",
           "| Shunt inductance | Truth | Schematic constants | After DC calibration | DC calibration + matched channel filters |",
           "| --- | --- | --- | --- | --- |"]
-    L += [f"| {value * 1e9:.0f} nH | {e['truth']:.2f} % | {e['schematic constants']:.2f} % | {e['after DC calibration']:.2f} % | "
+    L += [f"| {value * 1e9:.3g} nH | {e['truth']:.2f} % | {e['schematic constants']:.2f} % | {e['after DC calibration']:.2f} % | "
           f"{e['DC calibration + matched channel filters']:.2f} % |" for value, e in zip(lsh, eff)]
-    L += ["", "The error on the efficiency is the error on the phase power: over the three runs the power from the battery reads "
+    L += ["", f"The error on the efficiency is the error on the phase power: over the {len(eff)} runs the power from the battery reads "
               f"{min(b['err_bus']):+.2f} % to {max(b['err_bus']):+.2f} %, the power to the motor {min(b['err_ph']):+.2f} % to {max(b['err_ph']):+.2f} %."]
     L += ["", "## Noise and resolution of one sample", "",
           "Computed from the datasheets with the simulated gains and bandwidths "

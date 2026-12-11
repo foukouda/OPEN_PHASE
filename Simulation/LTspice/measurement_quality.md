@@ -27,10 +27,10 @@ The first two columns hold for 95 % of the boards. On top of these figures: 5 mA
 
 - **Calibrate the zero of the current.** With the schematic constants the reading at 0 A is +0.15 A. Multiplied by the mean phase voltage (2.1 V) it adds 0.3 W to a phase that carries 7 W.
 - **The gain of the current is the shunt.** Its ±0.5 % tolerance is the whole spread before a gain calibration.
-- **The power under PWM depends on the inductance of the shunt.** The datasheet only says "below 10 nH". After DC calibration the power reads -19.0 % without inductance and +9.0 % with 10 nH: the phase between the two channels has to be measured on a real board.
-- **Sample fast.** Below 100 kSPS the PWM aliases into the power (up to 27 % at the worst sampling phase over 1 ms).
+- **The power under PWM depends on the inductance of the shunt.** The datasheet only says "below 10 nH". After DC calibration the power reads -9.4 % without inductance, -2.4 % with 2.5 nH (openEMS on the routed copper: 2.3 ... 2.7 nH) and +18.7 % with 10 nH: the phase between the two channels has to be measured on a real board.
+- **Sample fast.** Below 100 kSPS the PWM aliases into the power (up to 25 % at the worst sampling phase over 1 ms).
 - **The DC bus is the accurate side.** After DC calibration the power from the battery reads within 0.79 %, whatever the inductance of the shunt and from 10 kSPS: both readings are almost steady, so the delay between the two channels does not matter.
-- **The ESC efficiency is not readable yet.** For a true 95.7 %, the board reads 77.5 % to 104.3 % depending on the inductance of the phase shunts: the error on the phase power is larger than the losses of an ESC.
+- **The ESC efficiency is not readable yet.** For a true 95.6 %, the board reads 86.5 % to 113.5 % depending on the inductance of the phase shunts: the error on the phase power is larger than the losses of an ESC.
 
 ## Shunt R1 / R4 / R7 / R9: PBV-R001-F1-0.5 (datasheet)
 
@@ -49,27 +49,27 @@ The other resistors have no part number in the schematic: 1 % and 100 ppm/K are 
 
 - Battery 4.2 V, PWM 48 kHz, electrical frequency 3.5 kHz.
 - Motor phase: 5 µH, 20 mΩ, back-EMF 0.95 V peak.
-- Phase current 12.0 A peak at 3.5 kHz, 8.54 A rms with the PWM ripple (0.87 A rms of ripple).
-- True power in the phase: 7.16 W.
+- Phase current 12.0 A peak at 3.5 kHz, 8.53 A rms with the PWM ripple (0.87 A rms of ripple).
+- True power in the phase: 7.15 W.
 
 ## Dynamic accuracy (simulation 07, shunt without inductance)
 
 | Quantity | Truth | Reading, schematic constants | Reading, after DC calibration |
 | --- | --- | --- | --- |
-| Mean current | -0.002 A | 0.150 A | -0.001 A |
-| RMS current | 8.535 A | 8.247 A (-3.38 %) | 8.246 A (-3.40 %) |
-| Mean phase voltage | 2.098 V | 2.084 V (-0.68 %) | 2.100 V (+0.10 %) |
-| RMS phase voltage | 2.963 V | 2.457 V (-17.09 %) | 2.476 V (-16.45 %) |
+| Mean current | -0.003 A | 0.149 A | -0.002 A |
+| RMS current | 8.535 A | 8.347 A (-2.20 %) | 8.346 A (-2.22 %) |
+| Mean phase voltage | 2.098 V | 2.084 V (-0.68 %) | 2.100 V (+0.11 %) |
+| RMS phase voltage | 2.963 V | 2.456 V (-17.10 %) | 2.476 V (-16.45 %) |
 
 The RMS of the phase voltage is low because the filters round the PWM edges: use the mean or the fundamental, not the RMS.
 
 | Phase power | Value | Error |
 | --- | --- | --- |
-| Truth | 7.16 W | |
-| Reading, schematic constants | 6.07 W | -15.17 % |
-| Reading, after DC calibration | 5.80 W | -18.96 % |
-| Reading, DC calibration + time shift of the current | 6.91 W | -3.50 % |
-| Reading, DC calibration + matched channel filters | 6.68 W | -6.64 % |
+| Truth | 7.15 W | |
+| Reading, schematic constants | 6.75 W | -5.68 % |
+| Reading, after DC calibration | 6.48 W | -9.39 % |
+| Reading, DC calibration + time shift of the current | 6.98 W | -2.43 % |
+| Reading, DC calibration + matched channel filters | 6.84 W | -4.38 % |
 
 "Matched channel filters" means that the current reading is also filtered at the corner of the voltage channel and the
 voltage reading at the corner of the current channel, in the firmware or with the same RC on both channels.
@@ -80,9 +80,10 @@ The inductance adds a voltage proportional to the slope of the current. It acts 
 
 | Shunt inductance | Delay of the current reading | Delay of the voltage reading | PWM ripple left | RMS current | Power after DC calibration | Power with a time shift of the current |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 nH | 15.4 µs | 9.5 µs | 15 % | -3.40 % | -18.96 % | -3.50 % |
-| 5 nH | 10.4 µs | 9.5 µs | 28 % | -2.79 % | -4.95 % | -2.50 % |
-| 10 nH | 5.6 µs | 9.5 µs | 49 % | -0.97 % | +9.04 % | -2.78 % |
+| 0 nH | 12.0 µs | 9.5 µs | 23 % | -2.22 % | -9.39 % | -2.43 % |
+| 2.5 nH | 9.5 µs | 9.5 µs | 28 % | -2.05 % | -2.36 % | -2.25 % |
+| 5 nH | 7.1 µs | 9.5 µs | 41 % | -1.57 % | +4.68 % | -2.43 % |
+| 10 nH | 2.2 µs | 9.5 µs | 72 % | +0.36 % | +18.74 % | -3.92 % |
 
 Delays are measured at the electrical frequency and include the AD7606C input filter.
 
@@ -93,13 +94,13 @@ sampling clock against the PWM. Power error: median / worst phase.
 
 | Sampling rate | As built, shunt without inductance | As built, shunt with 10 nH | Same filtering on both channels |
 | --- | --- | --- | --- |
-| 10 kSPS | 8.67 % / 25.78 % | 20.67 % / 44.00 % | 7.23 % / 17.58 % |
-| 20 kSPS | 20.23 % / 25.32 % | 8.36 % / 13.99 % | 8.22 % / 10.47 % |
-| 50 kSPS | 17.06 % / 27.21 % | 10.30 % / 17.87 % | 6.07 % / 8.85 % |
-| 100 kSPS | 18.43 % / 19.02 % | 9.31 % / 10.98 % | 5.97 % / 6.07 % |
-| 200 kSPS | 19.44 % / 19.54 % | 8.68 % / 8.85 % | 7.13 % / 7.15 % |
-| 500 kSPS | 18.77 % / 18.79 % | 9.18 % / 9.20 % | 6.44 % / 6.44 % |
-| 1000 kSPS | 18.99 % / 19.00 % | 9.01 % / 9.02 % | 6.67 % / 6.68 % |
+| 10 kSPS | 7.49 % / 25.27 % | 30.49 % / 54.01 % | 8.97 % / 21.84 % |
+| 20 kSPS | 10.55 % / 15.99 % | 17.79 % / 24.69 % | 5.90 % / 8.77 % |
+| 50 kSPS | 7.66 % / 17.47 % | 20.06 % / 27.99 % | 3.76 % / 8.01 % |
+| 100 kSPS | 8.89 % / 9.46 % | 18.90 % / 20.99 % | 3.77 % / 3.93 % |
+| 200 kSPS | 9.84 % / 9.94 % | 18.42 % / 18.61 % | 4.83 % / 4.86 % |
+| 500 kSPS | 9.22 % / 9.24 % | 18.86 % / 18.90 % | 4.20 % / 4.20 % |
+| 1000 kSPS | 9.42 % / 9.43 % | 18.72 % / 18.72 % | 4.41 % / 4.41 % |
 
 ## DC bus, battery to ESC (simulation 07)
 
@@ -112,11 +113,11 @@ It is read on the ADC inputs V2 (current) and V1 (voltage); phase U is on V8 (cu
 
 | Quantity | Truth | Reading, schematic constants | Reading, after DC calibration |
 | --- | --- | --- | --- |
-| Mean battery current | 5.499 A | 5.650 A (+2.74 %) | 5.499 A (-0.00 %) |
+| Mean battery current | 5.502 A | 5.652 A (+2.74 %) | 5.502 A (-0.00 %) |
 | Current ripple | 4.8 A pp | 0.6 A pp | 0.6 A pp |
-| Mean bus voltage | 4.085 V | 4.053 V (-0.77 %) | 4.085 V (-0.01 %) |
+| Mean bus voltage | 4.085 V | 4.053 V (-0.77 %) | 4.084 V (-0.01 %) |
 | Voltage ripple | 0.63 V pp | 0.12 V pp | 0.12 V pp |
-| Power from the battery | 22.44 W | 22.90 W (+2.05 %) | 22.46 W (+0.09 %) |
+| Power from the battery | 22.45 W | 22.91 W (+2.05 %) | 22.47 W (+0.09 %) |
 
 The filters keep 16 % of the current ripple and 19 % of the voltage ripple: the ripple of the DC bus cannot be read, its mean values can.
 Sampling rate: the power from the battery stays within 0.79 % from 10 kSPS to 1000 kSPS, at the worst sampling phase.
@@ -129,22 +130,23 @@ only loses what its input capacitor dissipates.
 
 | Shunt inductance | Truth | Schematic constants | After DC calibration | DC calibration + matched channel filters |
 | --- | --- | --- | --- | --- |
-| 0 nH | 95.67 % | 79.52 % | 77.46 % | 89.24 % |
-| 5 nH | 95.69 % | 92.60 % | 90.89 % | 100.50 % |
-| 10 nH | 95.66 % | 105.61 % | 104.26 % | 111.71 % |
+| 0 nH | 95.60 % | 88.36 % | 86.54 % | 91.33 % |
+| 2.5 nH | 95.72 % | 95.03 % | 93.39 % | 97.36 % |
+| 5 nH | 95.61 % | 101.48 % | 100.02 % | 103.18 % |
+| 10 nH | 95.64 % | 114.62 % | 113.51 % | 115.04 % |
 
-The error on the efficiency is the error on the phase power: over the three runs the power from the battery reads +0.04 % to +0.09 %, the power to the motor -18.96 % to +9.04 %.
+The error on the efficiency is the error on the phase power: over the 4 runs the power from the battery reads +0.04 % to +0.09 %, the power to the motor -9.39 % to +18.74 %.
 
 ## Noise and resolution of one sample
 
-Computed from the datasheets with the simulated gains and bandwidths (current channel 17.5 kHz, voltage channel 48.5 kHz, then 25 kHz in the ADC).
+Computed from the datasheets with the simulated gains and bandwidths (current channel 28.1 kHz, voltage channel 48.5 kHz, then 25 kHz in the ADC).
 
 | Quantity | Current channel | Voltage channel |
 | --- | --- | --- |
 | 1 LSB (18 bits, ±10 V) | 0.8 mA | 0.39 mV |
 | ADC noise (SNR 92.5 dB) | 1.7 mA rms | 0.85 mV rms |
-| INA241A4 noise (36 nV/√Hz) | 4.6 mA rms | |
-| Total | 4.9 mA rms | 0.85 mV rms |
+| INA241A4 noise (36 nV/√Hz) | 5.2 mA rms | |
+| Total | 5.5 mA rms | 0.85 mV rms |
 
 ## Static accuracy before calibration (simulation 08, 1000 boards)
 

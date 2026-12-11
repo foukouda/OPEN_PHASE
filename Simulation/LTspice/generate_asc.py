@@ -354,14 +354,15 @@ def adc_input(s, x, yp, yn, tag, name_p, name_n, rin=("1.2Meg", "1.2Meg")):
 
 
 # One measurement channel pair = shunt + INA241A4 + filter -> one ADC input, divider + filter -> another one.
-# The battery channel B (DC bus, battery to ESC) has the same parts and values as the phase channels.
+# The battery channel B (DC bus, battery to ESC) has the same parts and values as the phase channels, except the
+# current filter: 620 pF on the phases (aligned with the voltage channel for a 2.5 nH shunt), 1 nF on the battery.
 # The four channels are numbered alike: n = 33R, n+1 = 9.1k (current filter), n+2 / n+3 = divider,
 # n+4 = 9.1k (voltage filter), with n = 15 (U), 20 (V), 25 (W), 30 (B), and Re1 ... Re4.
 PHASE_U = {"what": "phase U", "in": "IN-U", "out": "OUT-U", "sng": "SNG-A1N", "tags": ("I", "V"),
-           "rsh": "R1", "lsh": "L_SH", "ic": "IC2", "rs": "R15", "cf": "C25", "rg": "R16", "adc_i": "V8",
+           "rsh": "R1", "lsh": "L_SH", "ic": "IC2", "rs": "R15", "cf": "C25", "cfv": "620p", "rg": "R16", "adc_i": "V8",
            "rt": "R17", "rb": "R18", "re": "Re1", "cv": "C31", "rgv": "R19", "adc_v": "V7"}
 DC_BUS = {"what": "battery B", "in": "IN-B", "out": "OUT-B", "sng": "SNG-A4N", "tags": ("IB", "VB"),
-          "rsh": "R9", "lsh": "L_SHB", "ic": "IC10", "rs": "R30", "cf": "C42", "rg": "R31", "adc_i": "V2",
+          "rsh": "R9", "lsh": "L_SHB", "ic": "IC10", "rs": "R30", "cf": "C42", "cfv": "1n", "rg": "R31", "adc_i": "V2",
           "rt": "R32", "rb": "R33", "re": "Re4", "cv": "C40", "rgv": "R34", "adc_v": "V1"}
 
 
@@ -449,7 +450,7 @@ def channels(s, vph, vph_ac, im, im_ac, pwm=False, motor=None, mc=False, lsh=Non
     s.label((688, YP), ch["sng"])
     r13 = s.part("res", "A", (736, YP), ch["rs"], tol("33", ch["rs"] + "v"), rot="R270")
     s.wire((688, YP), r13["A"])
-    c25 = s.part("cap", "A", (912, YP), ch["cf"], "1n")
+    c25 = s.part("cap", "A", (912, YP), ch["cf"], ch["cfv"])
     s.wire(c25["B"], (912, YN))
     r15 = s.part("res", "A", (784, YN), ch["rg"], tol("9.1k", ch["rg"] + "v"))
     s.gnd(r15["B"])
@@ -565,11 +566,11 @@ for x, n, val, lab, wy in ((-320, "V_MOD", "SINE(0.5 {m/2} {fe} 0 0 {phi})", "MO
     s.label((x, 800), lab)
     s.gnd(v["-"])
 s.text(-400, 1040, "PWM modulator: sine reference (MOD) against a triangle carrier (CAR)", 1)
-s.text(-400, 1120, ".tran 0 8m 0 50n uic\n.options plotwinsize=0\n.step param Lsh list 1p 5n 10n", 2, True)
+s.text(-400, 1120, ".tran 0 8m 0 50n uic\n.options plotwinsize=0\n.step param Lsh list 1p 2.5n 5n 10n", 2, True)
 s.text(-400, 1250, ".param Vbat=4.2 fpwm=48k fe=3.5k m=0.85 phi=47.7 kedge=200\n.param Lm=5u Rm=20m Eb=0.95\n"
                    ".param Rb=20m Lb=300n Cdc=470u Resr=30m", 2, True)
 s.text(-400, 1390, "1205.5 class motor on 1S (INA241A4 version): 4.2 V battery, 48 kHz PWM, 3.5 kHz electrical frequency\n"
-                   "(30 000 rpm, 7 pole pairs). Three runs: shunts without inductance, 5 nH, 10 nH.\n"
+                   "(30 000 rpm, 7 pole pairs). Four runs: shunts without inductance, 2.5 nH (openEMS: 2.3 ... 2.7 nH), 5 nH, 10 nH.\n"
                    "About 12 A peak in phase with the back-EMF, about 7 W in each phase. Phase 5 uH / 20 mOhm assumed.\n"
                    "DC bus: battery and leads 20 mOhm / 300 nH, ESC input capacitor 470 uF / 30 mOhm.\n"
                    "These four values are assumed (no battery or ESC is specified in the project).", 2)

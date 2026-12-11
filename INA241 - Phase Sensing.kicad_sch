@@ -1763,7 +1763,7 @@
 		)
 		(uuid "8454b274-1627-4b4c-a3a9-e1357f214e59")
 	)
-	(text_box "• Courant : R15 33 Ω isole la sortie de l'INA241 de la capacité. Filtre différentiel : C25 1 nF C0G entre V+ et V−, V− à la masse par R16 9.1 kΩ → 17.5 kHz.\n• R16 et le courant d'entrée de l'ADC donnent 15 mV d'offset (≈ 0.75 A) : calibration du zéro ; ne pas réduire R16 sans recalculer le filtre (Design review 5).\n• Tension : R17 40.2 kΩ / R18 10 kΩ → 0.1992 (25 V → 4.98 V). Re1 1 kΩ + R19 9.1 kΩ + C31 180 pF C0G : 48.5 kHz. V+ et V− voient ~9 kΩ : les courants d'entrée de l'ADC s'annulent.\n• Gain réel 0.1977 (−0.75 %, entrée 1.2 MΩ de l'ADC) : à calibrer (Design review 6).\n• C0G : capacité stable en tension et en température, le filtre ne bouge pas.\n• Courant à 17.5 kHz, tension à 48.5 kHz : retard entre les deux voies à mesurer sur la 1re carte (Design review 8).\n• VS : C17 0.1 µF + C18 1 µF par INA241."
+	(text_box "• Courant : R15 33 Ω isole la sortie de l'INA241 de la capacité. Filtre différentiel : C25 620 pF C0G entre V+ et V−, V− à la masse par R16 9.1 kΩ → 28 kHz (batterie : C42 1 nF → 17.5 kHz).\n• R16 et le courant d'entrée de l'ADC donnent 15 mV d'offset (≈ 0.75 A) : calibration du zéro ; ne pas réduire R16 sans recalculer le filtre (Design review 5).\n• Tension : R17 40.2 kΩ / R18 10 kΩ → 0.1992 (25 V → 4.98 V). Re1 1 kΩ + R19 9.1 kΩ + C31 180 pF C0G : 48.5 kHz. V+ et V− voient ~9 kΩ : les courants d'entrée de l'ADC s'annulent.\n• Gain réel 0.1977 (−0.75 %, entrée 1.2 MΩ de l'ADC) : à calibrer (Design review 6).\n• C0G : capacité stable en tension et en température, le filtre ne bouge pas.\n• 620 pF sur U, V, W : aligne le courant sur la tension pour un shunt de 2.5 nH (openEMS) ; retard restant à mesurer sur la 1re carte (Design review 8).\n• VS : C17 0.1 µF + C18 1 µF par INA241."
 		(exclude_from_sim no)
 		(at 270.51 115.96 0)
 		(size 102.87 33)
@@ -1834,7 +1834,7 @@
 		)
 		(uuid "ba1cc911-1a11-498a-89d1-1340b778d4e9")
 	)
-	(text_box "Voie courant (×4)\n   V = 2.5 V − G × Rs × I = 2.5 V − 100 V/V × 1 mΩ × I = 2.5 V − 100 mV/A × I\n   18 A → ±1.8 V ; saturation vers ±23 A\n   fc = 1 / (2π × R16 × C25) = 1 / (2π × 9.1 kΩ × 1 nF) = 17.5 kHz\n   Offset : I(V−) = (0 − 2 V) / 1.2 MΩ = −1.7 µA → V− = 1.7 µA × 9.1 kΩ = 15 mV ≈ 0.15 A\n   Shunt : P = I² × Rs = 35² × 1 mΩ = 1.23 W → +18 K (Rth < 15 K/W)\n   Inductance : R = 2π f L → f = 1 mΩ / (2π × 2.4 nH) ≈ 66 kHz\n\nVoie tension (×4)\n   k = R18 / (R17 + R18) = 10 / 50.2 = 0.1992 → 25 V = 4.98 V\n   Source : R17 // R18 + Re1 = 8.01 kΩ + 1 kΩ = 9.01 kΩ ≈ R19 = 9.1 kΩ\n   fc = 1 / (2π × (9.01 + 9.1) kΩ × 180 pF) ≈ 48.8 kHz (sim 05 : 48.5 kHz)\n   Gain réel : 0.1992 × 1.2 MΩ / (1.2 MΩ + 9.01 kΩ) = 0.1977 (−0.75 %)\n\nBudget\n   4 × INA241A4 × 2.5 mA = 10 mA sur +5VA\n   Pertes : 1.23 W par shunt à 35 A"
+	(text_box "Voie courant (×4)\n   V = 2.5 V − G × Rs × I = 2.5 V − 100 V/V × 1 mΩ × I = 2.5 V − 100 mV/A × I\n   18 A → ±1.8 V ; saturation vers ±23 A\n   fc = 1 / (2π × R16 × C25) = 1 / (2π × 9.1 kΩ × 620 pF) ≈ 28 kHz (C42 1 nF : 17.5 kHz)\n   Offset : I(V−) = (0 − 2 V) / 1.2 MΩ = −1.7 µA → V− = 1.7 µA × 9.1 kΩ = 15 mV ≈ 0.15 A\n   Shunt : P = I² × Rs = 35² × 1 mΩ = 1.23 W → +18 K (Rth < 15 K/W)\n   Inductance : R = 2π f L → f = 1 mΩ / (2π × 2.4 nH) ≈ 66 kHz\n\nVoie tension (×4)\n   k = R18 / (R17 + R18) = 10 / 50.2 = 0.1992 → 25 V = 4.98 V\n   Source : R17 // R18 + Re1 = 8.01 kΩ + 1 kΩ = 9.01 kΩ ≈ R19 = 9.1 kΩ\n   fc = 1 / (2π × (9.01 + 9.1) kΩ × 180 pF) ≈ 48.8 kHz (sim 05 : 48.5 kHz)\n   Gain réel : 0.1992 × 1.2 MΩ / (1.2 MΩ + 9.01 kΩ) = 0.1977 (−0.75 %)\n\nBudget\n   4 × INA241A4 × 2.5 mA = 10 mA sur +5VA\n   Pertes : 1.23 W par shunt à 35 A"
 		(exclude_from_sim no)
 		(at 270.51 190.2 0)
 		(size 102.87 44)
@@ -6182,7 +6182,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "620pF C0G"
 			(at 234.95 156.718 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6226,7 +6226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Yageo"
 			(at 233.68 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6237,7 +6237,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H102JA01D"
+		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN621"
 			(at 233.68 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6285,8 +6285,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
-			(at 234.696 110.236 0)
+		(property "Value" "620pF C0G"
+			(at 234.95 110.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6329,7 +6329,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Yageo"
 			(at 233.68 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6340,7 +6340,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H102JA01D"
+		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN621"
 			(at 233.68 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7027,7 +7027,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1nF C0G"
+		(property "Value" "620pF C0G"
 			(at 234.95 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +7071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Yageo"
 			(at 233.68 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7082,7 +7082,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H102JA01D"
+		(property "Manufacturer_Part_Number" "CC0603JRNPO9BN621"
 			(at 233.68 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
