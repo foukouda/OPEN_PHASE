@@ -354,6 +354,319 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "OPEN_PHASE:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OPEN_PHASE:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OPEN_PHASE:Conn_02x08_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -1310,6 +1623,257 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "OPEN_PHASE:TPS7A2550DRVR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC"
+				(at -7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS7A2550DRVR"
+				(at 7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "OPEN_PHASE:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a25.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "300 mA, 18 V, low-IQ LDO, fixed 5.0 V output, power-good, WSON-6 2x2 mm (DRV)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Name" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "TPS7A2550DRVR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LDO linear regulator 5V 300mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "WSON*1EP*2x2mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS7A2550DRVR_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS7A2550DRVR_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -7.62 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -1.27 -7.62 90)
+					(length 2.54)
+					(name "PG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 1.27 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -7.62 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OPEN_PHASE:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -2019,6 +2583,145 @@
 				)
 			)
 			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -2831,7 +3534,7 @@
 		)
 		(uuid "6fa71311-6c41-44fc-8f3d-f6ccaa8ba161")
 	)
-	(text_box "J4 : barrette mâle 2×8 coudée (horizontale) au pas de 2.54 mm, au bord de la carte, fils Dupont femelle vers l'hôte (STM32, logique 3.3 V). Pas de détrompeur : repérer la broche 1 (pastille carrée).\n1 +3.3V · 2 GND · 3 CONVST · 4 GND · 5 BUSY · 6 RESET · 7 ~{CS} · 8 GND · 9 SCLK · 10 GND · 11 SDI · 12 FRSTDATA · 13 DOUTA · 14 DOUTB · 15 DOUTC · 16 DOUTD (préfixe ADC_ sur le schéma).\n• L'hôte pilote CONVST, ~{CS}, SCLK, SDI et RESET ; il lit BUSY, FRSTDATA et DOUTA–D.\n• CONVST a une masse de chaque côté (2, 4), SCLK aussi (8, 10) : faire courir ces fils de masse avec leur signal, et garder les fils courts.\n• Broche 1 : seule alimentation de la carte (+3.3V, ≈ 133 mA à 1 MSPS) : VDRIVE de l'AD7606C et entrée du boost (page 6). Les PWR_FLAG disent à l'ERC que J4 fournit +3.3V et GND.\n• Débit : en 4 lignes DOUT, 36 coups de SCLK lisent les 8 voies. Avec des fils Dupont, viser 10 à 20 MHz sur SCLK : ≈ 235 à 400 kSPS. 1 MSPS demande les 4 lignes (Table 3, note 1) et SCLK ≥ 40 MHz en lisant pendant la conversion (max 63.5 MHz, Table 5).\n• Les masses de J4 rejoignent le GND de la carte, donc le moins batterie par NT1."
+	(text_box "J4 : barrette mâle 2×8 coudée (horizontale) au pas de 2.54 mm, au bord de la carte, fils Dupont femelle vers l'hôte (STM32, logique 3.3 V). Pas de détrompeur : repérer la broche 1 (pastille carrée).\n1 +3.3V · 2 GND · 3 CONVST · 4 GND · 5 BUSY · 6 RESET · 7 ~{CS} · 8 GND · 9 SCLK · 10 GND · 11 SDI · 12 FRSTDATA · 13 DOUTA · 14 DOUTB · 15 DOUTC · 16 DOUTD (préfixe ADC_ sur le schéma).\n• L'hôte pilote CONVST, ~{CS}, SCLK, SDI et RESET ; il lit BUSY, FRSTDATA et DOUTA–D.\n• CONVST a une masse de chaque côté (2, 4), SCLK aussi (8, 10) : faire courir ces fils de masse avec leur signal, et garder les fils courts.\n• Broche 1 : seule alimentation de la carte (+3.3V, ≈ 133 mA à 1 MSPS, ≈ 0.35 A avec un ventilateur de 0.1 A sur J6) : VDRIVE de l'AD7606C et entrée du boost (page 6). Les PWR_FLAG disent à l'ERC que J4 fournit +3.3V et GND.\n• Débit : en 4 lignes DOUT, 36 coups de SCLK lisent les 8 voies. Avec des fils Dupont, viser 10 à 20 MHz sur SCLK : ≈ 235 à 400 kSPS. 1 MSPS demande les 4 lignes (Table 3, note 1) et SCLK ≥ 40 MHz en lisant pendant la conversion (max 63.5 MHz, Table 5).\n• Les masses de J4 rejoignent le GND de la carte, donc le moins batterie par NT1."
 		(exclude_from_sim no)
 		(at 270.51 155.2 0)
 		(size 102.87 44)
@@ -2973,7 +3676,7 @@
 		)
 		(uuid "ae40d5a2-d213-4bc4-9c30-21bb0a6eca56")
 	)
-	(text_box "La carte s'insère entre l'ESC et le moteur (phases U, V, W) et entre la batterie et l'ESC (ligne B).\n• J1 MR60PW : arrivée des trois phases depuis l'ESC (IN-U / IN-V / IN-W, broches 1 à 3).\n• J2 MR60PW : sortie vers le moteur. Broche 1 = OUT-W, broche 3 = OUT-U : ordre inverse de J1.\n• J3 XT60PW-F (depuis la batterie) et J5 XT60PW-M (vers l'ESC) : la ligne B (broche 2) traverse le shunt R9 ; la broche 1 (GND1) va directement de J3 à J5.\n• Entre l'entrée et la sortie de chaque ligne, le courant passe par un shunt de la page 5 (R1 / R4 / R7 / R9).\n• Broches de fixation (MH) des quatre connecteurs au GND.\n• J4 barrette 2×8 coudée (fils Dupont) vers l'hôte : +3.3V de la carte et interface série de l'AD7606C (page 4)."
+	(text_box "La carte s'insère entre l'ESC et le moteur (phases U, V, W) et entre la batterie et l'ESC (ligne B).\n• J1 MR60PW : arrivée des trois phases depuis l'ESC (IN-U / IN-V / IN-W, broches 1 à 3).\n• J2 MR60PW : sortie vers le moteur. Broche 1 = OUT-W, broche 3 = OUT-U : ordre inverse de J1.\n• J3 XT60PW-F (depuis la batterie) et J5 XT60PW-M (vers l'ESC) : la ligne B (broche 2) traverse le shunt R9 ; la broche 1 (GND1) va directement de J3 à J5.\n• Entre l'entrée et la sortie de chaque ligne, le courant passe par un shunt de la page 5 (R1 / R4 / R7 / R9).\n• Broches de fixation (MH) des quatre connecteurs au GND.\n• J4 barrette 2×8 coudée (fils Dupont) vers l'hôte : +3.3V de la carte et interface série de l'AD7606C (page 4).\n• J6 JST PH 2 broches : ventilateur 5 V par IC11 (note J6 ci-dessous)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 20)
@@ -3021,7 +3724,7 @@
 		)
 		(uuid "c81d8e14-967b-4954-b209-8d150d7d723f")
 	)
-	(text_box "CONNECTEURS   ·   J1 / J2 MR60PW (PHASES)   ·   J3 / J5 XT60PW (BATTERIE)   ·   J4 HÔTE (ADC, +3.3V)"
+	(text_box "CONNECTEURS   ·   J1 / J2 MR60PW (PHASES)   ·   J3 / J5 XT60PW (BATTERIE)   ·   J4 HÔTE (ADC, +3.3V)   ·   J6 VENTILATEUR (+5 V)"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -3068,6 +3771,54 @@
 			(justify left top)
 		)
 		(uuid "fc08b174-7ac7-4c37-a88a-58bbc1d5bf5a")
+	)
+	(text_box "DESIGN NOTE · J6 VENTILATEUR"
+		(exclude_from_sim no)
+		(at 270.51 200.66 0)
+		(size 102.87 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 205 100 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "d85a08b3-c373-4cc3-be5a-26906b1916cb")
+	)
+	(text_box "J6 : JST PH 2 broches au pas de 2.0 mm (B2B-PH-K-S), vertical traversant : 1 +5V_FAN · 2 GND. Ventilateur 5 V à 2 fils, toujours alimenté avec la carte.\n• Source : IC11 TPS7A2550 (régulateur linéaire 5.0 V, 300 mA) pris sur le +6V du boost (page 6). Pas de convertisseur en plus, et le moteur ne charge ni +5VA ni +2.5VA : ses à-coups sur +6V passent par les LT3045-1 et les LTC6655, qui les rejettent.\n• EN relié à IN (toujours en marche). NC et pastille thermique à GND ; PG (collecteur ouvert) non utilisé, laissé en l'air (permis par TI). C43 1 µF au plus près de IN, C44 10 µF sur OUT (TI : 1 µF effectif minimum).\n• Budget pour un ventilateur de 0.1 A : chute de IC11 120 mV typ. / 180 mV max à 150 mA, marge ≈ 0.8 V sous 5.98 V. IC11 dissipe (5.98 − 5.0) × 0.1 ≈ 0.1 W, +7 K (RθJA 73 °C/W). Limite de courant 325 mA min.\n• Côté hôte : +0.1 A sur +6V ≈ +0.21 A sur le +3.3V de J4 broche 1 (boost supposé à 85 %), soit ≈ 0.35 A au total. Choisir un ventilateur ≤ 0.1 A.\n• Implantation : J6 en haut de la carte, entre les deux rangées de vias de bord, là où L3 est en GND (les plans +2.5VA / +5VA ne sont pas troués). IC11, C43 et C44 sous les LED, à droite de IC8 ; piste +5V_FAN de 0.4 mm sur L1, le long des LED.\n• Polarité : broche 1 = + (côté de l'étiquette FAN 5V). Les câbles JST PH du commerce n'ont pas tous le fil rouge au même endroit : vérifier avant de brancher."
+		(exclude_from_sim no)
+		(at 270.51 207.01 0)
+		(size 102.87 34.29)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 253 241 226 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "af701801-72a8-4221-8fb5-5b0d70dc55d3")
 	)
 	(junction
 		(at 140.97 125.73)
@@ -3152,6 +3903,58 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee1714c0-e2bc-4f90-ac66-e651837eb521")
+	)
+	(junction
+		(at 73.66 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a28c8ecd-399a-43e4-8be7-89f153287aa6")
+	)
+	(junction
+		(at 76.2 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "817b0cc0-39da-4769-a734-337ab8c8eba2")
+	)
+	(junction
+		(at 85.09 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "024a2521-5abd-48e1-9071-b78e0794f7c9")
+	)
+	(junction
+		(at 90.17 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5977137e-a83f-4b9b-bfe1-cffa0b4a2a86")
+	)
+	(junction
+		(at 92.71 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3d0a9e7-91cb-4e99-a0a4-846855313b3d")
+	)
+	(junction
+		(at 104.14 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10e49d35-a54e-4188-bf29-44386e1c0a6f")
+	)
+	(junction
+		(at 104.14 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "495492a0-868f-4f90-8975-69c5d123773e")
+	)
+	(junction
+		(at 109.22 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7b15506-9633-445a-8903-35d43d531f7d")
+	)
+	(no_connect
+		(at 87.63 175.26)
+		(uuid "66bdcf34-4eec-48d7-b299-6f7252001f11")
 	)
 	(wire
 		(pts
@@ -7163,6 +7966,226 @@
 		)
 		(uuid "e2b2a4c1-0139-4b71-b3c0-adf8755d0fa0")
 	)
+	(wire
+		(pts
+			(xy 68.58 162.56) (xy 68.58 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ac57dd2-492a-4928-bc8f-43232e465e7d")
+	)
+	(wire
+		(pts
+			(xy 68.58 165.1) (xy 73.66 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7753e129-2c08-416c-82dd-e15a8c582d2b")
+	)
+	(wire
+		(pts
+			(xy 73.66 165.1) (xy 76.2 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca8da355-b3f9-4929-99b8-9a6e94cc74ed")
+	)
+	(wire
+		(pts
+			(xy 76.2 165.1) (xy 78.74 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f228fcaa-03d7-46d8-ae00-3594a8931305")
+	)
+	(wire
+		(pts
+			(xy 76.2 165.1) (xy 76.2 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3018a3e5-2bb6-451f-806c-1cf8f14b8045")
+	)
+	(wire
+		(pts
+			(xy 76.2 170.18) (xy 78.74 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6025210a-a407-4ba0-b25d-e3b195d32c42")
+	)
+	(wire
+		(pts
+			(xy 73.66 172.72) (xy 73.66 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5490d8-f526-448f-8344-601c08c586b0")
+	)
+	(wire
+		(pts
+			(xy 73.66 177.8) (xy 85.09 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "689c510d-42fa-448c-8a14-41327faeb3ac")
+	)
+	(wire
+		(pts
+			(xy 85.09 177.8) (xy 90.17 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85cb9447-e028-4341-8d9e-75663284e2c6")
+	)
+	(wire
+		(pts
+			(xy 90.17 177.8) (xy 92.71 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "571e035a-bd77-4029-aa09-b28074b86af5")
+	)
+	(wire
+		(pts
+			(xy 92.71 177.8) (xy 104.14 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d82b2da-a22d-41b6-99a2-3df1954dbc8d")
+	)
+	(wire
+		(pts
+			(xy 104.14 177.8) (xy 111.76 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2f36337-93aa-48fb-8bfb-c0f7b6407afd")
+	)
+	(wire
+		(pts
+			(xy 85.09 175.26) (xy 85.09 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17888cb2-a11c-48ae-b644-1986ba0776f3")
+	)
+	(wire
+		(pts
+			(xy 90.17 175.26) (xy 90.17 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "371d005a-e13e-4fa2-9890-3b5010b49f41")
+	)
+	(wire
+		(pts
+			(xy 92.71 175.26) (xy 92.71 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2379b1d5-5f63-435e-9a2a-2fcbb30fe08f")
+	)
+	(wire
+		(pts
+			(xy 104.14 172.72) (xy 104.14 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78792d85-2584-4af1-8f47-1595a4617abf")
+	)
+	(wire
+		(pts
+			(xy 114.3 167.64) (xy 111.76 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45950248-0d41-4594-8410-e8d0f611be99")
+	)
+	(wire
+		(pts
+			(xy 111.76 167.64) (xy 111.76 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d55f49dd-9236-440a-88c4-cf57b09eb52b")
+	)
+	(wire
+		(pts
+			(xy 99.06 165.1) (xy 104.14 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "febcc5fd-fbbe-4395-9666-74df9a9ec45a")
+	)
+	(wire
+		(pts
+			(xy 104.14 165.1) (xy 109.22 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a1c91fa-63ed-4a1d-ba1d-712cc06df36d")
+	)
+	(wire
+		(pts
+			(xy 109.22 165.1) (xy 114.3 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5adb15fa-5329-4104-86e1-eb81ad7c09af")
+	)
+	(wire
+		(pts
+			(xy 109.22 165.1) (xy 109.22 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b0eca9c-1551-4020-bfc6-a708aa074f99")
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 172.72 160.02 180)
@@ -7235,6 +8258,660 @@
 			(project "OPEN_PHASE"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
 					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_PHASE:TPS7A2550DRVR")
+		(at 88.9 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1adae5a2-2db9-4251-bab9-cc232df33cc1")
+		(property "Reference" "IC11"
+			(at 88.9 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS7A2550DRVR"
+			(at 88.9 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OPEN_PHASE:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+			(at 88.9 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a25.pdf"
+			(at 88.9 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "300 mA, 18 V, low-IQ LDO, fixed 5.0 V output, power-good, WSON-6 2x2 mm (DRV)"
+			(at 88.9 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 88.9 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS7A2550DRVR"
+			(at 88.9 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43cdf2fb-b86b-4bb5-b40c-df812a8de6bf")
+		)
+		(pin "2"
+			(uuid "9c828a90-0c9d-44cb-9974-7dc26b6c2ad0")
+		)
+		(pin "3"
+			(uuid "0d945631-9afd-4340-bdbb-20e2ffcb12c1")
+		)
+		(pin "4"
+			(uuid "e8349d1c-f1dc-4971-92c8-d08ab58155fd")
+		)
+		(pin "5"
+			(uuid "77df407d-a42d-4cd3-96a8-7a9033b97760")
+		)
+		(pin "6"
+			(uuid "dc351889-a57d-4667-8d11-a60c96b0b271")
+		)
+		(pin "7"
+			(uuid "096ade78-563d-4298-a433-9acdb630a1aa")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "IC11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_PHASE:C")
+		(at 73.66 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71ca29cf-9477-4aa6-9a3e-a14961ba9740")
+		(property "Reference" "C43"
+			(at 73.025 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1µF"
+			(at 73.025 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "OPEN_PHASE:C_0603_1608Metric"
+			(at 73.66 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 73.66 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Murata"
+			(at 73.66 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+			(at 73.66 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f350ee29-8e25-4c73-9938-5a8d6a997734")
+		)
+		(pin "2"
+			(uuid "2266cc84-4b3d-4c12-b832-f9ec760ed8aa")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_PHASE:C")
+		(at 104.14 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb036936-8acd-483f-ad90-e866b3a526a8")
+		(property "Reference" "C44"
+			(at 104.775 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µF"
+			(at 104.775 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OPEN_PHASE:C_0805_2012Metric"
+			(at 104.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 104.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 104.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B106KOQNNNE"
+			(at 104.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c01fc6d5-4593-4a16-a56f-614376a6985d")
+		)
+		(pin "2"
+			(uuid "9ae35b53-8f1b-42a5-a676-58f4f5eeb36b")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_PHASE:Conn_01x02")
+		(at 119.38 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21b441da-a506-4bda-8a71-8fcb4ab1f649")
+		(property "Reference" "J6"
+			(at 119.38 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B2B-PH-K-S"
+			(at 119.38 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OPEN_PHASE:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 119.38 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 119.38 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JST PH 2.0 mm, 2 broches, vertical, traversant : sortie ventilateur 5 V"
+			(at 119.38 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "JST"
+			(at 119.38 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "B2B-PH-K-S(LF)(SN)"
+			(at 119.38 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e84dc5a6-4ff9-40bb-97eb-731b0088b2e1")
+		)
+		(pin "2"
+			(uuid "022da6a1-03ff-4799-9d23-e89e8b203485")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+6V")
+		(at 68.58 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "137368ed-d9d5-4e75-9735-21b51a7f0b29")
+		(property "Reference" "#PWR083"
+			(at 68.58 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 68.58 159.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+6V\""
+			(at 68.58 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da3f8647-92f4-4b90-bec8-3749833a8079")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 109.22 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7e321ec5-da01-4fd0-aecc-9593a65c35e4")
+		(property "Reference" "#PWR084"
+			(at 109.22 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_FAN"
+			(at 109.22 159.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 109.22 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd97b0e9-cf86-42da-80da-44cbc17769c6")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "40c5139f-19a0-428f-b21d-9e1f9409cdff")
+		(property "Reference" "#PWR085"
+			(at 73.66 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 73.66 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56f9e607-1e3d-49e1-a4d3-69a6b42186a7")
+		)
+		(instances
+			(project "OPEN_PHASE"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)

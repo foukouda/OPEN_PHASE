@@ -28,6 +28,7 @@ Keep entries short: the `[Unreleased]` section is printed on the schematic Revis
 -   D6 PMEG2020EH (+3.3V -> +5VA): AVCC follows VDRIVE at power-up (AD7606C abs. max.)
 -   Test points TP1, TP2, TP7, TP8, TP13, TP14 placed on the bottom, with tags
 -   BOM: manufacturer part numbers on the 90 passives, diodes, LEDs and J4 (schematic and PCB fields)
+-   J6 fan output: JST PH 2-pin, 5 V from IC11 TPS7A2550 on +6V, always on, fan 0.1 A max
 
 ### Changed
 

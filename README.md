@@ -63,8 +63,9 @@ This revision has **no ERC / DRC error left**, but it is **not ordered yet**: ev
 | AD7606C-18 supply, reference and analog inputs | Drawn and routed |
 | AD7606C-18 digital interface (CONVST, BUSY, CS, SCLK, SDI, DOUTA–D, RESET, FRSTDATA) | Drawn: software mode (OS0–2 high), serial (PAR/SER SEL high), external reference (REF SELECT low), to the host connector J4. Drawn and routed |
 | +3.3V input | J4 pin 1, from the host |
+| Fan output | J6, JST PH 2-pin: 5 V from IC11 (TPS7A2550, linear regulator) on +6V, always on, for a 5 V fan of 0.1 A or less. Drawn and routed |
 | Power supply (LT8362, LTC6655, LT3045-1) | Drawn and routed. D6 (PMEG2020EH, +3.3V to +5VA) keeps AVCC within 0.3 V of VDRIVE at power-up |
-| BOM | Manufacturer and part number on every fitted part (`Manufacturer_Name`, `Manufacturer_Part_Number`). Passives: Murata / Samsung MLCC, Yageo for the 620 pF of C25 / C29 / C33 (C0G for the filters, X7R / X5R rated 16 V or more on the 5–6 V rails), Yageo RC 1 % thick film (the tolerance of simulation 08), Bourns CAT16 arrays. LEDs Würth 150060RS75000, J4 Würth 61301621021 |
+| BOM | Manufacturer and part number on every fitted part (`Manufacturer_Name`, `Manufacturer_Part_Number`). Passives: Murata / Samsung MLCC, Yageo for the 620 pF of C25 / C29 / C33 (C0G for the filters, X7R / X5R rated 16 V or more on the 5–6 V rails), Yageo RC 1 % thick film (the tolerance of simulation 08), Bourns CAT16 arrays. LEDs Würth 150060RS75000, J4 Würth 61301621021, J6 JST B2B-PH-K-S(LF)(SN), IC11 TI TPS7A2550DRVR |
 | ERC / DRC | ERC 0; DRC 0 errors, 8 warnings (4 copper slivers on In2, 4 footprints edited on the board: IC1, J3, J4, J5); schematic parity 0. CI runs the `PRELIMINARY` variant (no ERC/DRC gate) |
 
 See [DESIGN REVIEW](#design-review) for the points found while documenting and simulating the design.
@@ -91,6 +92,7 @@ See [DESIGN REVIEW](#design-review) for the points found while documenting and s
 | Voltage channel bandwidth | 48.5 kHz (phase U: divider + Re1 = 1 kΩ, R19 = 9.1 kΩ, C31 = 180 pF) |
 | Phase connectors | 2 × Amass MR60PW (J1 = IN-U/V/W from the ESC, J2 = OUT-U/V/W to the motor), 35 A |
 | Battery connectors | 2 × Amass XT60PW (J3 = IN-B from the battery, J5 = OUT-B to the ESC), 30 A |
+| Fan connector | J6, JST PH 2.0 mm vertical (B2B-PH-K-S): pin 1 = +5 V, pin 2 = GND. 5 V fan, 2 wires, 0.1 A max. Check the wire order of the fan cable: pin 1 is on the side of the FAN 5V label |
 
 ### ADC channel assignment
 
@@ -111,7 +113,7 @@ Current sign: IN+ of each INA241 is on the output side of the shunt (J2 for the 
 
 ### Power budget
 
-Power chain: **+3.3 V (host) → LT8362 → +6 V → LTC6655 + LT3045-1 → +5VA / +2.5VA**
+Power chain: **+3.3 V (host) → LT8362 → +6 V → LTC6655 + LT3045-1 → +5VA / +2.5VA**; fan: **+6 V → IC11 TPS7A2550 → 5 V on J6**
 
 | Load | Rail | Typical current |
 | --- | --- | --- |
@@ -121,6 +123,8 @@ Power chain: **+3.3 V (host) → LT8362 → +6 V → LTC6655 + LT3045-1 → +5VA
 | **Total on +6V** (simulated, 1 MSPS) | **+6V** | **68 mA** |
 | AD7606C-18 VDRIVE | +3.3V | < 2 mA |
 | **Board total** (simulated, 1 MSPS) | **+3.3V** | **≈ 133 mA (0.44 W)** |
+| Fan on J6 (5 V from IC11, linear: 0.1 W lost in IC11) | +6V | 0.1 A max |
+| **Board total with a 0.1 A fan** (boost efficiency 85 % assumed, not simulated) | **+3.3V** | **≈ 0.35 A (1.15 W)** |
 
 ### Physical specifications
 
@@ -146,7 +150,7 @@ Five functional hierarchical sheets (under `Project Architecture`), plus the doc
 | --- | --- |
 | `AD7606C-18_ADC` (`AD7606C-18 - ADC.kicad_sch`) | AD7606C-18 (IC1). AVCC = +5VA (C20, C35, C38), VDRIVE = +3.3V (C21), REFIN/REFOUT = +2.5VA (C41), REFCAPA/REFCAPB joined on C39 (10 µF), REGCAP pins on C36 / C37 (1 µF each). The eight analog input pairs come from the INA241 sheet through global labels. |
 | `INA241_Phase_Sense` (`INA241 - Phase Sensing.kicad_sch`) | Four channels on the same circuit: phases U, V, W and the battery line B. Shunt R1 / R4 / R7 / R9 with Kelvin connection to IC2 / IC4 / IC6 / IC10 (INA241A4, VS = +5VA, REF1 = REF2 = +2.5VA), output filter 33 Ω + 620 pF (1 nF on the battery line). Voltage divider 40.2 kΩ / 10 kΩ, 1 kΩ + 180 pF. 9.1 kΩ return resistor on every negative ADC input. |
-| `Connectors` (`Connectors.kicad_sch`) | J1 and J2, Amass MR60PW: pins 1–3 = phases, mounting pins 4–5 = GND. J3 (XT60PW-F) and J5 (XT60PW-M): pin 2 = battery line, through the shunt R9; pin 1 not connected; mounting pins = GND. J4, 2 × 8 pin header 2.54 mm (horizontal, for Dupont wires) to the host: pin 1 = +3.3V, pins 2, 4, 8, 10 = GND, then CONVST (3), BUSY (5), RESET (6), CS (7), SCLK (9), SDI (11), FRSTDATA (12), DOUTA–D (13–16). |
+| `Connectors` (`Connectors.kicad_sch`) | J1 and J2, Amass MR60PW: pins 1–3 = phases, mounting pins 4–5 = GND. J3 (XT60PW-F) and J5 (XT60PW-M): pin 2 = battery line, through the shunt R9; pin 1 not connected; mounting pins = GND. J4, 2 × 8 pin header 2.54 mm (horizontal, for Dupont wires) to the host: pin 1 = +3.3V, pins 2, 4, 8, 10 = GND, then CONVST (3), BUSY (5), RESET (6), CS (7), SCLK (9), SDI (11), FRSTDATA (12), DOUTA–D (13–16). J6, JST PH 2-pin vertical: pin 1 = +5V_FAN from IC11 (TPS7A2550, 5.0 V, on +6V, EN tied to IN, PG not used), pin 2 = GND, for a 5 V fan. |
 | `Holes, Fiducials` (`Holes - Fiducials.kicad_sch`) | Four M3 mounting holes H1–H4 connected to GND. |
 | `Power_Supply` (`Power Supply - Analog Rails.kicad_sch`) | LT8362 boost (IC5, L1 = 2.2 µH, D2 = PMEG2020EH, 2 MHz, pulse-skipping, soft-start C24 = 10 nF). LTC6655-5 (IC7) and LTC6655-2.5 (IC3) references, each driving the SET pin of an LT3045-1 (IC8 / IC9) through 1 kΩ with 10 µF on SET. PGFB tied to IN (no Power-Good, no fast start-up), ILIM to GND, VIOC open. |
 
