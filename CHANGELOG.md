@@ -35,9 +35,11 @@ Keep entries short: the `[Unreleased]` section is printed on the schematic Revis
 -   Silkscreen: board name, version V1.0, box for the serial number
 -   Simulations: battery line heat, ground tie, J4 ESD, radiated emission (Simulation/simulation.json)
 -   README: PERFORMANCE section
+-   Simulations: maximum SCLK on the J4 cable, start-up with FB1
 
 ### Changed
 
+-   J4 note: SCLK 10 MHz maximum with Dupont wires (was 10 to 20 MHz)
 -   RN2: 100 -> 220 Ohm (slower DOUTA-D edges, less radiated emission)
 -   Silkscreen: Airborne texts drawn as shapes, the font is not necessary to make the Gerbers
 -   Renamed to OPEN_PHASE, KiCad 10

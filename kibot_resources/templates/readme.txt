@@ -332,10 +332,13 @@ Calculated on the routed board. No board has been built yet: bench and laborator
 | +3.3V plugged in through a 0.2 m cable | 4.7 A peak (14.4 A without FB1) |
 | Radiated emission of the boost converter, class B at 10 m | +27 dB margin |
 | Radiated emission of the J4 cable, 0.2 m | +6 dB at SCLK 2 MHz, 0 dB at 4 MHz, −4 dB at 10 MHz |
+| Maximum SCLK, data read on the falling edge | 14.4 MHz with a 0.1 m cable, 13.7 MHz with 0.2 m, 11.8 MHz with 0.5 m |
+| Start-up with FB1 and a 0.2 m cable | +6 V at 90 % after 0.91 ms, +3.3V stays above 3.19 V, 2.3 A peak from the host |
 
 - Radiated values are ±10 dB. They are not a conformity test.
 - The connectors set the continuous current: XT60PW 30 A, MR60PW 35 A. The 37 A and 92 A of the version table are peak measurement ranges, not continuous currents.
-- Keep the J4 cable at 20 cm or less, and SCLK as slow as the sample rate permits.
+- Keep the J4 cable at 20 cm or less, and SCLK as slow as the sample rate permits: 10 MHz maximum (≈ 235 kSPS), 4 MHz recommended (≈ 100 kSPS).
+- Not calculated yet: field coupling (openEMS) from the boost converter, the motor phases and SCLK into the measurement inputs.
 
 ### Why GND and GND1 touch at one point only
 

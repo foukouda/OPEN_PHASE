@@ -193,10 +193,10 @@
    0.2,
    0.5
   ],
-  "retard_max_ns": 40,
+  "retard_max_ns": 17,
   "setup_ns": 8,
   "sortie_carte": {
-   "r_ohm": 110,
+   "r_ohm": 230,
    "c_pF": 10
   },
   "filtre_hote": {
