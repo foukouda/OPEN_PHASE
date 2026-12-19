@@ -14658,6 +14658,7 @@ Reload time 3.002 s
 Rendering: 4 %
 Rendering: 7 %
 Rendering: 9 %
+Rendering: 10 %
 Rendering: 11 %
 Rendering: 12 %
 Rendering: 14 %
@@ -14670,6 +14671,7 @@ Rendering: 21 %
 Rendering: 22 %
 Rendering: 24 %
 Rendering: 26 %
+Rendering: 27 %
 Rendering: 28 %
 Rendering: 29 %
 Rendering: 30 %
@@ -14682,6 +14684,7 @@ Rendering: 45 %
 Rendering: 46 %
 Rendering: 48 %
 Rendering: 49 %
+Rendering: 50 %
 Rendering: 50 %
 Rendering: 51 %
 Rendering: 52 %
@@ -14700,6 +14703,7 @@ Rendering: 75 %
 Rendering: 77 %
 Rendering: 79 %
 Rendering: 81 %
+Rendering: 82 %
 Rendering: 82 %
 Rendering: 83 %
 Rendering: 84 %
@@ -15594,6 +15598,7 @@ Rendering: 35 %
 Rendering: 37 %
 Rendering: 39 %
 Rendering: 40 %
+Rendering: 41 %
 Rendering: 42 %
 Rendering: 43 %
 Rendering: 45 %
@@ -15612,6 +15617,7 @@ Rendering: 59 %
 Rendering: 61 %
 Rendering: 63 %
 Rendering: 64 %
+Rendering: 65 %
 Rendering: 66 %
 Rendering: 69 %
 Rendering: 71 %
@@ -15634,7 +15640,7 @@ Rendering: 91 %
 Rendering: 91 %
 Rendering: 93 %
 Rendering: 94 %
-Rendering: 96 %
+Rendering: 95 %
 Rendering: 97 %
 Rendering: 100 %
 Rendering: Post processing shader
@@ -16510,7 +16516,8 @@ Rendering: 20 %
 Rendering: 21 %
 Rendering: 25 %
 Rendering: 26 %
-Rendering: 28 %
+Rendering: 27 %
+Rendering: 29 %
 Rendering: 29 %
 Rendering: 31 %
 Rendering: 33 %
@@ -16521,6 +16528,7 @@ Rendering: 44 %
 Rendering: 46 %
 Rendering: 47 %
 Rendering: 48 %
+Rendering: 49 %
 Rendering: 49 %
 Rendering: 50 %
 Rendering: 51 %
@@ -16538,6 +16546,7 @@ Rendering: 76 %
 Rendering: 79 %
 Rendering: 81 %
 Rendering: 82 %
+Rendering: 83 %
 Rendering: 83 %
 Rendering: 84 %
 Rendering: 87 %
@@ -17456,6 +17465,7 @@ Rendering: 79 %
 Rendering: 80 %
 Rendering: 81 %
 Rendering: 82 %
+Rendering: 83 %
 Rendering: 83 %
 Rendering: 84 %
 Rendering: 85 %
