@@ -1,4 +1,4 @@
-_local_|2026-12-11|root|Local changes not committed|False|True
+_local_|2026-12-19|root|Local changes not committed|False|True
+ce798a6|2026-12-19|Siebert dimitry|V1.0: J4 ESD protection, +3.3V input filter, version on the board|True|True
 9f2dce3|2026-12-11|foukouda|Use a red solder mask and white silkscreen (JLCPCB colours)|False|True
 a2d2d1f|2026-12-11|foukouda|Rewrite the schematic notes in Simplified Technical English|True|False
-9371ee3|2026-12-11|foukouda|Add the J6 fan output: JST PH 2-pin, 5 V from IC11 TPS7A2550 on +6V|True|True
