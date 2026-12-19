@@ -138,9 +138,13 @@ Added
 
 -   README: PERFORMANCE section
 
+-   Simulations: maximum SCLK on the J4 cable, start-up with FB1
+
 ___________________________________
 
 Changed
+
+-   J4 note: SCLK 10 MHz maximum with Dupont wires (was 10 to 20 MHz)
 
 -   RN2: 100 -&gt; 220 Ohm (slower DOUTA-D edges, less radiated emission)
 
