@@ -1,0 +1,340 @@
+{
+ "mesure": {
+  "Courant de phase (INA241A4)": {
+   "pleine_echelle": 18,
+   "unite": "A",
+   "signal_mV": 1800,
+   "plage_mV": 10000,
+   "bits": 18,
+   "bipolaire": true,
+   "resistances_ohm": 33,
+   "ecart_C": 20,
+   "cadences": [
+    {
+     "Hz": 100000,
+     "bruit_uV": 550,
+     "bande_Hz": 25000
+    }
+   ],
+   "erreurs": [
+    {
+     "nom": "TolÃ©rance du shunt",
+     "type": "gain_ppm",
+     "max": 5000,
+     "corrigee_par": "Ã©talonnage du gain"
+    },
+    {
+     "nom": "EntrÃ©e de l'ADC dans R16",
+     "type": "offset_uV",
+     "typique": 15000,
+     "max": 15000,
+     "corrigee_par": "zÃ©ro Ã  0 A"
+    },
+    {
+     "nom": "DÃ©rive du gain",
+     "type": "gain_ppm_C",
+     "max": 82
+    },
+    {
+     "nom": "DÃ©rive du zÃ©ro",
+     "type": "offset_uV_C",
+     "max": 65
+    }
+   ]
+  }
+ },
+ "alim": {
+  "convertisseurs": {
+   "+6V": {
+    "type": "boost",
+    "entree_V": 3.3,
+    "sortie_V": 5.98,
+    "charge_mA": 68,
+    "frequence_MHz": 2,
+    "l_uH": 2.2,
+    "rl_mohm": 22,
+    "rds_ohm": 0.165,
+    "vf_V": 0.25,
+    "rd_ohm": 0.06,
+    "limite_A": 2.6,
+    "demarrage_ms": 1,
+    "duree_ms": 3,
+    "vref_V": 1.6,
+    "comp": {
+     "r_kohm": 36.5,
+     "c_nF": 1
+    },
+    "entree": [
+     {
+      "uF": 4.7,
+      "esr_mohm": 5
+     },
+     {
+      "uF": 0.1,
+      "esr_mohm": 20
+     },
+     {
+      "uF": 0.1,
+      "esr_mohm": 20
+     }
+    ],
+    "sortie": [
+     {
+      "uF": 22,
+      "esr_mohm": 5,
+      "esl_nH": 0
+     },
+     {
+      "uF": 4.7,
+      "esr_mohm": 5,
+      "esl_nH": 0
+     },
+     {
+      "uF": 4.7,
+      "esr_mohm": 5,
+      "esl_nH": 0
+     }
+    ],
+    "limites": {
+     "ondulation_mV": 5,
+     "crete_A": 4.6,
+     "sortie_max_V": 7
+    }
+   }
+  },
+  "ldo": {
+   "+5VA": {
+    "alimente_par": "+6V",
+    "sortie_V": 5,
+    "charge_mA": 55,
+    "repos_mA": 2.5,
+    "chute_V": 0.35,
+    "rejection_dB": [
+     [
+      1000,
+      84.8
+     ],
+     [
+      100000,
+      86.9
+     ],
+     [
+      2000000,
+      77.5
+     ]
+    ],
+    "limite_uV": 10
+   }
+  },
+  "schemas": {
+   "LTspice/06_Measurement_Channels_Step.asc": {
+    "vi_zero": {
+     "min": 2.48,
+     "max": 2.49
+    },
+    "vi_18a": {
+     "min": 0.68,
+     "max": 0.69
+    },
+    "vv_25v": {
+     "min": 4.97,
+     "max": 5.0
+    },
+    "vv_zero": {
+     "min": -0.001,
+     "max": 0.001
+    }
+   }
+  }
+ },
+ "alimentation": {
+  "tension_V": 3.3,
+  "r_source_ohm": 0.02,
+  "cable_m": [
+   0.2,
+   1
+  ],
+  "ferrite": {
+   "l_uH": 1.2,
+   "r_ohm": 600,
+   "rdc_ohm": 0.15
+  },
+  "condensateurs": [
+   {
+    "uF": 4.7,
+    "esr_mohm": 5
+   },
+   {
+    "uF": 0.1,
+    "esr_mohm": 20
+   },
+   {
+    "uF": 0.1,
+    "esr_mohm": 20
+   }
+  ],
+  "charge_ohm": 25,
+  "limite_V": 5.5
+ },
+ "ondulation": {
+  "frequence_MHz": 2,
+  "harmoniques_mA": [
+   137,
+   6.07,
+   11.8
+  ]
+ },
+ "bus": {
+  "tension_V": 3.3,
+  "frequence_MHz": 10,
+  "front_ns": 3,
+  "cable_m": [
+   0.1,
+   0.2,
+   0.5
+  ],
+  "retard_max_ns": 40,
+  "setup_ns": 8,
+  "sortie_carte": {
+   "r_ohm": 110,
+   "c_pF": 10
+  },
+  "filtre_hote": {
+   "r_ohm": 33,
+   "c_pF": 10
+  }
+ },
+ "esd": {
+  "niveau_kV": 4,
+  "limite_A": 1,
+  "tvs": {
+   "vf_V": 6,
+   "r_ohm": 0.4,
+   "l_nH": 0.5
+  },
+  "broches": {
+   "J4 signal": {
+    "rail_V": 3.3,
+    "reseau": [
+     "Lt p a 5n",
+     "R1 a b 100",
+     "Lu b q 5n",
+     "Cp q 0 5p"
+    ]
+   }
+  }
+ },
+ "rayonnement": {
+  "classe": "B",
+  "cables": {
+   "J4": {
+    "longueur_m": 0.2
+   },
+   "J1": {
+    "longueur_m": 0.3
+   }
+  },
+  "sources": {
+   "SPI 10 MHz sur J4": {
+    "type": "cable",
+    "cable": "J4",
+    "frequence_MHz": 10,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 220,
+     "c_pF": 20
+    }
+   },
+   "SPI 2 MHz sur J4": {
+    "type": "cable",
+    "cable": "J4",
+    "frequence_MHz": 2,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 220,
+     "c_pF": 20
+    }
+   },
+   "Boucle du boost": {
+    "type": "boucle",
+    "pastille": "IC5.14",
+    "aire_mm2": 7.2,
+    "frequence_MHz": 2,
+    "trapeze": {
+     "amplitude": 0.5,
+     "rapport": 0.55,
+     "front_ns": 5
+    }
+   },
+   "Noeud SW et L1": {
+    "type": "noeud",
+    "piece": "L1",
+    "taille_mm": [
+     4,
+     4
+    ],
+    "frequence_MHz": 2,
+    "trapeze": {
+     "amplitude": 6.2,
+     "rapport": 0.45,
+     "front_ns": 5
+    }
+   },
+   "Ondulation +3.3V sur J4": {
+    "type": "cable",
+    "cable": "J4",
+    "frequence_MHz": 2,
+    "par_condensateur": {
+     "c_pF": 10,
+     "esl_nH": 0.4,
+     "esr_mohm": 5
+    },
+    "trapeze": {
+     "amplitude": 6.2,
+     "rapport": 0.45,
+     "front_ns": 5
+    }
+   }
+  }
+ },
+ "chaleur": {
+  "ambiante_C": 25,
+  "cas": [
+   {
+    "nom": "Electronique seule, air libre",
+    "h": 10,
+    "pertes_mW": {
+     "IC1": 235,
+     "IC8": 56,
+     "IC9": 45,
+     "IC5": 60,
+     "IC11": 100,
+     "L1": 10,
+     "D2": 20,
+     "IC2": 12.5,
+     "IC4": 12.5,
+     "IC6": 12.5,
+     "IC10": 12.5,
+     "IC3": 30,
+     "IC7": 30
+    }
+   }
+  ],
+  "limites_C": {
+   "IC1": 85,
+   "IC8": 85,
+   "IC9": 85,
+   "IC11": 85,
+   "IC5": 85
+  },
+  "paires": []
+ }
+}

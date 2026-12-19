@@ -11,6 +11,339 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols
+		(symbol "OPEN_PHASE:TPD4E05U06"
+	 (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "D" (at 0 8.89 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "TPD4E05U06" (at 0 -19 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "TPD4E05U06_0_1" (rectangle (start -10.16 6.35) (end 10.16 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))(polyline (pts (xy 0 -5.08) (xy 0 -6.858)) (stroke (width 0.2) (type default)) (fill (type none)))(polyline (pts (xy -1.27 -6.858) (xy 1.27 -6.858) (xy 0 -8.382) (xy -1.27 -6.858)) (stroke (width 0.2) (type default)) (fill (type none)))(polyline (pts (xy -1.27 -9.906) (xy 1.27 -9.906) (xy 0 -8.382) (xy -1.27 -9.906)) (stroke (width 0.2) (type default)) (fill (type none)))(polyline (pts (xy -1.778 -7.874) (xy -1.27 -8.382) (xy 1.27 -8.382) (xy 1.778 -8.89)) (stroke (width 0.2) (type default)) (fill (type none)))(polyline (pts (xy 0 -9.906) (xy 0 -12.7)) (stroke (width 0.2) (type default)) (fill (type none)))(polyline (pts (xy -7.62 -5.08) (xy 7.62 -5.08)) (stroke (width 0.2) (type default)) (fill (type none)))(text "x4" (at 3.81 -8.382 0) (effects (font (size 1.27 1.27))))) (symbol "TPD4E05U06_1_1" (pin passive line (at -15.24 3.81 0) (length 5.08) (name "IO5" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 3.81 180) (length 5.08) (name "NC6" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 1.27 0) (length 5.08) (name "IO1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 1.27 180) (length 5.08) (name "NC10" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 -1.27 0) (length 5.08) (name "IO2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 -1.27 180) (length 5.08) (name "NC9" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))(pin passive line (at -15.24 -3.81 0) (length 5.08) (name "IO4" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin passive line (at 15.24 -3.81 180) (length 5.08) (name "NC7" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin passive line (at 0 -16.51 90) (length 3.81) (name "GND" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin passive line (at 0 -16.51 90) (length 3.81) (hide yes) (name "GND" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "OPEN_PHASE:TPD1E10B06"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPD1E10B06"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "OPEN_PHASE:Texas_DPY0002A_0.6x1mm_P0.65mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPD1E10B06_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPD1E10B06_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OPEN_PHASE:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "OPEN_PHASE:L_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C85833.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -3749,7 +4082,7 @@
 		)
 		(uuid "e67e4cee-4ca8-4d34-ad6c-f887ee8d1714")
 	)
-	(text_box "• MR60PW: 35 A max (temperature increase < 85 °C), 60 A peak, 600 V DC, contact ≤ 1.0 mΩ, −20 to 120 °C, UL94 V-0, IP40, 100 mating cycles.\n• XT60PW: 30 A continuous, 2 pins + 2 mounting pins.\n• NT1 (net tie) connects GND1 (pin 1, from J3 to J5) to the board GND at one point only. Thus the battery return current stays on its copper and does not go through the analog ground plane.\n• The board measures the voltage of each line on the output side (J2 / J5), after the shunt.\n• The README gives \"pin 1 not connected\" for J3 / J5. This is incorrect: the schematic connects this pin to GND1."
+	(text_box "• MR60PW: 35 A max (temperature increase < 85 °C), 60 A peak, 600 V DC, contact ≤ 1.0 mΩ, −20 to 120 °C, UL94 V-0, IP40, 100 mating cycles.\n• XT60PW: 30 A continuous, 2 pins + 2 mounting pins.\n• NT1 (net tie) connects GND1 (pin 1, from J3 to J5) to the board GND at one point only. Thus the battery return current stays on its copper and does not go through the analog ground plane.\n• The board measures the voltage of each line on the output side (J2 / J5), after the shunt."
 		(exclude_from_sim no)
 		(at 270.51 73.34 0)
 		(size 102.87 22)
@@ -7802,83 +8135,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 205.74 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f3a0f9aa-1c6c-4248-9abb-5bf73b51480e")
-		(property "Reference" "#PWR070"
-			(at 205.74 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 205.74 101.854 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 205.74 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 205.74 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a5f0ae6e-07f4-4692-9d0c-f2291898b132")
-		)
-		(instances
-			(project "OPEN_PHASE"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61"
-					(reference "#PWR070")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 57.15 269.24 0)
 		(unit 1)
@@ -8917,4 +9173,205 @@
 			)
 		)
 	)
+	(symbol (lib_id "OPEN_PHASE:TPD4E05U06") (at 85.09 69.85 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "013b7620-40ca-5472-84f5-dbde435ce2a7")
+		(property "Reference" "D7" (at 74.93 62.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPD4E05U06" (at 80.01 62.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm" (at 85.09 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf" (at 85.09 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through" (at 85.09 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Name" "Texas Instruments" (at 85.09 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "TPD4E05U06DQAR" (at 85.09 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "fd4248c6-2075-59a5-8cfd-3e6c206c2cad"))
+		(pin "2" (uuid "a6c7f80c-dfde-560b-9b52-ad29cb3ad4d0"))
+		(pin "3" (uuid "a6149aaf-a8ae-5a67-9c79-98f44bb0e67c"))
+		(pin "4" (uuid "dbdf36a6-9e87-52bf-b906-f2dbf8609507"))
+		(pin "5" (uuid "d1fcdc27-2ab6-5228-b28c-6333d6d42718"))
+		(pin "6" (uuid "bbe0d416-f015-5f11-ac7c-b7ff720a25a8"))
+		(pin "7" (uuid "8ce4a730-9143-506f-be4d-fa58cf2a0ec8"))
+		(pin "8" (uuid "419260a7-0d2c-53f9-93bb-b9d531094062"))
+		(pin "9" (uuid "febe607e-33a0-5d7c-8140-6600e3ec05ce"))
+		(pin "10" (uuid "c4305185-c69c-58c9-b367-e88744b6e0ae"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "D7") (unit 1))))
+	)
+	(global_label "ADC_DOUTA" (shape input) (at 69.85 66.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d4bd35e9-4606-5d0c-bac4-48a8ae261ee6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.85 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTA" (shape input) (at 100.33 66.04 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fe33e014-2e5c-5024-9b02-3132261571ac") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 100.33 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTD" (shape input) (at 69.85 68.58 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "592a4d43-e90b-53cd-b397-e6cbd4aae673") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.85 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTD" (shape input) (at 100.33 68.58 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6c817c26-8e94-5d87-9eac-b40bd94909e3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 100.33 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTC" (shape input) (at 69.85 71.12 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5ee9bb71-6ef7-5502-b33d-53b65e68963a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.85 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTC" (shape input) (at 100.33 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "51736224-8c60-5229-ba15-24b41b6ba92d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 100.33 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTB" (shape input) (at 69.85 73.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8bda1269-c14d-57df-80f9-ad418d68d209") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 69.85 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_DOUTB" (shape input) (at 100.33 73.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c80b4db3-c82b-5be4-aa00-eb1244ddff77") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 100.33 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(symbol (lib_id "power:GND") (at 85.09 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5c4aeadd-536c-5bc7-a6b8-c9e30e31dfbf")
+		(property "Reference" "#PWR090" (at 85.09 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (at 85.09 90.96 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "e4250bbb-7c09-500f-b4d7-071b60a6c3ad"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "#PWR090") (unit 1))))
+	)
+	(symbol (lib_id "OPEN_PHASE:TPD4E05U06") (at 157.48 69.85 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a03678d6-22bc-5765-b705-5a3d47e84a84")
+		(property "Reference" "D8" (at 147.32 62.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPD4E05U06" (at 152.4 62.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm" (at 157.48 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf" (at 157.48 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through" (at 157.48 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Name" "Texas Instruments" (at 157.48 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "TPD4E05U06DQAR" (at 157.48 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "62ac2f35-8816-5fbe-9a82-0019acf2db50"))
+		(pin "2" (uuid "25ec6f0d-668f-5757-adc3-c3019c89c3f6"))
+		(pin "3" (uuid "351647d7-d316-5f8e-9b16-f82778c96769"))
+		(pin "4" (uuid "406bba34-af2b-58fa-a37c-c7653bf76b4a"))
+		(pin "5" (uuid "0f1453f9-90b4-5ca5-8b5e-b75dc224a306"))
+		(pin "6" (uuid "d57be84e-c673-5090-8a4c-ee99386e2cc0"))
+		(pin "7" (uuid "56aae0a4-d928-57eb-a4d5-f3bbfa8b64c2"))
+		(pin "8" (uuid "e1e2cb08-b84a-5e80-b10d-8598c50f9654"))
+		(pin "9" (uuid "659f8e96-93b3-5d8e-9dbb-9711f819b237"))
+		(pin "10" (uuid "0d927ad9-e100-5047-ad92-5ac5994d31eb"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "D8") (unit 1))))
+	)
+	(global_label "ADC_~{CS}" (shape input) (at 142.24 66.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "957393f3-1452-52e1-a236-d3f2ed495598") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 142.24 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_~{CS}" (shape input) (at 172.72 66.04 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9b0a7c5e-2c3c-5274-af1f-85f6177dbeb2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_SDI" (shape input) (at 142.24 68.58 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "478c1581-03fe-5c57-9be6-7e2122294fa3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 142.24 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_SDI" (shape input) (at 172.72 68.58 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7b8807c4-cd2c-5a89-88e1-2e29f4d5d6f6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_FRSTDATA" (shape input) (at 142.24 71.12 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6a7aed2b-b097-5b35-adf8-b125efa3e23d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 142.24 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_FRSTDATA" (shape input) (at 172.72 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "456bb883-3234-51aa-9ef4-316b32d21fcf") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_SCLK" (shape input) (at 142.24 73.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dabc3833-cff6-50c6-81c9-b70dd08e5ac9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 142.24 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_SCLK" (shape input) (at 172.72 73.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c76b0347-0498-5709-af69-c7e795f92187") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(symbol (lib_id "power:GND") (at 157.48 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a9b217a3-4aeb-56c9-9ecb-bfce8a4563c1")
+		(property "Reference" "#PWR091" (at 157.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (at 157.48 90.96 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "953489b8-fce2-5a4c-ab80-e5a602395984"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "#PWR091") (unit 1))))
+	)
+	(symbol (lib_id "OPEN_PHASE:TPD4E05U06") (at 229.87 69.85 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "d4e614ca-fa6a-5e68-b6d4-c3682dc3a08c")
+		(property "Reference" "D9" (at 219.71 62.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPD4E05U06" (at 224.79 62.23 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm" (at 229.87 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf" (at 229.87 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through" (at 229.87 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Name" "Texas Instruments" (at 229.87 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "TPD4E05U06DQAR" (at 229.87 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c152beeb-5db5-55c5-a6cb-61e46004b7d2"))
+		(pin "2" (uuid "8e4cebfe-a5f3-5e06-a7e9-3244b437d985"))
+		(pin "3" (uuid "90816127-ddb6-577e-84ed-01edb9753317"))
+		(pin "4" (uuid "97b104a3-704a-5c18-adb3-b047fc0bd04b"))
+		(pin "5" (uuid "b85dd917-18c8-5b41-8043-62d39f387b1c"))
+		(pin "6" (uuid "8edc2175-afb5-5190-b659-d2be9229e2ae"))
+		(pin "7" (uuid "ce754425-9576-5844-b3a8-805b84e73549"))
+		(pin "8" (uuid "0ba7eba3-0fa3-511d-a7cb-50f7b6a4a119"))
+		(pin "9" (uuid "902adbaa-4cb6-59a4-91d6-040e1384b650"))
+		(pin "10" (uuid "fb484dab-9852-51c5-9c7b-781f655ab977"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "D9") (unit 1))))
+	)
+	(no_connect (at 214.63 66.04) (uuid "e0bc6062-ffd1-531b-bbd0-124c98f290fc"))
+	(no_connect (at 245.11 66.04) (uuid "d4da32ef-e663-5d27-8ff6-8e4419984cdc"))
+	(global_label "ADC_BUSY" (shape input) (at 214.63 68.58 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fc19829a-168c-5e15-87d0-769b1444906b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 214.63 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_BUSY" (shape input) (at 245.11 68.58 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a953541d-48ef-5646-b377-a1656a1825c9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 245.11 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_RESET" (shape input) (at 214.63 71.12 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8a267c20-0524-52df-8deb-ed27bf6d36f0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 214.63 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_RESET" (shape input) (at 245.11 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "41b2d52e-7e02-5932-8715-16fcf27f08ba") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 245.11 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_CONVST" (shape input) (at 214.63 73.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "54bd34d7-9d64-5442-9731-1eb71b7a6074") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 214.63 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(global_label "ADC_CONVST" (shape input) (at 245.11 73.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "165dceb5-a0af-57bb-b481-f992934d5cd6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 245.11 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(symbol (lib_id "power:GND") (at 229.87 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f7e4d0c5-d977-58cb-b2c7-19dc8729068e")
+		(property "Reference" "#PWR092" (at 229.87 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (at 229.87 90.96 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2811a0d8-1908-5308-879a-8344ad5a029f"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "#PWR092") (unit 1))))
+	)
+	(global_label "+3.3V_IN" (shape input) (at 203.2 143.51 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4f6e362a-792b-54de-ae6f-be58335e287f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 203.2 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 203.2 143.51) (xy 209.55 143.51)) (stroke (width 0) (type default)) (uuid "92730fcf-bd42-5d9b-ad5c-3cd27c37b6a2"))
+	(wire (pts (xy 209.55 143.51) (xy 219.71 143.51)) (stroke (width 0) (type default)) (uuid "c2c27c4e-f172-5eab-96fc-6923c7574e7d"))
+	(junction (at 209.55 143.51) (diameter 0) (color 0 0 0 0) (uuid "fe28c40f-068f-58d8-ab7f-da8d1bb5ad77"))
+	(wire (pts (xy 209.55 143.51) (xy 209.55 146.05)) (stroke (width 0) (type default)) (uuid "de2a4b6c-d6e7-5177-a60b-f4ba0c247336"))
+	(symbol (lib_id "OPEN_PHASE:TPD1E10B06") (at 209.55 149.86 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "683a8345-c322-5025-978e-d4b1021a7505")
+		(property "Reference" "D10" (at 212.09 149.225 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TPD1E10B06" (at 212.09 151.13 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "OPEN_PHASE:Texas_DPY0002A_0.6x1mm_P0.65mm" (at 209.55 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf" (at 209.55 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2" (at 209.55 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Name" "Texas Instruments" (at 209.55 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "TPD1E10B06DPYR" (at 209.55 149.86 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "825fc725-3ed5-5d94-818c-6979101981b7"))
+		(pin "2" (uuid "781ef504-52e2-557c-8c8c-5754a522d2d1"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "D10") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 209.55 153.67 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "d629c78c-a834-58e7-ab80-f799660fb19d")
+		(property "Reference" "#PWR093" (at 209.55 153.67 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (at 209.55 158.27 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "19cf3ed7-f07d-5192-858e-cda22ede5a33"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "#PWR093") (unit 1))))
+	)
+	(symbol (lib_id "OPEN_PHASE:FerriteBead") (at 223.52 143.51 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8aedeeab-c263-5796-936f-698ea32fcad1")
+		(property "Reference" "FB1" (at 217.17 137.795 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "600Ω@100MHz" (at 217.17 139.7 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "OPEN_PHASE:L_0603_1608Metric" (at 223.52 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C85833.html" (at 223.52 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Description" "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603" (at 223.52 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Name" "Murata" (at 223.52 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer_Part_Number" "BLM18KG601SN1D" (at 223.52 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "3041668a-5d14-5248-a844-dc56604a2754"))
+		(pin "2" (uuid "40f9bc97-1be3-58d2-8020-5e1a223527e8"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "FB1") (unit 1))))
+	)
+	(wire (pts (xy 227.33 143.51) (xy 236.22 143.51)) (stroke (width 0) (type default)) (uuid "dd1fef03-083f-5aa4-b1f5-ac0a269bb06a"))
+	(wire (pts (xy 236.22 143.51) (xy 246.38 143.51)) (stroke (width 0) (type default)) (uuid "8d70bcfa-a4f4-55ca-8252-72b2a94559c1"))
+	(junction (at 236.22 143.51) (diameter 0) (color 0 0 0 0) (uuid "d286f104-6de7-5595-8da2-e8109881a843"))
+	(symbol (lib_id "power:+3.3V") (at 236.22 143.51 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9f4caabf-ab29-5609-925d-8e0b529e3c40")
+		(property "Reference" "#PWR094" (at 236.22 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+3.3V" (at 236.22 139.91 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "70e2a608-b7df-54d1-bf33-de8224fa7b21"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "#PWR094") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 246.38 143.51 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2b8a0c7d-bfdd-56b3-9e26-cc25eac505bb")
+		(property "Reference" "#FLG07" (at 246.38 143.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "PWR_FLAG" (at 246.38 139.7 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "786eb109-ee5a-5418-911b-4c207e04f0a4"))
+		(instances (project "OPEN_PHASE" (path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61" (reference "#FLG07") (unit 1))))
+	)
+	(text_box "J4 PROTECTION   ·   ESD AND EMC"
+		(exclude_from_sim no)
+		(at 48.26 47.63 0)
+		(size 215.9 5.08)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 82 165 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "d2d6d933-cfc7-50eb-a7be-f66402c3ecb1")
+	)
+	(text_box "• D7-D9: one ESD channel on each J4 signal, before the series resistors. Simulated 4 kV contact pulse into a pin: 14.8 A without, 0.13 A with.\n• FB1 and D10 (below J4): filter and clamp on the +3.3V input. RN2 is 220 Ω to slow the DOUTA-D edges: the J4 cable is the main source of radiated emission, keep it at 20 cm or less."
+		(exclude_from_sim no)
+		(at 48.26 52.71 0)
+		(size 215.9 7.62)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 228 238 250 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "85d355ec-41bc-57c7-8f1d-fe745913a103")
+	)
+	(global_label "+3.3V_IN" (shape input) (at 205.74 105.41 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cebf352f-80f4-56f4-8a20-b658d355f3a8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 205.74 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
 )

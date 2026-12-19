@@ -8561,7 +8561,7 @@
 				)
 			)
 		)
-		(property "Value" "RP_100Ω"
+		(property "Value" "RP_220Ω"
 			(at 218.44 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8615,7 +8615,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CAT16-101J4LF"
+		(property "Manufacturer_Part_Number" "CAT16-221J4LF"
 			(at 218.44 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)

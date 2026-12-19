@@ -327,7 +327,7 @@ class PhasePaths:
                 length = self.tdiel[l] + (self.tcu[l] + self.tcu[l + 1]) / 2
                 va.append(c1); vb.append(c2); vid.append(v)
                 vg.append(np.pi * via['drill'] * PLATING / (length * (flat_rho[c1] + flat_rho[c2]) / 2))
-        va, vb, vg, vid = np.array(va), np.array(vb), np.array(vg), np.array(vid)
+        va, vb, vg, vid = np.array(va, np.int64), np.array(vb, np.int64), np.array(vg, float), np.array(vid, np.int64)
         a += [va]; b += [vb]; g += [vg]
         for key, cells in self.pins_e.items():
             a.append(cells); b.append(np.full(len(cells), pin_node[key])); g.append(np.full(len(cells), G_PIN_E))
@@ -383,7 +383,7 @@ class PhasePaths:
                 shares[net] = [float(np.sum(cut_x[l][ic, :][m[l]]) / i) for l in range(4)]
             nets = [self.power.index(IN_NET[k]), self.power.index(OUT_NET[k])]
             pn = [float(p_cell[own == q].sum()) for q in nets]
-            vm = [float(via_max[[j for j, vv in enumerate(self.vias_e) if vv['net'] == net]].max())
+            vm = [float(via_max[[j for j, vv in enumerate(self.vias_e) if vv['net'] == net]].max(initial=0.0))
                   for net in (IN_NET[k], OUT_NET[k])]
             out['paths'][k] = {'I': i, 'i_shunt': float(i_sh),
                                'R_in': float((vp[ESC_SIDE] - vp['R.1']) / i), 'R_out': float((vp['R.4'] - vp[MOTOR_SIDE]) / i),

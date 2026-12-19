@@ -30,8 +30,16 @@ Keep entries short: the `[Unreleased]` section is printed on the schematic Revis
 -   BOM: manufacturer part numbers on the 90 passives, diodes, LEDs and J4 (schematic and PCB fields)
 -   J6 fan output: JST PH 2-pin, 5 V from IC11 TPS7A2550 on +6V, always on, fan 0.1 A max
 
+-   J4 ESD protection: D7, D8, D9 (TPD4E05U06) on the 11 signals, D10 (TPD1E10B06) on the +3.3V input
+-   FB1 (600 Ohm at 100 MHz) on the +3.3V input, new net +3.3V_IN
+-   Silkscreen: board name, version V1.0, box for the serial number
+-   Simulations: battery line heat, ground tie, J4 ESD, radiated emission (Simulation/simulation.json)
+-   README: PERFORMANCE section
+
 ### Changed
 
+-   RN2: 100 -> 220 Ohm (slower DOUTA-D edges, less radiated emission)
+-   Silkscreen: Airborne texts drawn as shapes, the font is not necessary to make the Gerbers
 -   Renamed to OPEN_PHASE, KiCad 10
 -   Sheets named after their function
 -   IC3: LTC6655LN-2.5 -> LTC6655-2.5 (pin 6 = VOUT_S)
