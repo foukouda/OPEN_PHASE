@@ -276,11 +276,12 @@ This revision has **no ERC / DRC error left**, but it is **not ordered yet**: ev
 | Analog front-end (shunts, INA241A4, dividers, input filters) | Drawn and routed |
 | AD7606C-18 supply, reference and analog inputs | Drawn and routed |
 | AD7606C-18 digital interface (CONVST, BUSY, CS, SCLK, SDI, DOUTA–D, RESET, FRSTDATA) | Drawn: software mode (OS0–2 high), serial (PAR/SER SEL high), external reference (REF SELECT low), to the host connector J4. Drawn and routed |
-| +3.3V input | J4 pin 1, from the host |
+| +3.3V input | J4 pin 1, from the host, through the ferrite bead FB1, with the ESD diode D10 |
+| J4 ESD protection | D7, D8, D9 (TPD4E05U06), one channel on each signal. RN2 = 220 Ω to slow the DOUTA–D edges |
 | Fan output | J6, JST PH 2-pin: 5 V from IC11 (TPS7A2550, linear regulator) on +6V, always on, for a 5 V fan of 0.1 A or less. Drawn and routed |
 | Power supply (LT8362, LTC6655, LT3045-1) | Drawn and routed. D6 (PMEG2020EH, +3.3V to +5VA) keeps AVCC within 0.3 V of VDRIVE at power-up |
 | BOM | Manufacturer and part number on every fitted part (`Manufacturer_Name`, `Manufacturer_Part_Number`). Passives: Murata / Samsung MLCC, Yageo for the 620 pF of C25 / C29 / C33 (C0G for the filters, X7R / X5R rated 16 V or more on the 5–6 V rails), Yageo RC 1 % thick film (the tolerance of simulation 08), Bourns CAT16 arrays. LEDs Würth 150060RS75000, J4 Würth 61301621021, J6 JST B2B-PH-K-S(LF)(SN), IC11 TI TPS7A2550DRVR |
-| ERC / DRC | ERC 0; DRC 0 errors, 8 warnings (4 copper slivers on In2, 4 footprints edited on the board: IC1, J3, J4, J5); schematic parity 0. CI runs the `PRELIMINARY` variant (no ERC/DRC gate) |
+| ERC / DRC | ERC 0; DRC 0 errors, 0 warnings; schematic parity 0. CI runs the `PRELIMINARY` variant (no ERC/DRC gate) |
 
 See [DESIGN REVIEW](#design-review) for the points found while documenting and simulating the design.
 
@@ -364,7 +365,7 @@ Five functional hierarchical sheets (under `Project Architecture`), plus the doc
 | --- | --- |
 | `AD7606C-18_ADC` (`AD7606C-18 - ADC.kicad_sch`) | AD7606C-18 (IC1). AVCC = +5VA (C20, C35, C38), VDRIVE = +3.3V (C21), REFIN/REFOUT = +2.5VA (C41), REFCAPA/REFCAPB joined on C39 (10 µF), REGCAP pins on C36 / C37 (1 µF each). The eight analog input pairs come from the INA241 sheet through global labels. |
 | `INA241_Phase_Sense` (`INA241 - Phase Sensing.kicad_sch`) | Four channels on the same circuit: phases U, V, W and the battery line B. Shunt R1 / R4 / R7 / R9 with Kelvin connection to IC2 / IC4 / IC6 / IC10 (INA241A4, VS = +5VA, REF1 = REF2 = +2.5VA), output filter 33 Ω + 620 pF (1 nF on the battery line). Voltage divider 40.2 kΩ / 10 kΩ, 1 kΩ + 180 pF. 9.1 kΩ return resistor on every negative ADC input. |
-| `Connectors` (`Connectors.kicad_sch`) | J1 and J2, Amass MR60PW: pins 1–3 = phases, mounting pins 4–5 = GND. J3 (XT60PW-F) and J5 (XT60PW-M): pin 2 = battery line, through the shunt R9; pin 1 not connected; mounting pins = GND. J4, 2 × 8 pin header 2.54 mm (horizontal, for Dupont wires) to the host: pin 1 = +3.3V, pins 2, 4, 8, 10 = GND, then CONVST (3), BUSY (5), RESET (6), CS (7), SCLK (9), SDI (11), FRSTDATA (12), DOUTA–D (13–16). J6, JST PH 2-pin vertical: pin 1 = +5V_FAN from IC11 (TPS7A2550, 5.0 V, on +6V, EN tied to IN, PG not used), pin 2 = GND, for a 5 V fan. |
+| `Connectors` (`Connectors.kicad_sch`) | J1 and J2, Amass MR60PW: pins 1–3 = phases, mounting pins 4–5 = GND. J3 (XT60PW-F) and J5 (XT60PW-M): pin 2 = battery line, through the shunt R9; pin 1 = battery return (GND1), tied to GND at NT1 only; mounting pins = GND. J4, 2 × 8 pin header 2.54 mm (horizontal, for Dupont wires) to the host: pin 1 = +3.3V, pins 2, 4, 8, 10 = GND, then CONVST (3), BUSY (5), RESET (6), CS (7), SCLK (9), SDI (11), FRSTDATA (12), DOUTA–D (13–16). J6, JST PH 2-pin vertical: pin 1 = +5V_FAN from IC11 (TPS7A2550, 5.0 V, on +6V, EN tied to IN, PG not used), pin 2 = GND, for a 5 V fan. |
 | `Holes, Fiducials` (`Holes - Fiducials.kicad_sch`) | Four M3 mounting holes H1–H4 connected to GND. |
 | `Power_Supply` (`Power Supply - Analog Rails.kicad_sch`) | LT8362 boost (IC5, L1 = 2.2 µH, D2 = PMEG2020EH, 2 MHz, pulse-skipping, soft-start C24 = 10 nF). LTC6655-5 (IC7) and LTC6655-2.5 (IC3) references, each driving the SET pin of an LT3045-1 (IC8 / IC9) through 1 kΩ with 10 µF on SET. PGFB tied to IN (no Power-Good, no fast start-up), ILIM to GND, VIOC open. |
 
@@ -525,6 +526,42 @@ The phase power depends on the delay between the two channels. At 3.5 kHz a give
 </p>
 
 > Not covered: the common-mode rejection of the INA241A4 and its 1 µs output hold at each PWM edge (behavioural model), the layout, and the other two phases (the waveform is a single-phase equivalent). The PWM figures are for this test waveform; change the `.param` line of simulation 07 for another motor or another PWM frequency.
+
+***
+
+## PERFORMANCE (V1.0)
+
+Calculated on the routed board. No board has been built yet: bench and laboratory tests must confirm these values.
+
+| Subject | Result |
+| --- | --- |
+| Phase current, zero and gain calibrated, 20 K change | ±0.04 A at 18 A |
+| Noise of one sample, current channel | 5.5 mA rms |
+| Voltage channel, calibrated, 20 K change | ±0.33 % |
+| Hottest point, three phases and battery line together, 18 A rms | 53 °C (25 °C air, connector contacts at their maximum) |
+| Same, 25 A rms | 75 °C |
+| Same, 35 A rms | 114 °C. The shunts are above their 107 °C limit: do not use 35 A in all lines continuously without airflow |
+| Battery line alone, 35 A | 67 °C |
+| 4 kV contact discharge on a J4 signal, current into the pin | 0.13 A (14.8 A without D7–D9) |
+| +3.3V plugged in through a 0.2 m cable | 4.7 A peak (14.4 A without FB1) |
+| Radiated emission of the boost converter, class B at 10 m | +27 dB margin |
+| Radiated emission of the J4 cable, 0.2 m | +6 dB at SCLK 2 MHz, 0 dB at 4 MHz, −4 dB at 10 MHz |
+
+- Radiated values are ±10 dB. They are not a conformity test.
+- The connectors set the continuous current: XT60PW 30 A, MR60PW 35 A. The 37 A and 92 A of the version table are peak measurement ranges, not continuous currents.
+- Keep the J4 cable at 20 cm or less, and SCLK as slow as the sample rate permits.
+
+### Why GND and GND1 touch at one point only
+
+NT1 connects the battery return (GND1) to the measurement ground (GND). Calculated at 35 A on the battery line (`Simulation/Thermal/ground_tie.py`):
+
+| | One point (NT1) | Grounds fully joined |
+| --- | --- | --- |
+| Battery current in the measurement ground | 0 A | 14.6 A (42 %) |
+| Error on the current channels | 0 mA | 13 to 14 mA, and it follows the battery current |
+| Resistance of the battery return | 0.39 mΩ | 0.25 mΩ |
+
+NT1 is a 0.5 mm track. It is not a power connection: the battery return must go through J3 and J5 only.
 
 ***
 

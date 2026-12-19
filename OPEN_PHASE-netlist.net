@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-rwz5kk9m/OPEN_PHASE.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-c9zig0l3/OPEN_PHASE.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -15,7 +15,7 @@
 		(textvar
 			(name "FABRICATION_NOTES") "FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	FABRICATE PER IPC-6012A CLASS 2.\n\n2)	OUTLINE DEFINED IN SEPARATE GERBER FILE WITH\n	\"Edge_Cuts.GBR\" SUFFIX.\n\n	DIMENSIONS OF CIRCUMSIZED RECTANGLE SHOWN ON THIS\n	DRAWING FOR REFERENCE ONLY.\n\n3)	SEE SEPARATE DRILL FILES WITH \".DRL\" SUFFIX \n	FOR HOLE LOCATIONS.\n\n	SELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING \n	FOR REFERENCE ONLY.\n\n4)	SURFACE FINISH: IMMERSION GOLD\n\n5)	SOLDERMASK ON BOTH SIDES OF THE BOARD SHALL \n	BE LPI, COLOR RED.\n\n6)	SILK SCREEN LEGEND TO BE APPLIED PER LAYER \n	STACKUP USING WHITE NON-CONDUCTIVE EPOXY INK.\n\n7)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS \n	SOLDERMASK OPENED IN GERBER.\n\n8)	VENDOR SHOULD FOLLOW ROHS COMPLIANT PROCESS \n	AND Pb FREE FOR MANUFACTURING\n\n9)	PCB MATERIAL REQUIREMENTS:\n\n	A.	FLAMMABILITY RATING MUST MEET OR EXCEED \n		UL94V-0 REQUIREMENTS.\n	B.	Tg 170 C OR EQUIVALENT.\n	C.	EQUIVALENT MATERIAL SHALL BE RoHS COMPLIANT, \n		HALOGEN FREE AND APPROVED BY OPEN THRUST LAB.\n\n10)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:\n\n	BOARD SIZE				65.050 × 77.500 mm\n	BOARD THICKNESS		1.660 mm\n	TRACE WIDTH			0.200 mm\n	TRACE TO TRACE		0.200 mm\n	MIN. HOLE (PTH)			0.250 mm\n	MIN. HOLE (NPTH)		N/A mm\n	ANNULAR RING			0.150 mm\n	COPPER TO HOLE		0.254 mm\n	COPPER TO EDGE		0.250 mm\n	HOLE TO HOLE			0.254 mm\n\n11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.\n\n12)	CONFIRM SPACE WIDTHS AND SPACINGS.")
 		(textvar
-			(name "GIT_HASH_PCB") "9f2dce3")
+			(name "GIT_HASH_PCB") "ce798a6")
 		(textvar
 			(name "GIT_HASH_SCH") "a2d2d1f")
 		(textvar
@@ -35,11 +35,11 @@
 			(name "RELEASE_BODY_1.1.0")
 		)
 		(textvar
-			(name "RELEASE_BODY_UNRELEASED") "___________________________________\n\nAdded\n\n-   4x PBV 1 mOhm shunt + INA241A2 (20 V/V)\n\n-   4x voltage divider 40.2k / 10k\n\n-   AD7606C-18 ADC, 8 inputs used\n\n-   +3.3V -> LT8362 6 V -> LT3045-1 +5VA / +2.5VA\n\n-   Self-contained libs and 3D models (lib/)\n\n-   LTspice simulations (Simulation/LTspice)\n\n-   Predicted measurement quality (sim 07, 08)\n\n-   openEMS shunt inductance model (Simulation/openEMS)\n\n-   Thermal / current density model (Simulation/Thermal)\n\n-   3D animation (Images/OPEN_PHASE.mp4)\n\n-   J4 host header 2x8: AD7606C serial, software mode\n\n-   Test points TP1-TP16\n\n-   4x rail indicator LED (D1, D3-D5), about 1 mA each\n\n-   Silkscreen: rail names at the LEDs, test point tags, OSHW logo\n\n-   100 Ohm in series on the 11 J4 lines: RN1, RN2 (4x0603 array, as OPEN_WEIGHT), R39-R41, bottom side\n\n-   100k pull-up on CS (R42), pull-downs on CONVST (R43) and RESET (R44)\n\n-   Silkscreen: board version table (INA241 A5/A4/A3/A2: motor cells, mV/A, peak current), fitted version ticked\n\n-   D6 PMEG2020EH (+3.3V -> +5VA): AVCC follows VDRIVE at power-up (AD7606C abs. max.)\n\n-   Test points TP1, TP2, TP7, TP8, TP13, TP14 placed on the bottom, with tags\n\n-   BOM: manufacturer part numbers on the 90 passives, diodes, LEDs and J4 (schematic and PCB fields)\n\n-   J6 fan output: JST PH 2-pin, 5 V from IC11 TPS7A2550 on +6V, always on, fan 0.1 A max\n\n___________________________________\n\nChanged\n\n-   Renamed to OPEN_PHASE, KiCad 10\n\n-   Sheets named after their function\n\n-   IC3: LTC6655LN-2.5 -> LTC6655-2.5 (pin 6 = VOUT_S)\n\n-   R12: 49.9k -> 24.9k (+2.5VA = 2.500 V)\n\n-   L1: 744373965022 -> WE-MAPI 4030 74438357022 (4.1 x 4.1 mm)\n\n-   Solder mask red (JLCPCB), silkscreen white\n\n-   Nets renamed SHUNT_*, INA_*, ADC_*\n\n-   IC1 AGND pin 26, REFGND pin 46 to GND\n\n-   IC8, IC9: thermal vias on exposed pad 13\n\n-   Licence: MIT -> CERN-OHL-P v2\n\n-   README / HTML logo: INGENIERIE FRANCE badge\n\n-   TP15 / TP16 on the AD7606C side of the series resistors\n\n-   Power planes IN/OUT U, V, W, B: 744 stitching vias removed\n\n-   IC2, IC4, IC6, IC10: INA241A2 -> INA241A4 (100 V/V, 100 mV/A, ±23 A), version for 1205.5 motors on 1S\n\n-   Courtyards to IPC-7351 level C (0.1 mm) on passives, LEDs, SOP/SON, LT8362, MAPI-4030, SOD-123F\n\n-   LED footprint copied into the project library (lib/)\n\n-   R1, R4, R7, R9: PBV-R001-F1-1.0 -> PBV-R001-F1-0.5 (shunt ±1 % -> ±0.5 %, as in simulation 08)\n\n-   Simulations 05-08 rerun with the INA241A4 (100 V/V, 18 A test current, 1205.5 motor on 1S in sim 07)\n\n-   C25, C29, C33: 1 nF -> 620 pF (Yageo CC0603JRNPO9BN621), phase current filter 17.5 -> 28.1 kHz (#11)\n\n-   Simulations 05-08 rerun with 620 pF, 2.5 nH run added to sim 07\n\n-   Schematic notes in ASD-STE100 Simplified Technical English (English, was French)\n\n___________________________________\n\nFixed\n\n-   +5VA via of R36 sat on the ADC_~{CS} track (short): bus rerouted around it\n\n-   Rail LED anodes (D1, D3-D5) routed to R35-R38; PCB values of R35-R38 updated\n\n-   ERC clean: PWR_FLAG on +6V, +5VA, +2.5VA, GND1; SS label on its net\n\n-   C14, C15, C39 (4-terminal symbol): 0805 footprint with pads 3/4 on pads 2/1\n\n-   IC5 pads 0.305 -> 0.30 mm wide (0.20 mm gap, ADI MSE16 land pattern)\n\n-   INA241 pin 4 (NC) tied to GND, as the datasheet asks\n\n-   DRC errors: IC10 track widths as on IC2/4/6, via spacing (LDO grids, +3.3V row, INA REF vias), GND vias off other nets and off the edge, dangling track and via removed\n\n-   J1/J2 and J5 mounting pads reduced (0.3 mm from the board edge)\n\n-   IC8/IC9 thermal vias tented on the bottom\n\n-   Silkscreen kept off pads, gold bands and board edge (connector outlines, J4, IC5 reference, labels)\n\n-   KiBot BoM read \"Manufacturer Part Number\", the symbols use \"Manufacturer_Part_Number\": the MPN columns were empty\n\n-   lib/: IC1, J3, J4, J5 footprints saved from the board (silkscreen fixes), no more lib_footprint_mismatch\n\n-   In2.Cu GND guard zone split in three around the shunt sense pins R1.3, R4.3, R7.3: no more copper_sliver (DRC 0 warnings)")
+			(name "RELEASE_BODY_UNRELEASED") "___________________________________\n\nAdded\n\n-   4x PBV 1 mOhm shunt + INA241A2 (20 V/V)\n\n-   4x voltage divider 40.2k / 10k\n\n-   AD7606C-18 ADC, 8 inputs used\n\n-   +3.3V -> LT8362 6 V -> LT3045-1 +5VA / +2.5VA\n\n-   Self-contained libs and 3D models (lib/)\n\n-   LTspice simulations (Simulation/LTspice)\n\n-   Predicted measurement quality (sim 07, 08)\n\n-   openEMS shunt inductance model (Simulation/openEMS)\n\n-   Thermal / current density model (Simulation/Thermal)\n\n-   3D animation (Images/OPEN_PHASE.mp4)\n\n-   J4 host header 2x8: AD7606C serial, software mode\n\n-   Test points TP1-TP16\n\n-   4x rail indicator LED (D1, D3-D5), about 1 mA each\n\n-   Silkscreen: rail names at the LEDs, test point tags, OSHW logo\n\n-   100 Ohm in series on the 11 J4 lines: RN1, RN2 (4x0603 array, as OPEN_WEIGHT), R39-R41, bottom side\n\n-   100k pull-up on CS (R42), pull-downs on CONVST (R43) and RESET (R44)\n\n-   Silkscreen: board version table (INA241 A5/A4/A3/A2: motor cells, mV/A, peak current), fitted version ticked\n\n-   D6 PMEG2020EH (+3.3V -> +5VA): AVCC follows VDRIVE at power-up (AD7606C abs. max.)\n\n-   Test points TP1, TP2, TP7, TP8, TP13, TP14 placed on the bottom, with tags\n\n-   BOM: manufacturer part numbers on the 90 passives, diodes, LEDs and J4 (schematic and PCB fields)\n\n-   J6 fan output: JST PH 2-pin, 5 V from IC11 TPS7A2550 on +6V, always on, fan 0.1 A max\n\n-   J4 ESD protection: D7, D8, D9 (TPD4E05U06) on the 11 signals, D10 (TPD1E10B06) on the +3.3V input\n\n-   FB1 (600 Ohm at 100 MHz) on the +3.3V input, new net +3.3V_IN\n\n-   Silkscreen: board name, version V1.0, box for the serial number\n\n-   Simulations: battery line heat, ground tie, J4 ESD, radiated emission (Simulation/simulation.json)\n\n-   README: PERFORMANCE section\n\n___________________________________\n\nChanged\n\n-   RN2: 100 -> 220 Ohm (slower DOUTA-D edges, less radiated emission)\n\n-   Silkscreen: Airborne texts drawn as shapes, the font is not necessary to make the Gerbers\n\n-   Renamed to OPEN_PHASE, KiCad 10\n\n-   Sheets named after their function\n\n-   IC3: LTC6655LN-2.5 -> LTC6655-2.5 (pin 6 = VOUT_S)\n\n-   R12: 49.9k -> 24.9k (+2.5VA = 2.500 V)\n\n-   L1: 744373965022 -> WE-MAPI 4030 74438357022 (4.1 x 4.1 mm)\n\n-   Solder mask red (JLCPCB), silkscreen white\n\n-   Nets renamed SHUNT_*, INA_*, ADC_*\n\n-   IC1 AGND pin 26, REFGND pin 46 to GND\n\n-   IC8, IC9: thermal vias on exposed pad 13\n\n-   Licence: MIT -> CERN-OHL-P v2\n\n-   README / HTML logo: INGENIERIE FRANCE badge\n\n-   TP15 / TP16 on the AD7606C side of the series resistors\n\n-   Power planes IN/OUT U, V, W, B: 744 stitching vias removed\n\n-   IC2, IC4, IC6, IC10: INA241A2 -> INA241A4 (100 V/V, 100 mV/A, ±23 A), version for 1205.5 motors on 1S\n\n-   Courtyards to IPC-7351 level C (0.1 mm) on passives, LEDs, SOP/SON, LT8362, MAPI-4030, SOD-123F\n\n-   LED footprint copied into the project library (lib/)\n\n-   R1, R4, R7, R9: PBV-R001-F1-1.0 -> PBV-R001-F1-0.5 (shunt ±1 % -> ±0.5 %, as in simulation 08)\n\n-   Simulations 05-08 rerun with the INA241A4 (100 V/V, 18 A test current, 1205.5 motor on 1S in sim 07)\n\n-   C25, C29, C33: 1 nF -> 620 pF (Yageo CC0603JRNPO9BN621), phase current filter 17.5 -> 28.1 kHz (#11)\n\n-   Simulations 05-08 rerun with 620 pF, 2.5 nH run added to sim 07\n\n-   Schematic notes in ASD-STE100 Simplified Technical English (English, was French)\n\n___________________________________\n\nFixed\n\n-   +5VA via of R36 sat on the ADC_~{CS} track (short): bus rerouted around it\n\n-   Rail LED anodes (D1, D3-D5) routed to R35-R38; PCB values of R35-R38 updated\n\n-   ERC clean: PWR_FLAG on +6V, +5VA, +2.5VA, GND1; SS label on its net\n\n-   C14, C15, C39 (4-terminal symbol): 0805 footprint with pads 3/4 on pads 2/1\n\n-   IC5 pads 0.305 -> 0.30 mm wide (0.20 mm gap, ADI MSE16 land pattern)\n\n-   INA241 pin 4 (NC) tied to GND, as the datasheet asks\n\n-   DRC errors: IC10 track widths as on IC2/4/6, via spacing (LDO grids, +3.3V row, INA REF vias), GND vias off other nets and off the edge, dangling track and via removed\n\n-   J1/J2 and J5 mounting pads reduced (0.3 mm from the board edge)\n\n-   IC8/IC9 thermal vias tented on the bottom\n\n-   Silkscreen kept off pads, gold bands and board edge (connector outlines, J4, IC5 reference, labels)\n\n-   KiBot BoM read \"Manufacturer Part Number\", the symbols use \"Manufacturer_Part_Number\": the MPN columns were empty\n\n-   lib/: IC1, J3, J4, J5 footprints saved from the board (silkscreen fixes), no more lib_footprint_mismatch\n\n-   In2.Cu GND guard zone split in three around the shunt sense pins R1.3, R4.3, R7.3: no more copper_sliver (DRC 0 warnings)")
 		(textvar
-			(name "RELEASE_DATE") "11-Dec-2026")
+			(name "RELEASE_DATE") "19-Dec-2026")
 		(textvar
-			(name "RELEASE_DATE_NUM") "2026-12-11")
+			(name "RELEASE_DATE_NUM") "2026-12-19")
 		(textvar
 			(name "RELEASE_TITLE_1.0.0")
 		)
@@ -1994,14 +1994,14 @@
 		)
 		(comp
 			(ref "RN2")
-			(value "RP_100Ω")
+			(value "RP_220Ω")
 			(footprint "OPEN_PHASE:R_Array_Concave_4x0603")
 			(description "4 resistor network, parallel topology")
 			(fields
 				(field
 					(name "Manufacturer_Name") "Bourns")
 				(field
-					(name "Manufacturer_Part_Number") "CAT16-101J4LF")
+					(name "Manufacturer_Part_Number") "CAT16-221J4LF")
 				(field
 					(name "Footprint") "OPEN_PHASE:R_Array_Concave_4x0603")
 				(field
@@ -2021,7 +2021,7 @@
 			)
 			(property
 				(name "Manufacturer_Part_Number")
-				(value "CAT16-101J4LF")
+				(value "CAT16-221J4LF")
 			)
 			(property
 				(name "Sheetname")
@@ -9558,6 +9558,390 @@
 			)
 		)
 		(comp
+			(ref "D7")
+			(value "TPD4E05U06")
+			(footprint "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+			(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			(fields
+				(field
+					(name "Manufacturer_Name") "Texas Instruments")
+				(field
+					(name "Manufacturer_Part_Number") "TPD4E05U06DQAR")
+				(field
+					(name "Footprint") "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+				(field
+					(name "Description") "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(libsource
+				(lib "OPEN_PHASE")
+				(part "TPD4E05U06")
+				(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "TPD4E05U06DQAR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61/")
+			)
+			(tstamps "013b7620-40ca-5472-84f5-dbde435ce2a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "TPD4E05U06")
+			(footprint "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+			(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			(fields
+				(field
+					(name "Manufacturer_Name") "Texas Instruments")
+				(field
+					(name "Manufacturer_Part_Number") "TPD4E05U06DQAR")
+				(field
+					(name "Footprint") "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+				(field
+					(name "Description") "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(libsource
+				(lib "OPEN_PHASE")
+				(part "TPD4E05U06")
+				(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "TPD4E05U06DQAR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61/")
+			)
+			(tstamps "a03678d6-22bc-5765-b705-5a3d47e84a84")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D9")
+			(value "TPD4E05U06")
+			(footprint "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+			(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			(fields
+				(field
+					(name "Manufacturer_Name") "Texas Instruments")
+				(field
+					(name "Manufacturer_Part_Number") "TPD4E05U06DQAR")
+				(field
+					(name "Footprint") "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+				(field
+					(name "Description") "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(libsource
+				(lib "OPEN_PHASE")
+				(part "TPD4E05U06")
+				(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "TPD4E05U06DQAR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Connectors.kicad_sch")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61/")
+			)
+			(tstamps "d4e614ca-fa6a-5e68-b6d4-c3682dc3a08c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D10")
+			(value "TPD1E10B06")
+			(footprint "OPEN_PHASE:Texas_DPY0002A_0.6x1mm_P0.65mm")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf")
+			(description "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2")
+			(fields
+				(field
+					(name "Manufacturer_Name") "Texas Instruments")
+				(field
+					(name "Manufacturer_Part_Number") "TPD1E10B06DPYR")
+				(field
+					(name "Footprint") "OPEN_PHASE:Texas_DPY0002A_0.6x1mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf")
+				(field
+					(name "Description") "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2")
+			)
+			(libsource
+				(lib "OPEN_PHASE")
+				(part "TPD1E10B06")
+				(description "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "TPD1E10B06DPYR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Connectors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode TVS thyrector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61/")
+			)
+			(tstamps "683a8345-c322-5025-978e-d4b1021a7505")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "FB1")
+			(value "600Ω@100MHz")
+			(footprint "OPEN_PHASE:L_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/product-detail/C85833.html")
+			(description "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603")
+			(fields
+				(field
+					(name "Manufacturer_Name") "Murata")
+				(field
+					(name "Manufacturer_Part_Number") "BLM18KG601SN1D")
+				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
+					(name "Footprint") "OPEN_PHASE:L_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/product-detail/C85833.html")
+				(field
+					(name "Description") "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603")
+			)
+			(libsource
+				(lib "OPEN_PHASE")
+				(part "FerriteBead")
+				(description "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603")
+			)
+			(property
+				(name "Manufacturer_Name")
+				(value "Murata")
+			)
+			(property
+				(name "Manufacturer_Part_Number")
+				(value "BLM18KG601SN1D")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
+			)
+			(property
+				(name "Sheetname")
+				(value "Connectors")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Connectors.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "L ferrite bead inductor filter")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Inductor_* L_* *Ferrite*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Connectors/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/c7c721f5-c1ee-4db1-9a46-4881d72bcc61/")
+			)
+			(tstamps "8aedeeab-c263-5796-936f-698ea32fcad1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "IC11")
 			(value "TPS7A2550DRVR")
 			(footprint "OPEN_PHASE:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm")
@@ -11562,6 +11946,41 @@
 		)
 		(libpart
 			(lib "OPEN_PHASE")
+			(part "FerriteBead")
+			(description "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603")
+			(docs "https://www.lcsc.com/product-detail/C85833.html")
+			(footprints
+				(fp "Inductor_*")
+				(fp "L_*")
+				(fp "*Ferrite*")
+			)
+			(fields
+				(field
+					(name "Reference") "FB")
+				(field
+					(name "Value") "FerriteBead")
+				(field
+					(name "Footprint") "OPEN_PHASE:L_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/product-detail/C85833.html")
+				(field
+					(name "Description") "Ferrite bead 600 ohm at 100 MHz, 1.3 A, 0.15 ohm, 0603")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "OPEN_PHASE")
 			(part "INA241A2IDGKR")
 			(description "Current Sense Amplifier 1 Circuit Single-Ended 8-VSSOP")
 			(docs "https://www.ti.com/lit/ds/symlink/ina241a.pdf?ts=1698648582718&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FINA241A%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Dasc-amps-null-44700045336317476_prodfolderdynamic-cpc-pf-go")
@@ -12270,6 +12689,112 @@
 		)
 		(libpart
 			(lib "OPEN_PHASE")
+			(part "TPD1E10B06")
+			(description "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2")
+			(docs "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "TPD1E10B06")
+				(field
+					(name "Footprint") "OPEN_PHASE:Texas_DPY0002A_0.6x1mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf")
+				(field
+					(name "Description") "ESD protection diode, bidirectional, 5.5V, 12pF, 30kV contact, X1SON-2")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "OPEN_PHASE")
+			(part "TPD4E05U06")
+			(description "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			(docs "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "TPD4E05U06")
+				(field
+					(name "Footprint") "OPEN_PHASE:USON-10_2.5x1.0mm_P0.5mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf")
+				(field
+					(name "Description") "4-channel ESD protection, 5.5V, 0.5pF, 10nA max, 12kV contact, USON-10, flow-through")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IO1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "IO2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "IO4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "IO5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "NC6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "NC7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "NC9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "NC10")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "OPEN_PHASE")
 			(part "TPS7A2550DRVR")
 			(description "300 mA, 18 V, low-IQ LDO, fixed 5.0 V output, power-good, WSON-6 2x2 mm (DRV)")
 			(docs "https://www.ti.com/lit/ds/symlink/tps7a25.pdf")
@@ -12625,6 +13150,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "FB1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "IC1")
 				(pin "10")
 				(pinfunction "~{WR}_10")
@@ -12685,12 +13215,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "L1")
 				(pin "1")
 				(pinfunction "1_1")
@@ -12715,6 +13239,28 @@
 		)
 		(net
 			(code "3")
+			(name "+3.3V_IN")
+			(class "Default")
+			(node
+				(ref "D10")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "FB1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
 			(name "+5VA")
 			(class "Default")
 			(node
@@ -12867,7 +13413,7 @@
 			)
 		)
 		(net
-			(code "4")
+			(code "5")
 			(name "+5V_FAN")
 			(class "Default")
 			(node
@@ -12889,7 +13435,7 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "6")
 			(name "+6V")
 			(class "Default")
 			(node
@@ -13025,7 +13571,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "7")
 			(name "/Project Architecture/AD7606C-18_ADC/BUSY")
 			(class "Default")
 			(node
@@ -13048,7 +13594,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "8")
 			(name "/Project Architecture/AD7606C-18_ADC/CONVST")
 			(class "Default")
 			(node
@@ -13075,7 +13621,7 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "9")
 			(name "/Project Architecture/AD7606C-18_ADC/DOUTA")
 			(class "Default")
 			(node
@@ -13092,7 +13638,7 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "10")
 			(name "/Project Architecture/AD7606C-18_ADC/DOUTB")
 			(class "Default")
 			(node
@@ -13109,7 +13655,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "11")
 			(name "/Project Architecture/AD7606C-18_ADC/DOUTC")
 			(class "Default")
 			(node
@@ -13126,7 +13672,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "12")
 			(name "/Project Architecture/AD7606C-18_ADC/DOUTD")
 			(class "Default")
 			(node
@@ -13143,7 +13689,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "/Project Architecture/AD7606C-18_ADC/FRSTDATA")
 			(class "Default")
 			(node
@@ -13160,7 +13706,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
 			(name "/Project Architecture/AD7606C-18_ADC/RESET")
 			(class "Default")
 			(node
@@ -13181,7 +13727,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "15")
 			(name "/Project Architecture/AD7606C-18_ADC/SCLK")
 			(class "Default")
 			(node
@@ -13198,7 +13744,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "16")
 			(name "/Project Architecture/AD7606C-18_ADC/SDI")
 			(class "Default")
 			(node
@@ -13214,7 +13760,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "/Project Architecture/AD7606C-18_ADC/~{CS}")
 			(class "Default")
 			(node
@@ -13236,7 +13782,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "/Project Architecture/Power_Supply/FBX")
 			(class "Default")
 			(node
@@ -13262,7 +13808,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "/Project Architecture/Power_Supply/INTVCC")
 			(class "Default")
 			(node
@@ -13278,7 +13824,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "/Project Architecture/Power_Supply/RT")
 			(class "Default")
 			(node
@@ -13294,7 +13840,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "/Project Architecture/Power_Supply/SS")
 			(class "Default")
 			(node
@@ -13310,7 +13856,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "/Project Architecture/Power_Supply/VC")
 			(class "Default")
 			(node
@@ -13326,7 +13872,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "ADC_BAT_I+")
 			(class "Default")
 			(node
@@ -13347,7 +13893,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "ADC_BAT_I-")
 			(class "Default")
 			(node
@@ -13368,7 +13914,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "ADC_BAT_V+")
 			(class "Default")
 			(node
@@ -13389,7 +13935,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
 			(name "ADC_BAT_V-")
 			(class "Default")
 			(node
@@ -13410,9 +13956,21 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "ADC_BUSY")
 			(class "Default")
+			(node
+				(ref "D9")
+				(pin "1")
+				(pinfunction "IO1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "10")
+				(pinfunction "NC10_10")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "5")
@@ -13427,9 +13985,21 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "ADC_CONVST")
 			(class "Default")
+			(node
+				(ref "D9")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "7")
+				(pinfunction "NC7_7")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "3")
@@ -13443,9 +14013,21 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "ADC_DOUTA")
 			(class "Default")
+			(node
+				(ref "D7")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "6")
+				(pinfunction "NC6_6")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "13")
@@ -13460,9 +14042,21 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "ADC_DOUTB")
 			(class "Default")
+			(node
+				(ref "D7")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "7")
+				(pinfunction "NC7_7")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "14")
@@ -13477,9 +14071,21 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "ADC_DOUTC")
 			(class "Default")
+			(node
+				(ref "D7")
+				(pin "2")
+				(pinfunction "IO2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "9")
+				(pinfunction "NC9_9")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "15")
@@ -13494,9 +14100,21 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "ADC_DOUTD")
 			(class "Default")
+			(node
+				(ref "D7")
+				(pin "1")
+				(pinfunction "IO1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "10")
+				(pinfunction "NC10_10")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "16")
@@ -13511,9 +14129,21 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "ADC_FRSTDATA")
 			(class "Default")
+			(node
+				(ref "D8")
+				(pin "2")
+				(pinfunction "IO2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "9")
+				(pinfunction "NC9_9")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "12")
@@ -13528,9 +14158,21 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "ADC_RESET")
 			(class "Default")
+			(node
+				(ref "D9")
+				(pin "2")
+				(pinfunction "IO2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "9")
+				(pinfunction "NC9_9")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "6")
@@ -13544,9 +14186,21 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "ADC_SCLK")
 			(class "Default")
+			(node
+				(ref "D8")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "7")
+				(pinfunction "NC7_7")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "9")
@@ -13561,9 +14215,21 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "ADC_SDI")
 			(class "Default")
+			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "IO1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "10")
+				(pinfunction "NC10_10")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "11")
@@ -13577,7 +14243,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "ADC_U_I+")
 			(class "Default")
 			(node
@@ -13598,7 +14264,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "ADC_U_I-")
 			(class "Default")
 			(node
@@ -13619,7 +14285,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "ADC_U_V+")
 			(class "Default")
 			(node
@@ -13640,7 +14306,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "ADC_U_V-")
 			(class "Default")
 			(node
@@ -13661,7 +14327,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "ADC_V_I+")
 			(class "Default")
 			(node
@@ -13682,7 +14348,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "ADC_V_I-")
 			(class "Default")
 			(node
@@ -13703,7 +14369,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "ADC_V_V+")
 			(class "Default")
 			(node
@@ -13724,7 +14390,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "ADC_V_V-")
 			(class "Default")
 			(node
@@ -13745,7 +14411,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "ADC_W_I+")
 			(class "Default")
 			(node
@@ -13766,7 +14432,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "ADC_W_I-")
 			(class "Default")
 			(node
@@ -13787,7 +14453,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "ADC_W_V+")
 			(class "Default")
 			(node
@@ -13808,7 +14474,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "ADC_W_V-")
 			(class "Default")
 			(node
@@ -13829,9 +14495,21 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "ADC_~{CS}")
 			(class "Default")
+			(node
+				(ref "D8")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "6")
+				(pinfunction "NC6_6")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "7")
@@ -13846,7 +14524,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "GND")
 			(class "GND")
 			(node
@@ -14031,6 +14709,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D10")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "D3")
 				(pin "1")
 				(pinfunction "K_1")
@@ -14046,6 +14730,42 @@
 				(ref "D5")
 				(pin "1")
 				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "8")
+				(pinfunction "GND_8")
 				(pintype "passive")
 			)
 			(node
@@ -14530,7 +15250,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "GND1")
 			(class "Default")
 			(node
@@ -14553,7 +15273,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "IN-B")
 			(class "Default")
 			(node
@@ -14570,7 +15290,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "IN-U")
 			(class "Default")
 			(node
@@ -14587,7 +15307,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "IN-V")
 			(class "Default")
 			(node
@@ -14604,7 +15324,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "IN-W")
 			(class "Default")
 			(node
@@ -14621,7 +15341,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "INA_BAT")
 			(class "Default")
 			(node
@@ -14643,7 +15363,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "INA_U")
 			(class "Default")
 			(node
@@ -14665,7 +15385,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "INA_V")
 			(class "Default")
 			(node
@@ -14687,7 +15407,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "INA_W")
 			(class "Default")
 			(node
@@ -14709,7 +15429,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "Net-(C26-Pad2)")
 			(class "Default")
 			(node
@@ -14724,7 +15444,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "Net-(D1-A)")
 			(class "Default")
 			(node
@@ -14740,7 +15460,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "Net-(D2-A)")
 			(class "Default")
 			(node
@@ -14769,7 +15489,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "Net-(D3-A)")
 			(class "Default")
 			(node
@@ -14785,7 +15505,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "Net-(D4-A)")
 			(class "Default")
 			(node
@@ -14801,7 +15521,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "Net-(D5-A)")
 			(class "Default")
 			(node
@@ -14817,7 +15537,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "Net-(IC1-REFCAPA)")
 			(class "Default")
 			(node
@@ -14844,7 +15564,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "Net-(IC1-REGCAP_1)")
 			(class "Default")
 			(node
@@ -14860,7 +15580,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "Net-(IC1-REGCAP_2)")
 			(class "Default")
 			(node
@@ -14876,7 +15596,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "Net-(IC3-VOUT_F)")
 			(class "Default")
 			(node
@@ -14903,7 +15623,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "Net-(IC7-VOUT_F)")
 			(class "Default")
 			(node
@@ -14930,7 +15650,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "Net-(IC8-SET)")
 			(class "Default")
 			(node
@@ -14956,7 +15676,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "Net-(IC9-SET)")
 			(class "Default")
 			(node
@@ -14982,7 +15702,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "73")
 			(name "Net-(R17-Pad2)")
 			(class "Default")
 			(node
@@ -15002,7 +15722,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "74")
 			(name "Net-(R22-Pad2)")
 			(class "Default")
 			(node
@@ -15022,7 +15742,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "75")
 			(name "Net-(R27-Pad2)")
 			(class "Default")
 			(node
@@ -15042,7 +15762,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "76")
 			(name "Net-(R32-Pad2)")
 			(class "Default")
 			(node
@@ -15062,7 +15782,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "77")
 			(name "OUT-B")
 			(class "Default")
 			(node
@@ -15084,7 +15804,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "78")
 			(name "OUT-U")
 			(class "Default")
 			(node
@@ -15106,7 +15826,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "79")
 			(name "OUT-V")
 			(class "Default")
 			(node
@@ -15128,7 +15848,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "80")
 			(name "OUT-W")
 			(class "Default")
 			(node
@@ -15150,7 +15870,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "81")
 			(name "SHUNT_BAT+")
 			(class "Default")
 			(node
@@ -15167,7 +15887,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "82")
 			(name "SHUNT_BAT-")
 			(class "Default")
 			(node
@@ -15184,7 +15904,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "83")
 			(name "SHUNT_U+")
 			(class "Default")
 			(node
@@ -15201,7 +15921,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "84")
 			(name "SHUNT_U-")
 			(class "Default")
 			(node
@@ -15218,7 +15938,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "85")
 			(name "SHUNT_V+")
 			(class "Default")
 			(node
@@ -15235,7 +15955,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "86")
 			(name "SHUNT_V-")
 			(class "Default")
 			(node
@@ -15252,7 +15972,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "87")
 			(name "SHUNT_W+")
 			(class "Default")
 			(node
@@ -15269,7 +15989,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "88")
 			(name "SHUNT_W-")
 			(class "Default")
 			(node
@@ -15286,7 +16006,29 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "89")
+			(name "unconnected-(D9-IO5-Pad5)")
+			(class "Default")
+			(node
+				(ref "D9")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "90")
+			(name "unconnected-(D9-NC6-Pad6)")
+			(class "Default")
+			(node
+				(ref "D9")
+				(pin "6")
+				(pinfunction "NC6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "91")
 			(name "unconnected-(IC1-DB5{slash}DOUTE-Pad19)")
 			(class "Default")
 			(node
@@ -15297,7 +16039,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "92")
 			(name "unconnected-(IC1-DB6{slash}DOUTF-Pad20)")
 			(class "Default")
 			(node
@@ -15308,7 +16050,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "93")
 			(name "unconnected-(IC1-DB7{slash}DOUTG-Pad21)")
 			(class "Default")
 			(node
@@ -15319,7 +16061,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "94")
 			(name "unconnected-(IC1-DB8{slash}DOUTH-Pad22)")
 			(class "Default")
 			(node
@@ -15330,7 +16072,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "95")
 			(name "unconnected-(IC5-NC-Pad6)")
 			(class "Default")
 			(node
@@ -15341,7 +16083,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "96")
 			(name "unconnected-(IC5-SYNC{slash}MODE-Pad12)")
 			(class "Default")
 			(node
@@ -15352,7 +16094,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "97")
 			(name "unconnected-(IC8-PG-Pad5)")
 			(class "Default")
 			(node
@@ -15363,7 +16105,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "98")
 			(name "unconnected-(IC8-VIOC-Pad3)")
 			(class "Default")
 			(node
@@ -15374,7 +16116,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "99")
 			(name "unconnected-(IC9-PG-Pad5)")
 			(class "Default")
 			(node
@@ -15385,7 +16127,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "100")
 			(name "unconnected-(IC9-VIOC-Pad3)")
 			(class "Default")
 			(node
@@ -15396,7 +16138,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "101")
 			(name "unconnected-(IC11-PG-Pad3)")
 			(class "Default")
 			(node
