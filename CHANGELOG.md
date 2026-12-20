@@ -36,6 +36,7 @@ Keep entries short: the `[Unreleased]` section is printed on the schematic Revis
 -   Simulations: battery line heat, ground tie, J4 ESD, radiated emission (Simulation/simulation.json)
 -   README: PERFORMANCE section
 -   Simulations: maximum SCLK on the J4 cable, start-up with FB1
+-   openEMS field coupling into the ADC inputs (boost, PWM, SCLK)
 
 ### Changed
 

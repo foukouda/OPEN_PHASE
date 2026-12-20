@@ -336,5 +336,112 @@
    "IC5": 85
   },
   "paires": []
+ },
+ "champ": {
+  "masse": "GND",
+  "rails": [
+   "+5VA",
+   "+3.3V",
+   "+6V",
+   "+2.5VA"
+  ],
+  "maille_mm": 0.2,
+  "sources": {
+   "noeud SW": {
+    "type": "tension",
+    "pastille": "IC5.14",
+    "frequence_MHz": 2,
+    "trapeze": {
+     "amplitude": 6.2,
+     "rapport": 0.45,
+     "front_ns": 5
+    }
+   },
+   "boucle de sortie": {
+    "type": "courant",
+    "pastille": "IC5.14",
+    "boucle": [
+     "D2",
+     "C30"
+    ],
+    "frequence_MHz": 2,
+    "trapeze": {
+     "amplitude": 0.5,
+     "rapport": 0.55,
+     "front_ns": 5
+    }
+   },
+   "fuite de L1": {
+    "type": "bobine",
+    "piece": "L1",
+    "taille_mm": [
+     4.1,
+     4.1,
+     3.1
+    ],
+    "l_uH": 2.2,
+    "frequence_MHz": 2,
+    "trapeze": {
+     "amplitude": 0.5,
+     "rapport": 0.45,
+     "front_ns": 200
+    }
+   },
+   "PWM phase U": {
+    "type": "tension",
+    "pastille": "R17.1",
+    "frequence_MHz": 0.048,
+    "trapeze": {
+     "amplitude": 12.6,
+     "rapport": 0.5,
+     "front_ns": 50
+    }
+   },
+   "horloge SCLK": {
+    "type": "tension",
+    "pastille": "IC1.12",
+    "frequence_MHz": 4,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    }
+   }
+  },
+  "victimes": {
+   "courant U": {
+    "entre": [
+     "IC1.63",
+     "IC1.64"
+    ],
+    "fermee_par": [
+     "C25"
+    ],
+    "r_ohm": 33,
+    "c_nF": 0.62
+   },
+   "courant batterie": {
+    "entre": [
+     "IC1.51",
+     "IC1.52"
+    ],
+    "fermee_par": [
+     "C42"
+    ],
+    "r_ohm": 33,
+    "c_nF": 1
+   },
+   "tension U": {
+    "entre": [
+     "IC1.61",
+     "IC1.62"
+    ],
+    "fermee_par": [
+     "C31"
+    ],
+    "r_ohm": 9000,
+    "c_nF": 0.18
+   }
+  }
  }
 }
