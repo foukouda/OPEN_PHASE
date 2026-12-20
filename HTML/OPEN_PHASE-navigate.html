@@ -552,7 +552,7 @@ Calculated on the routed board. No board has been built yet: bench and laborator
 - Radiated values are ±10 dB. They are not a conformity test.
 - The connectors set the continuous current: XT60PW 30 A, MR60PW 35 A. The 37 A and 92 A of the version table are peak measurement ranges, not continuous currents.
 - Keep the J4 cable at 20 cm or less, and SCLK as slow as the sample rate permits: 10 MHz maximum (≈ 235 kSPS), 4 MHz recommended (≈ 100 kSPS).
-- Not calculated yet: field coupling (openEMS) from the boost converter, the motor phases and SCLK into the measurement inputs.
+- Field coupling on the board (openEMS) into the phase U and battery inputs, from the boost converter, the phase U PWM and SCLK at 4 MHz: 1.7 µV rms at most, or 7 µV rms per input at most from L1 if all its energy leaked. One LSB is 76 µV on the ±10 V range. Phases V and W, cables and the J4 side of SCLK are not in this model: see `Simulation/openEMS/field_coupling.md`.
 
 ### Why GND and GND1 touch at one point only
 
